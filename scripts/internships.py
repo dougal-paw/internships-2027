@@ -5,7 +5,7 @@ import csv, datetime, html, json, re, sys, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 import visa  # dougal-paw/ats-job-boards scripts/visa.py
 
-UA = {"User-Agent": "internships-tracker (+https://github.com/dougal-paw/internships)"}
+UA = {"User-Agent": "internships-tracker (+https://github.com/dougal-paw/internships-2027)"}
 LIST = {"greenhouse": "https://boards-api.greenhouse.io/v1/boards/{}/jobs",
         "ashby": "https://api.ashbyhq.com/posting-api/job-board/{}",
         "lever": "https://api.lever.co/v0/postings/{}?mode=json",
