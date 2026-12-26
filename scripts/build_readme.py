@@ -35,7 +35,7 @@ for o in rows:
     for r in regions(o): by[r].append(o)
 os.makedirs("lists", exist_ok=True)
 N = 150
-CAP = 2500  # keep each list file small enough for GitHub to render
+CAP = 2000  # keep each list file small enough for GitHub to render
 fresh = sum(1 for o in rows if o["posted"] and (today - datetime.date.fromisoformat(o["posted"])).days <= 7)
 yes = sum(o["visa"] == "offered" for o in rows)
 seasons = {}
