@@ -1,107 +1,111 @@
-# 🌏 Asia-Pacific, Middle East and other: 262 open internships
+# 🌏 Asia-Pacific, Middle East and other: 266 open internships
 
-Updated 2026-12-26. Newest first. [Back to all regions](../README.md)
+Updated 2026-12-27. Newest first. [Back to all regions](../README.md)
 
 | Company | Internship | Location | Visa sponsorship | Age |
 |---|---|---|---|---:|
-| [weekdayworks](https://jobs.lever.co/weekdayworks) | [Talent Operations Associate (Intern)](https://jobs.lever.co/weekdayworks/45ae5b7a-776c-4d95-95cb-466ea050d221) | India +1 |  | 🆕 0d |
-| [Rubrik](https://job-boards.greenhouse.io/rubrik) | [Product Management Intern](https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024) | Bangalore +1 |  | 🆕 2d |
-| [Point72](https://job-boards.greenhouse.io/point72) | [Quantitative Researcher Intern](https://boards.greenhouse.io/point72/jobs/8999287002?gh_jid=8999287002) | Singapore +1 |  | 🆕 2d |
-| [OakNorth](https://jobs.ashbyhq.com/oaknorth) | [Intern - Finance (Regulatory Reporting)](https://jobs.ashbyhq.com/oaknorth/036e2938-9cb2-4955-8cec-01189421e988) | Gurugram +1 |  | 🆕 2d |
-| [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [Data Engineer, Arene (FY27 Internship)](https://jobs.lever.co/woven-by-toyota/53a909f7-fa9e-46dd-8fec-b9cb0a1f8dd3) | Tokyo +1 |  | 🆕 3d |
-| [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [Embedded Software Engineer, Arene (FY27 Internship)](https://jobs.lever.co/woven-by-toyota/41da139a-0177-4968-b879-e8d4338affbc) | Tokyo +1 |  | 🆕 3d |
-| [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [Research Scientist (World Models), Vision AI Platform (FY27 Internship)](https://jobs.lever.co/woven-by-toyota/043a9454-7fb3-47a2-8a46-c272d8948016) | Tokyo +1 |  | 🆕 3d |
-| [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [Software Engineer, Arene Tooling (FY27 Internship)](https://jobs.lever.co/woven-by-toyota/0cd59209-bd8e-4632-a2a4-815d51592b1b) | Tokyo +1 |  | 🆕 3d |
-| [Rocket Lab Corporation](https://job-boards.greenhouse.io/rocketlab) | [Spacecraft Operations Automation Intern](https://job-boards.greenhouse.io/rocketlab/jobs/8241098003) | Auckland, NZ +1 |  | 🆕 3d |
-| [OceanX](https://job-boards.greenhouse.io/oceanx) | [Content Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301859004) | Singapore | ❌ No | 🆕 3d |
-| [OceanX](https://job-boards.greenhouse.io/oceanx) | [Event Management Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301782004) | Singapore | ❌ No | 🆕 3d |
-| [OceanX](https://job-boards.greenhouse.io/oceanx) | [Immersive Creative Technologist Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301830004) | Singapore | ❌ No | 🆕 3d |
-| [OceanX](https://job-boards.greenhouse.io/oceanx) | [Missions Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301931004) | Singapore +1 | ❌ No | 🆕 3d |
-| [OceanX](https://job-boards.greenhouse.io/oceanx) | [Multimedia Design Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301840004) | Singapore | ❌ No | 🆕 3d |
-| [OceanX](https://job-boards.greenhouse.io/oceanx) | [Ocean Education Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301694004) | Singapore | ❌ No | 🆕 3d |
-| [OceanX](https://job-boards.greenhouse.io/oceanx) | [Partnerships Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301672004) | Singapore | ❌ No | 🆕 3d |
-| [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [Software Engineer, Backend & Frontend & Facility (FY27 Internship)](https://jobs.lever.co/woven-by-toyota/13635aa3-4b1a-4f1e-bed4-4669034dd82b) | Tokyo +1 |  | 🆕 4d |
-| [Prodigal](https://job-boards.greenhouse.io/prodigal) | [Founder's Office Intern (Talent)](https://job-boards.greenhouse.io/prodigal/jobs/5334232007) | Mumbai +1 |  | 🆕 4d |
-| [Heidi](https://jobs.ashbyhq.com/heidihealth.com.au) | [Growth Intern (3 months)](https://jobs.ashbyhq.com/heidihealth.com.au/7cb4a529-cf81-4544-8bf4-af9fbeca509a) | Melbourne +1 |  | 🆕 5d |
-| [CloudSEK](https://job-boards.greenhouse.io/cloudsek) | [Security Researcher - Intern](https://job-boards.greenhouse.io/cloudsek/jobs/6251277004) | Bengaluru, Karnataka, India |  | 🆕 5d |
-| [paytm](https://jobs.lever.co/paytm) | [Intern - Business Growth(Broking) - Paytm Money](https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba) | Mumbai, Maharashtra +2 |  | 8d |
-| [Bybit](https://job-boards.greenhouse.io/bybit) | [Database Reliability Engineer Intern](https://job-boards.eu.greenhouse.io/bybit/jobs/5084234101) | Abu Dhabi, UAE; Hong Kong SAR; Kuala Lumpur,  +1 |  | 8d |
-| [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [Robotics Electrical System Design Engineer, Robot PF Hardware (FY27 Internship)](https://jobs.lever.co/woven-by-toyota/0ce631a1-63bd-4b02-9f53-ff2a0805cef6) | Tokyo +1 |  | 9d |
-| [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [Robotics Mechanical Engineer, Robot PF Hardware (FY27 Internship)](https://jobs.lever.co/woven-by-toyota/ab01e5d9-3959-4948-b942-3a42e53747c0) | Tokyo +1 |  | 9d |
-| [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [Machine Learning Platform Engineer (FY27 Internship)](https://jobs.lever.co/woven-by-toyota/1bf44129-f171-4896-ae20-5a1d6e688aaf) | Tokyo +1 |  | 10d |
-| [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [Research Engineer, Applied Robot Learning (FY27 Internship)](https://jobs.lever.co/woven-by-toyota/e91bbef9-676b-4f4b-ab1a-0b08066eab51) | Tokyo +1 |  | 10d |
-| [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [Software Engineer, Applied Robot Learning (FY27 Internship)](https://jobs.lever.co/woven-by-toyota/5ecb5df1-95b2-41c6-9743-d7dc3b82bad8) | Tokyo +1 |  | 10d |
-| [Venti Technologies](https://jobs.ashbyhq.com/GoVenti) | [Systems Analyst Intern – Performance Analytics](https://jobs.ashbyhq.com/GoVenti/d37f0740-7a60-4f1d-b421-a94fa239ff72) | Singapore |  | 10d |
-| [Trust Bank](https://job-boards.greenhouse.io/trustbank) | [Brand & Creative Intern](https://job-boards.greenhouse.io/trustbank/jobs/8236746003) | Singapore +1 |  | 10d |
-| [Trust Bank](https://job-boards.greenhouse.io/trustbank) | [Design Creative Intern](https://job-boards.greenhouse.io/trustbank/jobs/8236748003) | Singapore +1 |  | 10d |
-| [Trust Bank](https://job-boards.greenhouse.io/trustbank) | [Technology Intern (Backend Engineering)](https://job-boards.greenhouse.io/trustbank/jobs/8236742003) | Singapore +1 |  | 10d |
-| [Trust Bank](https://job-boards.greenhouse.io/trustbank) | [Technology Intern (Mobile Engineering)](https://job-boards.greenhouse.io/trustbank/jobs/8236744003) | Singapore +1 |  | 10d |
-| [paytm](https://jobs.lever.co/paytm) | [Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu - fluent)](https://jobs.lever.co/paytm/572e7bf8-6a5b-4393-b550-f66fa409fb02) | Bengaluru, Karnataka +1 |  | 10d |
-| [Motional](https://job-boards.greenhouse.io/motional) | [Software Engineering Internship, Remote Vehicle Assistance (RVA)](https://motional.com/open-positions/?gh_jid=8236919003#/8236919003) | Singapore, Central, Singapore |  | 10d |
-| [HUD](https://jobs.ashbyhq.com/hud) | [Research Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/hud/5e86e5e2-6b0a-41fd-b186-631b267a9cb6) | San Francisco +3 |  | 10d |
-| [HUD](https://jobs.ashbyhq.com/hud) | [GTM Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/hud/85307abc-060e-4dd1-9b49-d5e018da2b70) | San Francisco +2 |  | 10d |
-| [ZURU](https://jobs.ashbyhq.com/zuru) | [Expression of Interest - ZURU Internships 2027/2028](https://jobs.ashbyhq.com/zuru/201a1786-d630-4fcc-9cf9-2915dd670b48) | Auckland \| New Zealand +1 |  | 11d |
-| [Venti Technologies](https://jobs.ashbyhq.com/GoVenti) | [C++ Software Engineer Intern](https://jobs.ashbyhq.com/GoVenti/a1fc537e-5311-4ca2-bb0d-9538e9bd366f) | Singapore |  | 15d |
-| [qlub](https://jobs.ashbyhq.com/qlub) | [Sales Intern, Payments](https://jobs.ashbyhq.com/qlub/bdc2724b-b5fa-4902-a518-b0c836032e4e) | Dubai, UAE +1 |  | 15d |
-| [weekdayworks](https://jobs.lever.co/weekdayworks) | [Talent Operations Intern](https://jobs.lever.co/weekdayworks/d56737af-cbf0-4e8f-afcd-e30df76c092f) | India +1 |  | 17d |
-| [Plaud](https://jobs.ashbyhq.com/Plaud) | [Applied AI Engineer Intern SG](https://jobs.ashbyhq.com/Plaud/1db1a6c8-f711-46db-9a56-d52c9cb2833e) | Singapore |  | 17d |
-| [ASM](https://job-boards.greenhouse.io/asm) | [ASM Global Internships](https://www.asm.com/open-vacancies/?gh_jid=5071806101) | Singapore +1 |  | 17d |
-| [SPAN](https://jobs.ashbyhq.com/span) | [Intern - Finance](https://jobs.ashbyhq.com/span/74c2553f-e6c1-4f6d-a6f0-6e4ccf703739) | Bengaluru +1 |  | 18d |
-| [Amperesand](https://job-boards.greenhouse.io/amperesand) | [Full Stack Software Engineering Intern](https://job-boards.greenhouse.io/amperesand/jobs/4541145009) | Singapore |  | 18d |
-| [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [Software Engineer, Robot Platform Software (FY27 Internship)](https://jobs.lever.co/woven-by-toyota/262e9ed7-ea7f-4b28-abdc-8e9f3a5c4daa) | Tokyo +1 |  | 19d |
-| [Qube Research & Technologies](https://job-boards.greenhouse.io/quberesearchandtechnologies) | [2027 – Internship, Data Scientist](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8855363002) | Hong Kong, Singapore +2 |  | 19d |
-| [SambaNova](https://job-boards.greenhouse.io/sambanovasystems) | [Cloud Platform Engineer Intern (India)](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004) | Bengaluru, Karnataka, India |  | 22d |
-| [VML/WPP Enterprise Solutions](https://job-boards.greenhouse.io/vmlenterprisesolutions) | [Client Service Intern](https://job-boards.greenhouse.io/vmlenterprisesolutions/jobs/8970262002) | Singapore, Singapore |  | 23d |
-| [Schonfeld](https://job-boards.greenhouse.io/schonfeld) | [2027 Core Operations Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8346893) | Singapore, Central, Singapore |  | 23d |
-| [Reolink](https://job-boards.greenhouse.io/reolink) | [Digital Media Analyst Internship (Tech E-commerce)](https://job-boards.greenhouse.io/reolink/jobs/4531819009) | Singapore +1 |  | 23d |
-| [Motional](https://job-boards.greenhouse.io/motional) | [Machine Learning Intern, Perception(End-to-end, synthetic data, VLMs)](https://motional.com/open-positions/?gh_jid=8223062003#/8223062003) | Singapore, Central, Singapore |  | 23d |
-| [weekdayworks](https://jobs.lever.co/weekdayworks) | [Sales Intern](https://jobs.lever.co/weekdayworks/410b947e-f5f8-47af-82cd-20fb4df085e4) | Bengaluru +1 |  | 24d |
-| [Atlys](https://jobs.ashbyhq.com/atlys) | [Growth Intern](https://jobs.ashbyhq.com/atlys/a9ce762e-1c68-4350-bd74-f3a3f536501d) | India |  | 24d |
-| [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [AI / ML Engineer, Digital Twin Platform (FY27 Internship)](https://jobs.lever.co/woven-by-toyota/e56cc0db-ba40-4899-b618-fc17fb82f4b8) | Tokyo +1 |  | 25d |
-| [paytm](https://jobs.lever.co/paytm) | [Talent Acquisition Intern](https://jobs.lever.co/paytm/7da888f0-9a71-4941-a0c9-db906eb89447) | Gurugram, Haryana +1 |  | 25d |
-| [Agoda](https://job-boards.greenhouse.io/agoda) | [[Tech Cooperative Internship 2027] Software Engineer in Back End intern (6 months)](https://job-boards.greenhouse.io/agoda/jobs/8416604) | Singapore +1 |  | 27d |
-| [CloudSEK](https://job-boards.greenhouse.io/cloudsek) | [Customer Threat Advisor - Intern (Offensive)](https://job-boards.greenhouse.io/cloudsek/jobs/6272366004) | Bengaluru, Karnataka, India |  | 29d |
-| [CloudSEK](https://job-boards.greenhouse.io/cloudsek) | [Product Specialist - Intern](https://job-boards.greenhouse.io/cloudsek/jobs/6272361004) | Bengaluru, Karnataka, India |  | 29d |
-| [zeta](https://jobs.lever.co/zeta) | [Intern - People Partner](https://jobs.lever.co/zeta/331526ff-cb2d-4b93-a812-ff37ebb7edc2) | Bangalore - DD +1 |  | 30d |
-| [SambaNova](https://job-boards.greenhouse.io/sambanovasystems) | [Compiler Engineer Intern](https://sambanova.ai/sambanova-available-positions/?gh_jid=6270729004) | Austin, Texas, United States; San Jose, Calif +4 |  | 31d |
-| [paytm](https://jobs.lever.co/paytm) | [Talent Acquisition Intern- Product hiring](https://jobs.lever.co/paytm/088a2cf3-101d-4ce8-91a7-880551d9cfd1) | Noida, Uttar Pradesh +1 |  | 31d |
-| [dozee](https://jobs.lever.co/dozee) | [Associate- Customer Success - Intern](https://jobs.lever.co/dozee/a6415d88-88a1-4e35-bf39-a8ae99d363c8) | Mumbai +1 |  | 31d |
-| [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [Junior ML Platform Engineer, AD (FY27 Internship)](https://jobs.lever.co/woven-by-toyota/0246a3d2-2a48-4bcd-9726-876322867986) | Tokyo +1 |  | 32d |
-| [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [Machine Learning Engineer (FY27 Internship)](https://jobs.lever.co/woven-by-toyota/32514b0d-47b7-45d8-b62a-3910e7bd22f1) | Tokyo +1 |  | 32d |
-| [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [Machine Learning Engineer, Perception (FY27 Internship)](https://jobs.lever.co/woven-by-toyota/7314e017-bebe-4b96-b809-c6bf69a87fdb) | Tokyo +1 |  | 32d |
-| [Carta](https://job-boards.greenhouse.io/carta) | [AMEA Implementations Intern](https://job-boards.greenhouse.io/carta/jobs/8213839003) | Singapore +1 |  | 32d |
-| [Reolink](https://job-boards.greenhouse.io/reolink) | [e-Marketing Internship (Tech Company)](https://job-boards.greenhouse.io/reolink/jobs/4519877009) | Singapore +1 |  | 33d |
-| [dozee](https://jobs.lever.co/dozee) | [Associate- Customer Success - Intern](https://jobs.lever.co/dozee/f23abf49-407b-4776-801e-a07c83655d5e) | Lucknow +1 |  | 36d |
-| [Landor](https://job-boards.greenhouse.io/landor) | [Springboard Internship - Creative 2D](https://job-boards.greenhouse.io/landor/jobs/8398450) | Delhi +1 |  | 38d |
-| [k-ID](https://jobs.ashbyhq.com/k-id) | [Finance Intern (SG)](https://jobs.ashbyhq.com/k-ID/3088a8fa-aadc-48da-91b2-3b5bd4f6a2fe) | Singapore |  | 38d |
-| [weekdayworks](https://jobs.lever.co/weekdayworks) | [SDR Intern](https://jobs.lever.co/weekdayworks/ed366116-2c23-48a9-9c8f-a6d46686ee67) | Bengaluru +1 |  | 39d |
-| [Point72](https://job-boards.greenhouse.io/point72) | [2027 Asia Summer Internship - Investment Services](https://boards.greenhouse.io/point72/jobs/8931689002?gh_jid=8931689002) | Singapore, Hong Kong +2 |  | 39d |
-| [Landor](https://job-boards.greenhouse.io/landor) | [Springboard Internship - Architecture](https://job-boards.greenhouse.io/landor/jobs/8354827) | Mumbai +1 |  | 39d |
-| [Landor](https://job-boards.greenhouse.io/landor) | [Springboard Internship - Client Services](https://job-boards.greenhouse.io/landor/jobs/8354831) | Delhi +1 |  | 39d |
-| [GenScript](https://job-boards.greenhouse.io/genscript) | [Intern - HR Generalist](https://job-boards.greenhouse.io/genscript/jobs/5297206007) | Singapore |  | 40d |
-| [Shopback 2](https://jobs.lever.co/shopback-2) | [IT Support Intern](https://jobs.lever.co/shopback-2/788b92bc-804a-4c4f-9448-203064c0448b) | Singapore, Singapore +1 |  | 44d |
-| [Secretariat](https://job-boards.greenhouse.io/secretariatadvisorsllc) | [Intern, Construction Quantum](https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4504740009) | Brisbane, Queensland, Australia |  | 44d |
-| [Schonfeld](https://job-boards.greenhouse.io/schonfeld) | [2027 Enterprise Data Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8356741) | Singapore, Central, Singapore |  | 45d |
-| [Schonfeld](https://job-boards.greenhouse.io/schonfeld) | [2027 Software Engineering Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8356747) | Singapore, Central, Singapore |  | 45d |
-| [qlub](https://jobs.ashbyhq.com/qlub) | [Operations Intern](https://jobs.ashbyhq.com/qlub/895a35f1-0143-4da4-8ca7-97c9e13ac426) | Singapore |  | 45d |
-| [qlub](https://jobs.ashbyhq.com/qlub) | [People Partner Intern](https://jobs.ashbyhq.com/qlub/043a89ed-5023-4672-96e9-832aa4b99889) | Singapore |  | 45d |
-| [Reolink](https://job-boards.greenhouse.io/reolink) | [Global eCommerce Intern](https://job-boards.greenhouse.io/reolink/jobs/4502893009) | Singapore +1 |  | 46d |
-| [weekdayworks](https://jobs.lever.co/weekdayworks) | [Interview Coordination & No-Show Specialist Intern](https://jobs.lever.co/weekdayworks/ad3f0bf2-d7e7-4efd-875b-56bc2f2b911f) | India +1 |  | 47d |
-| [Point72](https://job-boards.greenhouse.io/point72) | [2027 Economist Intern](https://boards.greenhouse.io/point72/jobs/8932491002?gh_jid=8932491002) | Singapore +1 |  | 50d |
-| [Point72](https://job-boards.greenhouse.io/point72) | [2027 MI Data Research & AI Intern - APAC](https://boards.greenhouse.io/point72/jobs/8899753002?gh_jid=8899753002) | Hong Kong, Singapore, Japan +3 |  | 50d |
-| [Point72](https://job-boards.greenhouse.io/point72) | [2027 Trader Intern (12-week program)](https://boards.greenhouse.io/point72/jobs/8932943002?gh_jid=8932943002) | Hong Kong Japan +2 |  | 50d |
-| [Rubrik](https://job-boards.greenhouse.io/rubrik) | [Product Management Intern](https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283) | Bangalore +1 |  | 52d |
-| [Prodigal](https://job-boards.greenhouse.io/prodigal) | [People Ops Intern](https://job-boards.greenhouse.io/prodigal/jobs/5284033007) | Mumbai +1 |  | 52d |
-| [Landor](https://job-boards.greenhouse.io/landor) | [Springboard Internship - Creative 2D](https://job-boards.greenhouse.io/landor/jobs/8349400) | Mumbai +1 |  | 52d |
-| [Landor](https://job-boards.greenhouse.io/landor) | [Springboard Internship - Strategy](https://job-boards.greenhouse.io/landor/jobs/8349420) | Mumbai +1 |  | 52d |
-| [Alta Ares](https://jobs.ashbyhq.com/alta-ares) | [Business Development Representative Japan — Internship](https://jobs.ashbyhq.com/alta-ares/1ef9dffe-be25-48ce-bc9f-f4e6a6c1da45) | Tokyo / Nagoya +1 |  | 53d |
-| [Karya](https://job-boards.greenhouse.io/karya) | [Research Engineering Intern, AI Evaluations](https://job-boards.greenhouse.io/karya/jobs/5469564008) | Bengaluru, India +1 |  | 54d |
-| [Carta](https://job-boards.greenhouse.io/carta) | [Marketing Intern](https://job-boards.greenhouse.io/carta/jobs/8154341003) | Singapore +1 |  | 54d |
-| [sggc](https://jobs.eu.lever.co/sggc) | [Intern, AI-driven Value Creation (6 months)](https://jobs.eu.lever.co/sggc/a8f9a1a8-e87e-4bc1-86b0-26303f3dd0e7) | Singapore +1 |  | 58d |
-| [Reolink](https://job-boards.greenhouse.io/reolink) | [Marketing Trainee (Internship - Degree / Master)](https://job-boards.greenhouse.io/reolink/jobs/4472181009) | Singapore +1 |  | 58d |
-| [Hire Hangar](https://jobs.ashbyhq.com/hirehangar) | [Graphic Design Intern](https://jobs.ashbyhq.com/hirehangar/886f2cd0-2782-483b-9308-9f885f60165c) | South Africa +7 |  | 59d |
-| [Engineers Gate](https://job-boards.greenhouse.io/engineersgate) | [Quantitative Research Intern](https://job-boards.greenhouse.io/engineersgate/jobs/8328653) | Singapore |  | 59d |
-| [Certa](https://jobs.ashbyhq.com/Certa) | [Frontend Engineer - Internship](https://jobs.ashbyhq.com/certa/9f7caf0b-46ff-49ab-ae78-62deadec106e) | India |  | 59d |
+| [weekdayworks](https://jobs.lever.co/weekdayworks) | [Talent Operations Associate (Intern)](https://jobs.lever.co/weekdayworks/45ae5b7a-776c-4d95-95cb-466ea050d221) | India +1 |  | 🆕 1d |
+| [Rubrik](https://job-boards.greenhouse.io/rubrik) | [Product Management Intern](https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024) | Bangalore +1 |  | 🆕 3d |
+| [Point72](https://job-boards.greenhouse.io/point72) | [Quantitative Researcher Intern](https://boards.greenhouse.io/point72/jobs/8999287002?gh_jid=8999287002) | Singapore +1 |  | 🆕 3d |
+| [OakNorth](https://jobs.ashbyhq.com/oaknorth) | [Intern - Finance (Regulatory Reporting)](https://jobs.ashbyhq.com/oaknorth/036e2938-9cb2-4955-8cec-01189421e988) | Gurugram +1 |  | 🆕 3d |
+| [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [Data Engineer, Arene (FY27 Internship)](https://jobs.lever.co/woven-by-toyota/53a909f7-fa9e-46dd-8fec-b9cb0a1f8dd3) | Tokyo +1 |  | 🆕 4d |
+| [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [Embedded Software Engineer, Arene (FY27 Internship)](https://jobs.lever.co/woven-by-toyota/41da139a-0177-4968-b879-e8d4338affbc) | Tokyo +1 |  | 🆕 4d |
+| [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [Research Scientist (World Models), Vision AI Platform (FY27 Internship)](https://jobs.lever.co/woven-by-toyota/043a9454-7fb3-47a2-8a46-c272d8948016) | Tokyo +1 |  | 🆕 4d |
+| [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [Software Engineer, Arene Tooling (FY27 Internship)](https://jobs.lever.co/woven-by-toyota/0cd59209-bd8e-4632-a2a4-815d51592b1b) | Tokyo +1 |  | 🆕 4d |
+| [Rocket Lab Corporation](https://job-boards.greenhouse.io/rocketlab) | [Spacecraft Operations Automation Intern](https://job-boards.greenhouse.io/rocketlab/jobs/8241098003) | Auckland, NZ +1 |  | 🆕 4d |
+| [OceanX](https://job-boards.greenhouse.io/oceanx) | [Content Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301859004) | Singapore | ❌ No | 🆕 4d |
+| [OceanX](https://job-boards.greenhouse.io/oceanx) | [Event Management Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301782004) | Singapore | ❌ No | 🆕 4d |
+| [OceanX](https://job-boards.greenhouse.io/oceanx) | [Immersive Creative Technologist Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301830004) | Singapore | ❌ No | 🆕 4d |
+| [OceanX](https://job-boards.greenhouse.io/oceanx) | [Missions Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301931004) | Singapore +1 | ❌ No | 🆕 4d |
+| [OceanX](https://job-boards.greenhouse.io/oceanx) | [Multimedia Design Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301840004) | Singapore | ❌ No | 🆕 4d |
+| [OceanX](https://job-boards.greenhouse.io/oceanx) | [Ocean Education Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301694004) | Singapore | ❌ No | 🆕 4d |
+| [OceanX](https://job-boards.greenhouse.io/oceanx) | [Partnerships Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301672004) | Singapore | ❌ No | 🆕 4d |
+| [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [Software Engineer, Backend & Frontend & Facility (FY27 Internship)](https://jobs.lever.co/woven-by-toyota/13635aa3-4b1a-4f1e-bed4-4669034dd82b) | Tokyo +1 |  | 🆕 5d |
+| [Prodigal](https://job-boards.greenhouse.io/prodigal) | [Founder's Office Intern (Talent)](https://job-boards.greenhouse.io/prodigal/jobs/5334232007) | Mumbai +1 |  | 🆕 5d |
+| [Heidi](https://jobs.ashbyhq.com/heidihealth.com.au) | [Growth Intern (3 months)](https://jobs.ashbyhq.com/heidihealth.com.au/7cb4a529-cf81-4544-8bf4-af9fbeca509a) | Melbourne +1 |  | 🆕 6d |
+| [CloudSEK](https://job-boards.greenhouse.io/cloudsek) | [Security Researcher - Intern](https://job-boards.greenhouse.io/cloudsek/jobs/6251277004) | Bengaluru, Karnataka, India |  | 🆕 6d |
+| [paytm](https://jobs.lever.co/paytm) | [Intern - Business Growth(Broking) - Paytm Money](https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba) | Mumbai, Maharashtra +2 |  | 9d |
+| [Bybit](https://job-boards.greenhouse.io/bybit) | [Database Reliability Engineer Intern](https://job-boards.eu.greenhouse.io/bybit/jobs/5084234101) | Abu Dhabi, UAE; Hong Kong SAR; Kuala Lumpur,  +1 |  | 9d |
+| [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [Robotics Electrical System Design Engineer, Robot PF Hardware (FY27 Internship)](https://jobs.lever.co/woven-by-toyota/0ce631a1-63bd-4b02-9f53-ff2a0805cef6) | Tokyo +1 |  | 10d |
+| [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [Robotics Mechanical Engineer, Robot PF Hardware (FY27 Internship)](https://jobs.lever.co/woven-by-toyota/ab01e5d9-3959-4948-b942-3a42e53747c0) | Tokyo +1 |  | 10d |
+| [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [Machine Learning Platform Engineer (FY27 Internship)](https://jobs.lever.co/woven-by-toyota/1bf44129-f171-4896-ae20-5a1d6e688aaf) | Tokyo +1 |  | 11d |
+| [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [Research Engineer, Applied Robot Learning (FY27 Internship)](https://jobs.lever.co/woven-by-toyota/e91bbef9-676b-4f4b-ab1a-0b08066eab51) | Tokyo +1 |  | 11d |
+| [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [Software Engineer, Applied Robot Learning (FY27 Internship)](https://jobs.lever.co/woven-by-toyota/5ecb5df1-95b2-41c6-9743-d7dc3b82bad8) | Tokyo +1 |  | 11d |
+| [Venti Technologies](https://jobs.ashbyhq.com/GoVenti) | [Systems Analyst Intern – Performance Analytics](https://jobs.ashbyhq.com/GoVenti/d37f0740-7a60-4f1d-b421-a94fa239ff72) | Singapore |  | 11d |
+| [Trust Bank](https://job-boards.greenhouse.io/trustbank) | [Brand & Creative Intern](https://job-boards.greenhouse.io/trustbank/jobs/8236746003) | Singapore +1 |  | 11d |
+| [Trust Bank](https://job-boards.greenhouse.io/trustbank) | [Design Creative Intern](https://job-boards.greenhouse.io/trustbank/jobs/8236748003) | Singapore +1 |  | 11d |
+| [Trust Bank](https://job-boards.greenhouse.io/trustbank) | [Technology Intern (Backend Engineering)](https://job-boards.greenhouse.io/trustbank/jobs/8236742003) | Singapore +1 |  | 11d |
+| [Trust Bank](https://job-boards.greenhouse.io/trustbank) | [Technology Intern (Mobile Engineering)](https://job-boards.greenhouse.io/trustbank/jobs/8236744003) | Singapore +1 |  | 11d |
+| [paytm](https://jobs.lever.co/paytm) | [Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu - fluent)](https://jobs.lever.co/paytm/572e7bf8-6a5b-4393-b550-f66fa409fb02) | Bengaluru, Karnataka +1 |  | 11d |
+| [Motional](https://job-boards.greenhouse.io/motional) | [Software Engineering Internship, Remote Vehicle Assistance (RVA)](https://motional.com/open-positions/?gh_jid=8236919003#/8236919003) | Singapore, Central, Singapore |  | 11d |
+| [HUD](https://jobs.ashbyhq.com/hud) | [Research Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/hud/5e86e5e2-6b0a-41fd-b186-631b267a9cb6) | San Francisco +3 |  | 11d |
+| [HUD](https://jobs.ashbyhq.com/hud) | [GTM Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/hud/85307abc-060e-4dd1-9b49-d5e018da2b70) | San Francisco +2 |  | 11d |
+| [ZURU](https://jobs.ashbyhq.com/zuru) | [Expression of Interest - ZURU Internships 2027/2028](https://jobs.ashbyhq.com/zuru/201a1786-d630-4fcc-9cf9-2915dd670b48) | Auckland \| New Zealand +1 |  | 12d |
+| [Venti Technologies](https://jobs.ashbyhq.com/GoVenti) | [C++ Software Engineer Intern](https://jobs.ashbyhq.com/GoVenti/a1fc537e-5311-4ca2-bb0d-9538e9bd366f) | Singapore |  | 16d |
+| [qlub](https://jobs.ashbyhq.com/qlub) | [Sales Intern, Payments](https://jobs.ashbyhq.com/qlub/bdc2724b-b5fa-4902-a518-b0c836032e4e) | Dubai, UAE +1 |  | 16d |
+| [Workato](https://job-boards.greenhouse.io/workato) | [Intern, Product Management](https://www.workato.com/careers?gh_jid=8971856002#open-roles) | Singapore +1 |  | 17d |
+| [weekdayworks](https://jobs.lever.co/weekdayworks) | [Talent Operations Intern](https://jobs.lever.co/weekdayworks/d56737af-cbf0-4e8f-afcd-e30df76c092f) | India +1 |  | 18d |
+| [Plaud](https://jobs.ashbyhq.com/Plaud) | [Applied AI Engineer Intern SG](https://jobs.ashbyhq.com/Plaud/1db1a6c8-f711-46db-9a56-d52c9cb2833e) | Singapore |  | 18d |
+| [ASM](https://job-boards.greenhouse.io/asm) | [ASM Global Internships](https://www.asm.com/open-vacancies/?gh_jid=5071806101) | Singapore +1 |  | 18d |
+| [SPAN](https://jobs.ashbyhq.com/span) | [Intern - Finance](https://jobs.ashbyhq.com/span/74c2553f-e6c1-4f6d-a6f0-6e4ccf703739) | Bengaluru +1 |  | 19d |
+| [Amperesand](https://job-boards.greenhouse.io/amperesand) | [Full Stack Software Engineering Intern](https://job-boards.greenhouse.io/amperesand/jobs/4541145009) | Singapore |  | 19d |
+| [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [Software Engineer, Robot Platform Software (FY27 Internship)](https://jobs.lever.co/woven-by-toyota/262e9ed7-ea7f-4b28-abdc-8e9f3a5c4daa) | Tokyo +1 |  | 20d |
+| [Qube Research & Technologies](https://job-boards.greenhouse.io/quberesearchandtechnologies) | [2027 – Internship, Data Scientist](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8855363002) | Hong Kong, Singapore +2 |  | 20d |
+| [SambaNova](https://job-boards.greenhouse.io/sambanovasystems) | [Cloud Platform Engineer Intern (India)](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004) | Bengaluru, Karnataka, India |  | 23d |
+| [VML/WPP Enterprise Solutions](https://job-boards.greenhouse.io/vmlenterprisesolutions) | [Client Service Intern](https://job-boards.greenhouse.io/vmlenterprisesolutions/jobs/8970262002) | Singapore, Singapore |  | 24d |
+| [Schonfeld](https://job-boards.greenhouse.io/schonfeld) | [2027 Core Operations Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8346893) | Singapore, Central, Singapore |  | 24d |
+| [Reolink](https://job-boards.greenhouse.io/reolink) | [Digital Media Analyst Internship (Tech E-commerce)](https://job-boards.greenhouse.io/reolink/jobs/4531819009) | Singapore +1 |  | 24d |
+| [Motional](https://job-boards.greenhouse.io/motional) | [Machine Learning Intern, Perception(End-to-end, synthetic data, VLMs)](https://motional.com/open-positions/?gh_jid=8223062003#/8223062003) | Singapore, Central, Singapore |  | 24d |
+| [Workato](https://job-boards.greenhouse.io/workato) | [Intern, Product Management](https://www.workato.com/careers?gh_jid=8952408002#open-roles) | Singapore +1 |  | 25d |
+| [weekdayworks](https://jobs.lever.co/weekdayworks) | [Sales Intern](https://jobs.lever.co/weekdayworks/410b947e-f5f8-47af-82cd-20fb4df085e4) | Bengaluru +1 |  | 25d |
+| [Atlys](https://jobs.ashbyhq.com/atlys) | [Growth Intern](https://jobs.ashbyhq.com/atlys/a9ce762e-1c68-4350-bd74-f3a3f536501d) | India |  | 25d |
+| [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [AI / ML Engineer, Digital Twin Platform (FY27 Internship)](https://jobs.lever.co/woven-by-toyota/e56cc0db-ba40-4899-b618-fc17fb82f4b8) | Tokyo +1 |  | 26d |
+| [paytm](https://jobs.lever.co/paytm) | [Talent Acquisition Intern](https://jobs.lever.co/paytm/7da888f0-9a71-4941-a0c9-db906eb89447) | Gurugram, Haryana +1 |  | 26d |
+| [Agoda](https://job-boards.greenhouse.io/agoda) | [[Tech Cooperative Internship 2027] Software Engineer in Back End intern (6 months)](https://job-boards.greenhouse.io/agoda/jobs/8416604) | Singapore +1 |  | 28d |
+| [CloudSEK](https://job-boards.greenhouse.io/cloudsek) | [Customer Threat Advisor - Intern (Offensive)](https://job-boards.greenhouse.io/cloudsek/jobs/6272366004) | Bengaluru, Karnataka, India |  | 30d |
+| [CloudSEK](https://job-boards.greenhouse.io/cloudsek) | [Product Specialist - Intern](https://job-boards.greenhouse.io/cloudsek/jobs/6272361004) | Bengaluru, Karnataka, India |  | 30d |
+| [zeta](https://jobs.lever.co/zeta) | [Intern - People Partner](https://jobs.lever.co/zeta/331526ff-cb2d-4b93-a812-ff37ebb7edc2) | Bangalore - DD +1 |  | 31d |
+| [SambaNova](https://job-boards.greenhouse.io/sambanovasystems) | [Compiler Engineer Intern](https://sambanova.ai/sambanova-available-positions/?gh_jid=6270729004) | Austin, Texas, United States; San Jose, Calif +4 |  | 32d |
+| [paytm](https://jobs.lever.co/paytm) | [Talent Acquisition Intern- Product hiring](https://jobs.lever.co/paytm/088a2cf3-101d-4ce8-91a7-880551d9cfd1) | Noida, Uttar Pradesh +1 |  | 32d |
+| [dozee](https://jobs.lever.co/dozee) | [Associate- Customer Success - Intern](https://jobs.lever.co/dozee/a6415d88-88a1-4e35-bf39-a8ae99d363c8) | Mumbai +1 |  | 32d |
+| [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [Junior ML Platform Engineer, AD (FY27 Internship)](https://jobs.lever.co/woven-by-toyota/0246a3d2-2a48-4bcd-9726-876322867986) | Tokyo +1 |  | 33d |
+| [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [Machine Learning Engineer (FY27 Internship)](https://jobs.lever.co/woven-by-toyota/32514b0d-47b7-45d8-b62a-3910e7bd22f1) | Tokyo +1 |  | 33d |
+| [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [Machine Learning Engineer, Perception (FY27 Internship)](https://jobs.lever.co/woven-by-toyota/7314e017-bebe-4b96-b809-c6bf69a87fdb) | Tokyo +1 |  | 33d |
+| [Carta](https://job-boards.greenhouse.io/carta) | [AMEA Implementations Intern](https://job-boards.greenhouse.io/carta/jobs/8213839003) | Singapore +1 |  | 33d |
+| [Reolink](https://job-boards.greenhouse.io/reolink) | [e-Marketing Internship (Tech Company)](https://job-boards.greenhouse.io/reolink/jobs/4519877009) | Singapore +1 |  | 34d |
+| [dozee](https://jobs.lever.co/dozee) | [Associate- Customer Success - Intern](https://jobs.lever.co/dozee/f23abf49-407b-4776-801e-a07c83655d5e) | Lucknow +1 |  | 37d |
+| [Landor](https://job-boards.greenhouse.io/landor) | [Springboard Internship - Creative 2D](https://job-boards.greenhouse.io/landor/jobs/8398450) | Delhi +1 |  | 39d |
+| [k-ID](https://jobs.ashbyhq.com/k-id) | [Finance Intern (SG)](https://jobs.ashbyhq.com/k-ID/3088a8fa-aadc-48da-91b2-3b5bd4f6a2fe) | Singapore |  | 39d |
+| [weekdayworks](https://jobs.lever.co/weekdayworks) | [SDR Intern](https://jobs.lever.co/weekdayworks/ed366116-2c23-48a9-9c8f-a6d46686ee67) | Bengaluru +1 |  | 40d |
+| [Point72](https://job-boards.greenhouse.io/point72) | [2027 Asia Summer Internship - Investment Services](https://boards.greenhouse.io/point72/jobs/8931689002?gh_jid=8931689002) | Singapore, Hong Kong +2 |  | 40d |
+| [Landor](https://job-boards.greenhouse.io/landor) | [Springboard Internship - Architecture](https://job-boards.greenhouse.io/landor/jobs/8354827) | Mumbai +1 |  | 40d |
+| [Landor](https://job-boards.greenhouse.io/landor) | [Springboard Internship - Client Services](https://job-boards.greenhouse.io/landor/jobs/8354831) | Delhi +1 |  | 40d |
+| [Workato](https://job-boards.greenhouse.io/workato) | [Intern, Product Management](https://www.workato.com/careers?gh_jid=8938828002#open-roles) | Singapore +1 |  | 41d |
+| [GenScript](https://job-boards.greenhouse.io/genscript) | [Intern - HR Generalist](https://job-boards.greenhouse.io/genscript/jobs/5297206007) | Singapore |  | 41d |
+| [Shopback 2](https://jobs.lever.co/shopback-2) | [IT Support Intern](https://jobs.lever.co/shopback-2/788b92bc-804a-4c4f-9448-203064c0448b) | Singapore, Singapore +1 |  | 45d |
+| [Secretariat](https://job-boards.greenhouse.io/secretariatadvisorsllc) | [Intern, Construction Quantum](https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4504740009) | Brisbane, Queensland, Australia |  | 45d |
+| [Schonfeld](https://job-boards.greenhouse.io/schonfeld) | [2027 Enterprise Data Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8356741) | Singapore, Central, Singapore |  | 46d |
+| [Schonfeld](https://job-boards.greenhouse.io/schonfeld) | [2027 Software Engineering Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8356747) | Singapore, Central, Singapore |  | 46d |
+| [qlub](https://jobs.ashbyhq.com/qlub) | [Operations Intern](https://jobs.ashbyhq.com/qlub/895a35f1-0143-4da4-8ca7-97c9e13ac426) | Singapore |  | 46d |
+| [qlub](https://jobs.ashbyhq.com/qlub) | [People Partner Intern](https://jobs.ashbyhq.com/qlub/043a89ed-5023-4672-96e9-832aa4b99889) | Singapore |  | 46d |
+| [Reolink](https://job-boards.greenhouse.io/reolink) | [Global eCommerce Intern](https://job-boards.greenhouse.io/reolink/jobs/4502893009) | Singapore +1 |  | 47d |
+| [weekdayworks](https://jobs.lever.co/weekdayworks) | [Interview Coordination & No-Show Specialist Intern](https://jobs.lever.co/weekdayworks/ad3f0bf2-d7e7-4efd-875b-56bc2f2b911f) | India +1 |  | 48d |
+| [Point72](https://job-boards.greenhouse.io/point72) | [2027 Economist Intern](https://boards.greenhouse.io/point72/jobs/8932491002?gh_jid=8932491002) | Singapore +1 |  | 51d |
+| [Point72](https://job-boards.greenhouse.io/point72) | [2027 MI Data Research & AI Intern - APAC](https://boards.greenhouse.io/point72/jobs/8899753002?gh_jid=8899753002) | Hong Kong, Singapore, Japan +3 |  | 51d |
+| [Point72](https://job-boards.greenhouse.io/point72) | [2027 Trader Intern (12-week program)](https://boards.greenhouse.io/point72/jobs/8932943002?gh_jid=8932943002) | Hong Kong Japan +2 |  | 51d |
+| [Rubrik](https://job-boards.greenhouse.io/rubrik) | [Product Management Intern](https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283) | Bangalore +1 |  | 53d |
+| [Prodigal](https://job-boards.greenhouse.io/prodigal) | [People Ops Intern](https://job-boards.greenhouse.io/prodigal/jobs/5284033007) | Mumbai +1 |  | 53d |
+| [Landor](https://job-boards.greenhouse.io/landor) | [Springboard Internship - Creative 2D](https://job-boards.greenhouse.io/landor/jobs/8349400) | Mumbai +1 |  | 53d |
+| [Landor](https://job-boards.greenhouse.io/landor) | [Springboard Internship - Strategy](https://job-boards.greenhouse.io/landor/jobs/8349420) | Mumbai +1 |  | 53d |
+| [Alta Ares](https://jobs.ashbyhq.com/alta-ares) | [Business Development Representative Japan — Internship](https://jobs.ashbyhq.com/alta-ares/1ef9dffe-be25-48ce-bc9f-f4e6a6c1da45) | Tokyo / Nagoya +1 |  | 54d |
+| [Karya](https://job-boards.greenhouse.io/karya) | [Research Engineering Intern, AI Evaluations](https://job-boards.greenhouse.io/karya/jobs/5469564008) | Bengaluru, India +1 |  | 55d |
+| [Carta](https://job-boards.greenhouse.io/carta) | [Marketing Intern](https://job-boards.greenhouse.io/carta/jobs/8154341003) | Singapore +1 |  | 55d |
+| [sggc](https://jobs.eu.lever.co/sggc) | [Intern, AI-driven Value Creation (6 months)](https://jobs.eu.lever.co/sggc/a8f9a1a8-e87e-4bc1-86b0-26303f3dd0e7) | Singapore +1 |  | 59d |
+| [Reolink](https://job-boards.greenhouse.io/reolink) | [Marketing Trainee (Internship - Degree / Master)](https://job-boards.greenhouse.io/reolink/jobs/4472181009) | Singapore +1 |  | 59d |
+| [Hire Hangar](https://jobs.ashbyhq.com/hirehangar) | [Graphic Design Intern](https://jobs.ashbyhq.com/hirehangar/886f2cd0-2782-483b-9308-9f885f60165c) | South Africa +7 |  | 2mo |
+| [Engineers Gate](https://job-boards.greenhouse.io/engineersgate) | [Quantitative Research Intern](https://job-boards.greenhouse.io/engineersgate/jobs/8328653) | Singapore |  | 2mo |
+| [Certa](https://jobs.ashbyhq.com/Certa) | [Frontend Engineer - Internship](https://jobs.ashbyhq.com/certa/9f7caf0b-46ff-49ab-ae78-62deadec106e) | India |  | 2mo |
+| [Tudor Group](https://job-boards.greenhouse.io/tudorgroup) | [Summer Internship 2027](https://job-boards.greenhouse.io/tudorgroup/jobs/8103095) | NYC; Stamford, Connecticut; London, Singapore +4 |  | 2mo |
 | [Stable Money1](https://jobs.lever.co/stable-money1) | [Business Intern - CC](https://jobs.lever.co/stable-money1/0ad30e4b-eed9-4a48-9bfd-80479ad86771) | Bengaluru +1 |  | 2mo |
 | [fampay](https://jobs.lever.co/fampay) | [People Operations Intern](https://jobs.lever.co/fampay/213870db-ddfd-4519-9a57-54691d89cca5) | Bengaluru +1 |  | 2mo |
 | [GenScript](https://job-boards.greenhouse.io/genscript) | [Intern - HR Generalist](https://job-boards.greenhouse.io/genscript/jobs/5184103007) | Singapore |  | 2mo |
@@ -122,14 +126,12 @@ Updated 2026-12-26. Newest first. [Back to all regions](../README.md)
 | [Tower Research Capital](https://job-boards.greenhouse.io/towerresearchcapital) | [HR Intern](https://www.tower-research.com/open-positions/?gh_jid=8239067) | Gurgaon +1 |  | 2mo |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | [Financial Data Analyst Intern, Technical Operations](https://stripe.com/jobs/search?gh_jid=8186442) | Singapore +1 |  | 3mo |
 | [Pramaana Labs](https://jobs.ashbyhq.com/pramaana-labs) | [Research Intern](https://jobs.ashbyhq.com/pramaana-labs/83f179da-9bc8-4146-b217-817b79e78fa0) | Palo Alto +2 |  | 3mo |
+| [Australian Energy Market Operator](https://job-boards.greenhouse.io/australianenergymarketoperator) | [Expression of Interest - 2027/28 AEMO Internships](https://job-boards.greenhouse.io/australianenergymarketoperator/jobs/4414221009) | Adelaide, South Australia, Australia; Brisban |  | 3mo |
 | [Collinear AI](https://jobs.ashbyhq.com/collinear-ai) | [MTS - Research Scientist Internship](https://jobs.ashbyhq.com/collinear-ai/ae85fd08-dfd8-42e5-9b3b-9921ba24742b) | Sunnyvale, California +3 |  | 3mo |
 | [weekdayworks](https://jobs.lever.co/weekdayworks) | [Founder’s Office Intern](https://jobs.lever.co/weekdayworks/c7ef3e83-d2db-4170-a533-503751b4a0d5) | India +1 |  | 3mo |
 | [Airbound](https://jobs.ashbyhq.com/airbound) | [Mechanical Engineer - Internship](https://jobs.ashbyhq.com/airbound/25b390f1-6cf8-4ea1-891b-75b9d3eb01dc) | Bangalore +1 |  | 3mo |
 | [Venti Technologies](https://jobs.ashbyhq.com/GoVenti) | [C++ Software Engineer Intern (Control)](https://jobs.ashbyhq.com/GoVenti/52c162ad-20c4-4db0-ae4f-cc4d1218bc67) | Singapore |  | 3mo |
 | [Instawork](https://job-boards.greenhouse.io/instawork) | [Quality Check Intern - Hardware](https://job-boards.greenhouse.io/instawork/jobs/4712960006) | Bengaluru, Karnataka, India |  | 3mo |
-| [BRPH](https://job-boards.greenhouse.io/brph) | [Architectural Intern](https://job-boards.greenhouse.io/brph/jobs/4399684009) | Melbourne, Florida, United States |  | 3mo |
-| [BRPH](https://job-boards.greenhouse.io/brph) | [Construction Services Intern](https://job-boards.greenhouse.io/brph/jobs/4399703009) | Melbourne, Florida, United States |  | 3mo |
-| [BRPH](https://job-boards.greenhouse.io/brph) | [Structural Engineer Intern](https://job-boards.greenhouse.io/brph/jobs/4399647009) | Melbourne, Florida, United States |  | 3mo |
 | [paytm](https://jobs.lever.co/paytm) | [Talent Acquisition Intern - Noida](https://jobs.lever.co/paytm/36f0fe45-a771-4f97-aac1-0a9ca1d73f18) | Noida, Uttar Pradesh +1 |  | 3mo |
 | [Ifm Us](https://jobs.lever.co/ifm-us) | [AI Engineer Internship – LLM Data](https://jobs.lever.co/ifm-us/08930bb0-7ea7-4ace-a453-2e4cff4a11dc) | Abu Dhabi +1 |  | 3mo |
 | [Qube Research & Technologies](https://job-boards.greenhouse.io/quberesearchandtechnologies) | [2027 - Internship, Quantitative Research and Trading](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8785833002) | Aarhus, Budapest, Dubai, London, Paris, Zuric +6 |  | 3mo |
@@ -140,6 +142,8 @@ Updated 2026-12-26. Newest first. [Back to all regions](../README.md)
 | [Sierra](https://jobs.ashbyhq.com/sierra) | [Software Engineer Intern, Agent (Summer 2027)](https://jobs.ashbyhq.com/Sierra/eb8e8b58-394b-43f0-b9bd-4f1407d9aa17) | Singapore |  | 3mo |
 | [Cantina](https://jobs.ashbyhq.com/cantina) | [Research Intern](https://jobs.ashbyhq.com/cantina/4af0a727-71de-4553-aaca-d86bca524c58) | Singapore |  | 3mo |
 | [Rubrik](https://job-boards.greenhouse.io/rubrik) | [Software Engineer (CPD) - Winter Intern](https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537) | Bangalore +1 |  | 3mo |
+| [STR](https://job-boards.greenhouse.io/systemstechnologyresearch) | [Summer 2027 Internship Opportunities – Resume & Information Submission](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4710964006) | Woburn, MA; Arlington, VA; Melbourne, FL; San +7 |  | 3mo |
+| [Workato](https://job-boards.greenhouse.io/workato) | [Intern, Data Engineering](https://www.workato.com/careers?gh_jid=8731177002#open-roles) | Singapore +1 |  | 3mo |
 | [Tower Research Capital](https://job-boards.greenhouse.io/towerresearchcapital) | [Quantitative Researcher Intern, Bachelor's or Master's](https://www.tower-research.com/open-positions/?gh_jid=8168750) | Singapore, Hong Kong, Shanghai, Sydney +4 |  | 3mo |
 | [Tower Research Capital](https://job-boards.greenhouse.io/towerresearchcapital) | [Quantitative Researcher Intern, PhD or Postdoc](https://www.tower-research.com/open-positions/?gh_jid=8168634) | Singapore, Hong Kong, Shanghai, Sydney +4 |  | 3mo |
 | [Pluralis Research](https://jobs.ashbyhq.com/pluralis-research) | [Research Scientist Intern](https://jobs.ashbyhq.com/pluralis-research/c8f78978-a693-4863-bcc0-66af5c3fd0be) | San Francisco +2 |  | 3mo |
@@ -164,8 +168,8 @@ Updated 2026-12-26. Newest first. [Back to all regions](../README.md)
 | [Shopback 2](https://jobs.lever.co/shopback-2) | [Business & Strategy Analyst Intern (Regional Payments)](https://jobs.lever.co/shopback-2/431888d3-d08a-43d8-b6fd-f95c3a5ff076) | Singapore, Singapore +1 |  | 4mo |
 | [Yotta Labs](https://jobs.ashbyhq.com/yotta) | [Research Engineer Intern - AI Systems](https://jobs.ashbyhq.com/yotta/09821a51-fbe6-42a7-a566-0d2b5d40fae3) | United States +3 |  | 4mo |
 | [Atlys](https://jobs.ashbyhq.com/atlys) | [Fulfilment Intern](https://jobs.ashbyhq.com/atlys/b64524ad-e4ab-4e0f-b4fe-f13ffc661a92) | Delhi HQ +1 |  | 4mo |
-| [penumbrainc](https://jobs.lever.co/penumbrainc) | [Clinical Specialist Assistant Intern - Temp](https://jobs.lever.co/penumbrainc/1aaf8e1c-f567-4be9-9f9a-f12ef9604314) | Singapore +1 |  | 4mo |
-| [Fresh Prints](https://job-boards.greenhouse.io/freshprints) | [Inside Sales Intern](https://job-boards.greenhouse.io/freshprints/jobs/6130499004) | India (Remote) +1 |  | 4mo |
+| [penumbrainc](https://jobs.lever.co/penumbrainc) | [Clinical Specialist Assistant Intern - Temp](https://jobs.lever.co/penumbrainc/1aaf8e1c-f567-4be9-9f9a-f12ef9604314) | Singapore +1 |  | 5mo |
+| [Fresh Prints](https://job-boards.greenhouse.io/freshprints) | [Inside Sales Intern](https://job-boards.greenhouse.io/freshprints/jobs/6130499004) | India (Remote) +1 |  | 5mo |
 | [Simular](https://jobs.ashbyhq.com/simular) | [Product & User Operations Intern](https://jobs.ashbyhq.com/simular/77e4a500-e0a9-4c27-835e-4f6b304cdd03) | Singapore |  | 5mo |
 | [Simular](https://jobs.ashbyhq.com/simular) | [Design Engineer Intern](https://jobs.ashbyhq.com/simular/3c53a046-4fc0-4b67-9295-1912abf16262) | Singapore |  | 5mo |
 | [Simular](https://jobs.ashbyhq.com/simular) | [Data Analyst Intern](https://jobs.ashbyhq.com/simular/7147a575-c7da-44d3-a6d6-2cdd4d24b94a) | Singapore |  | 5mo |
