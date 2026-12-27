@@ -6,6 +6,8 @@ Every open internship, co-op and working-student role on **8,239 employer job bo
 - **Visa sponsorship column** (rare in other trackers): ✅ when the post says it sponsors visas (24 roles), ❌ when it says it doesn't, blank when the post doesn't say. Read from the post text by rules, not guessed; always check with the employer.
 - Updated 2026-12-26 12:34 UTC. Data: [internships.csv](internships.csv) / [internships.json](internships.json) (CC BY 4.0).
 
+**Browse by field** (software, data/AI, quant, hardware, product, finance, business) on the web: [dougalpaw.com/internships](https://dougalpaw.com/internships/), including [internships with visa sponsorship](https://dougalpaw.com/internships/visa-sponsorship/).
+
 **Jump to:** [🇺🇸 United States](#united-states) (2,877) · [🇨🇦 Canada](#canada) (117) · [🇬🇧 United Kingdom](#united-kingdom) (226) · [🇪🇺 Europe](#europe) (684) · [🌏 Asia-Pacific, Middle East and other](#asia-pacific-and-other) (262) · [🌐 Remote or location not parsed](#remote-or-unlisted) (429)
 
 <a id="united-states"></a>

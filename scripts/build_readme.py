@@ -50,6 +50,8 @@ Every open internship, co-op and working-student role on **{meta['boardsScanned'
 - **Visa sponsorship column** (rare in other trackers): ✅ when the post says it sponsors visas ({yes:,} roles), ❌ when it says it doesn't, blank when the post doesn't say. Read from the post text by rules, not guessed; always check with the employer.
 - Updated {meta['generatedAt'][:16].replace('T', ' ')} UTC. Data: [internships.csv](internships.csv) / [internships.json](internships.json) (CC BY 4.0).
 
+**Browse by field** (software, data/AI, quant, hardware, product, finance, business) on the web: [dougalpaw.com/internships](https://dougalpaw.com/internships/), including [internships with visa sponsorship](https://dougalpaw.com/internships/visa-sponsorship/).
+
 **Jump to:** {" · ".join(f"[{t}](#{k}) ({len(by[k]):,})" for k, t in REGIONS)}
 """]
 for k, t in REGIONS:
