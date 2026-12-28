@@ -44,7 +44,7 @@ for o in rows:
 top_seasons = ", ".join(f"{s}: {n:,}" for s, n in sorted(seasons.items(), key=lambda x: -x[1])[:3])
 out = [f"""# Internships 2027: {meta['internships']:,} open internships, updated daily
 
-Every open internship, co-op and working-student role on **{meta['boardsScanned']:,} employer job boards** (Greenhouse, Ashby and Lever), read straight from each employer's public job board every day. No sign-up, no reposts, no expired listings: if it's here, it was open this morning.
+Every open internship, co-op and working-student role on **{meta['boardsScanned']:,} employer job boards** (Greenhouse, Ashby and Lever), read straight from each employer's public job board every day. No sign-up, no reposts, no expired listings: if it's here, it was open this morning. Graduating instead? See [new-grad-jobs-2027](https://github.com/dougal-paw/new-grad-jobs-2027) for new-grad, entry-level and junior roles.
 
 - **{fresh:,}** posted in the last 7 days (🆕) · {top_seasons}
 - **Visa sponsorship column** (rare in other trackers): ✅ when the post says it sponsors visas ({yes:,} roles), ❌ when it says it doesn't, blank when the post doesn't say. Read from the post text by rules, not guessed; always check with the employer.
