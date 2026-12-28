@@ -1,63 +1,64 @@
 # 🇨🇦 Canada: 117 open internships
 
-Updated 2026-12-27. Newest first. [Back to all regions](../README.md)
+Updated 2026-12-28. Newest first. [Back to all regions](../README.md)
 
 | Company | Internship | Location | Visa sponsorship | Age |
 |---|---|---|---|---:|
-| [Kensington](https://job-boards.greenhouse.io/kensingtontours) | [Intern - QA & Support](https://job-boards.greenhouse.io/kensingtontours/jobs/5323877007) | Toronto, ON, Canada +1 |  | 🆕 3d |
-| [kepler](https://jobs.lever.co/kepler) | [Guidance, Navigation and Control (GNC) Software Intern (May 2027) (8 months)](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307) | Toronto, Ontario +1 |  | 🆕 4d |
-| [kepler](https://jobs.lever.co/kepler) | [Systems Verification and Validation Intern (May 2027) (8-16 months)](https://jobs.lever.co/kepler/d1c514de-bfb2-463b-a87d-f110ba3a8f25) | Toronto, Ontario +1 |  | 🆕 4d |
-| [Connor, Clark & Lunn Financial Group Ltd.](https://job-boards.greenhouse.io/cclfg) | [Intern, Investment Data Architecture](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4566507009) | Vancouver, British Columbia, Canada |  | 🆕 4d |
-| [MongoDB](https://job-boards.greenhouse.io/mongodb) | [2027 - Sales Intern, Toronto](https://www.mongodb.com/careers/job/?gh_jid=8446170) | Toronto +1 |  | 🆕 5d |
-| [kepler](https://jobs.lever.co/kepler) | [Mechanical Analysis Intern (May 2027) (12 months)](https://jobs.lever.co/kepler/5e0ef66e-59c3-48ba-9315-52f5c50fcd05) | Toronto, Ontario +1 |  | 🆕 5d |
-| [Human Computer Lab](https://jobs.ashbyhq.com/human-computer-lab) | [Intern - Electrical Engineer](https://jobs.ashbyhq.com/human-computer-lab/004ff3a2-7e38-4959-8bd7-48489cbc78f4) | San Francisco +2 |  | 🆕 6d |
-| [Connor, Clark & Lunn Investment Management](https://job-boards.greenhouse.io/cclim) | [Intern, Client Solutions](https://job-boards.greenhouse.io/cclim/jobs/4559393009) | Vancouver, British Columbia, Canada +1 |  | 🆕 6d |
-| [Connor, Clark & Lunn Investment Management](https://job-boards.greenhouse.io/cclim) | [Intern, Client Solutions](https://job-boards.greenhouse.io/cclim/jobs/4540580009) | Toronto, Ontario, Canada |  | 🆕 6d |
-| [SharkNinja](https://job-boards.greenhouse.io/sharkninjaoperatingllc) | [Spring 2027: Social Shark Social Media & Content Co-op, Canada (January to June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4733331006) | Mississauga, Ontario, Canada |  | 10d |
-| [Nuclear Promise X](https://jobs.ashbyhq.com/NPX) | [Software Developer Intern (Coming Soon!)](https://jobs.ashbyhq.com/NPX/048ca8da-bfb9-4454-8147-ac9497629634) | Ontario |  | 10d |
-| [Fever](https://job-boards.greenhouse.io/feverup) | [Candlelight Intern - Vancouver](https://job-boards.eu.greenhouse.io/feverup/jobs/5083258101) | Vancouver |  | 10d |
-| [Fever](https://job-boards.greenhouse.io/feverup) | [Candlelight Production Intern - Vancouver](https://job-boards.eu.greenhouse.io/feverup/jobs/5083295101) | Vancouver |  | 10d |
-| [Cyclic Materials Inc.](https://job-boards.greenhouse.io/cyclicmaterialsinc) | [Operations Intern - Metallurgy Hub500](https://job-boards.greenhouse.io/cyclicmaterialsinc/jobs/4470881009) | Kingston, ON +2 | ❌ No | 10d |
-| [kepler](https://jobs.lever.co/kepler) | [RF Engineering Intern (May 2027) (8-16 months)](https://jobs.lever.co/kepler/ec6697a7-745e-4ed0-90cc-4a812ef50f31) | Toronto, Ontario +1 |  | 11d |
-| [evr](https://jobs.lever.co/evr) | [May 2027 Occupational Health & Hygiene Co-op](https://jobs.lever.co/evr/3408b26f-54d7-41d6-bc52-bf5d60d84390) | Elkford, BC +1 |  | 12d |
-| [evr](https://jobs.lever.co/evr) | [May 2027 Supply Chain Management Co-op](https://jobs.lever.co/evr/0ab0878a-aae5-4599-abe7-f84dd8a0cf5c) | Sparwood, BC +2 |  | 12d |
-| [Orennia](https://job-boards.greenhouse.io/orennia) | [Analytics Intern](https://boards.greenhouse.io/orennia/jobs/5510007008?gh_jid=5510007008) | Calgary Headquarters +1 |  | 13d |
-| [Kensington](https://job-boards.greenhouse.io/kensingtontours) | [Event Intern (12-month)](https://job-boards.greenhouse.io/kensingtontours/jobs/5316042007) | Toronto, ON, Canada +1 |  | 13d |
-| [AlayaCare](https://job-boards.greenhouse.io/alayacare) | [Intern - Fullstack Developer (Python - Summer 2027)](https://alayacare.com/open-positions?gh_jid=8982651002) | Montréal, Quebec, Canada |  | 16d |
-| [Asana](https://job-boards.greenhouse.io/asana) | [Software Engineer Intern](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) | Vancouver, BC +1 |  | 17d |
-| [mirego](https://jobs.lever.co/mirego) | [Stagiaire en développement logiciel - Été 2027](https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf) | Québec, QC +2 |  | 18d |
-| [Jensen Hughes](https://job-boards.greenhouse.io/jensenhughes) | [Intern](https://job-boards.greenhouse.io/jensenhughes/jobs/5475919008) | Mississauga, Ontario, Canada |  | 19d |
-| [evr](https://jobs.lever.co/evr) | [May 2027 Social Responsibility Co-op](https://jobs.lever.co/evr/07f2e2b2-bd62-4420-a171-a333b262255b) | Sparwood, BC +1 |  | 19d |
-| [Rivian and Volkswagen Group Technologies](https://jobs.ashbyhq.com/rivianvw.tech) | [Data Engineering Intern - AI & Analytics (May - December 2027)](https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083) | Toronto, Ontario +1 |  | 24d |
-| [Wayve](https://jobs.ashbyhq.com/wayve) | [Intern, FORGE](https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1) | London, United Kingdom +3 |  | 25d |
-| [Snowflake](https://jobs.ashbyhq.com/snowflake) | [Sales Development Representative Intern (Summer 2027, Toronto)](https://jobs.ashbyhq.com/snowflake/6c1db466-b22f-4f44-afd2-ff9895cec221) | CA-Ontario-Toronto +1 |  | 27d |
-| [evr](https://jobs.lever.co/evr) | [May 2027 Business Administration (Maintenance Excellence) Co-op](https://jobs.lever.co/evr/8abe681c-83b1-4652-a2fe-b2a7c0c9d0b6) | Sparwood, BC +1 |  | 31d |
-| [evr](https://jobs.lever.co/evr) | [May 2027 Desktop Support Co-op](https://jobs.lever.co/evr/303e50c4-a186-4eeb-9a02-841b85972c01) | Sparwood, BC +2 |  | 31d |
-| [evr](https://jobs.lever.co/evr) | [May 2027 Electrical Engineering Co-op](https://jobs.lever.co/evr/a40c749b-f028-496e-afd3-452fa757bf1e) | Sparwood, BC +2 |  | 31d |
-| [evr](https://jobs.lever.co/evr) | [May 2027 Environmental Performance Co-op](https://jobs.lever.co/evr/f3c1ebeb-2f04-4c68-8019-ab5ec9bc216e) | Sparwood, BC +2 |  | 31d |
-| [evr](https://jobs.lever.co/evr) | [May 2027 Environmental Science Co-op](https://jobs.lever.co/evr/eb6cb4ac-53da-45b1-adbd-4dc2e91cf553) | Sparwood, BC +2 |  | 31d |
-| [evr](https://jobs.lever.co/evr) | [May 2027 Finance and Accounting Co-op](https://jobs.lever.co/evr/b5ed1c28-8eda-4f21-a712-51687bc84fae) | Sparwood, BC +2 |  | 31d |
-| [evr](https://jobs.lever.co/evr) | [May 2027 Geology Co-op](https://jobs.lever.co/evr/ce2ca240-0d38-4334-9084-232b3e346896) | Sparwood, BC +2 |  | 31d |
-| [evr](https://jobs.lever.co/evr) | [May 2027 Geotechnical/Geological Engineering Co-op](https://jobs.lever.co/evr/98e05320-fbd2-4f2b-831a-f24df17486db) | Sparwood, BC +2 |  | 31d |
-| [evr](https://jobs.lever.co/evr) | [May 2027 HRIS Co-op](https://jobs.lever.co/evr/6ed96c2b-0419-4b21-ab6b-cafeb4ccabc6) | Vancouver, BC +1 |  | 31d |
-| [evr](https://jobs.lever.co/evr) | [May 2027 Human Resources Co-op](https://jobs.lever.co/evr/312fd297-fbe5-42c4-9212-beab14121766) | Sparwood, BC +2 |  | 31d |
-| [evr](https://jobs.lever.co/evr) | [May 2027 Operational Technology Co-op](https://jobs.lever.co/evr/361fab0a-5009-4b13-a274-f9941b2b5514) | Sparwood, BC +2 |  | 31d |
-| [evr](https://jobs.lever.co/evr) | [May 2027 Process/Chemical Engineering Co-op](https://jobs.lever.co/evr/1b1e768d-faec-4593-bc1b-54c1e1f6ade5) | Sparwood, BC +2 |  | 31d |
-| [evr](https://jobs.lever.co/evr) | [May 2027 Projects/Civil Engineering Co-op](https://jobs.lever.co/evr/0c120814-118c-4dbb-9822-1e85e7b50d17) | Sparwood, BC +2 |  | 31d |
-| [Kensington](https://job-boards.greenhouse.io/kensingtontours) | [Intern - Social Impact](https://job-boards.greenhouse.io/kensingtontours/jobs/5307073007) | Toronto, ON, Canada +1 |  | 34d |
-| [Brave](https://job-boards.greenhouse.io/brave) | [Software Development Intern - Waterloo University - Web3 Core](https://job-boards.greenhouse.io/brave/jobs/8412532) | Canada |  | 34d |
-| [AON3D](https://job-boards.greenhouse.io/aon3d) | [Mechanical Designer Intern](https://job-boards.greenhouse.io/aon3d/jobs/4504779009) | Montréal, Quebec, Canada |  | 37d |
-| [AON3D](https://job-boards.greenhouse.io/aon3d) | [Software Developer Intern](https://job-boards.greenhouse.io/aon3d/jobs/4504702009) | Montréal, Quebec, Canada |  | 37d |
-| [AON3D](https://job-boards.greenhouse.io/aon3d) | [Electrical Engineering Intern](https://job-boards.greenhouse.io/aon3d/jobs/4504768009) | Montréal, Quebec, Canada |  | 38d |
-| [Roblox](https://job-boards.greenhouse.io/roblox) | [[Summer 2027 Canada] Software Engineer Intern, Engine](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) | Vancouver, British Columbia, Canada |  | 39d |
-| [Steel](https://jobs.ashbyhq.com/steel) | [Software Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/steel/5fbdbebf-ddb2-4264-a941-3ab6d475208c) | Toronto +1 |  | 42d |
-| [AutoTrader.ca](https://job-boards.greenhouse.io/autotradercanada) | [Co-op Student](https://job-boards.greenhouse.io/autotradercanada/jobs/8201416003) | Toronto, ON (Canada) +1 |  | 45d |
-| [epwealth](https://jobs.lever.co/epwealth) | [Wealth Management Intern](https://jobs.lever.co/epwealth/bbfc0d39-fa97-4014-8ecf-e370e7083f5a) | Vancouver WA +1 |  | 46d |
-| [LawZero](https://job-boards.greenhouse.io/lawzero) | [Expression of interest : 2027 internships](https://job-boards.greenhouse.io/lawzero/jobs/4484792009) | Berlin; Montreal |  | 51d |
-| [Stripe](https://job-boards.greenhouse.io/stripe) | [Product Design Intern](https://stripe.com/jobs/search?gh_jid=8332683) | Toronto +1 |  | 52d |
-| [Reedsy](https://jobs.ashbyhq.com/reedsy) | [Growth Marketing Intern (Discovery) - Remote](https://jobs.ashbyhq.com/reedsy/5ae9e48e-1b22-431a-baac-1250b37de581) | United Kingdom +7 |  | 52d |
-| [Stripe](https://job-boards.greenhouse.io/stripe) | [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333122) | Toronto +1 |  | 58d |
-| [Stripe](https://job-boards.greenhouse.io/stripe) | [PhD Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8328664) | Toronto +1 |  | 58d |
+| [Kensington](https://job-boards.greenhouse.io/kensingtontours) | [Intern - QA & Support](https://job-boards.greenhouse.io/kensingtontours/jobs/5323877007) | Toronto, ON, Canada +1 |  | 🆕 4d |
+| [kepler](https://jobs.lever.co/kepler) | [Guidance, Navigation and Control (GNC) Software Intern (May 2027) (8 months)](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307) | Toronto, Ontario +1 |  | 🆕 5d |
+| [kepler](https://jobs.lever.co/kepler) | [Systems Verification and Validation Intern (May 2027) (8-16 months)](https://jobs.lever.co/kepler/d1c514de-bfb2-463b-a87d-f110ba3a8f25) | Toronto, Ontario +1 |  | 🆕 5d |
+| [Connor, Clark & Lunn Financial Group Ltd.](https://job-boards.greenhouse.io/cclfg) | [Intern, Investment Data Architecture](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4566507009) | Vancouver, British Columbia, Canada |  | 🆕 5d |
+| [MongoDB](https://job-boards.greenhouse.io/mongodb) | [2027 - Sales Intern, Toronto](https://www.mongodb.com/careers/job/?gh_jid=8446170) | Toronto +1 |  | 🆕 6d |
+| [kepler](https://jobs.lever.co/kepler) | [Mechanical Analysis Intern (May 2027) (12 months)](https://jobs.lever.co/kepler/5e0ef66e-59c3-48ba-9315-52f5c50fcd05) | Toronto, Ontario +1 |  | 🆕 6d |
+| [Human Computer Lab](https://jobs.ashbyhq.com/human-computer-lab) | [Intern - Electrical Engineer](https://jobs.ashbyhq.com/human-computer-lab/004ff3a2-7e38-4959-8bd7-48489cbc78f4) | San Francisco +2 |  | 🆕 7d |
+| [Connor, Clark & Lunn Investment Management](https://job-boards.greenhouse.io/cclim) | [Intern, Client Solutions](https://job-boards.greenhouse.io/cclim/jobs/4559393009) | Vancouver, British Columbia, Canada +1 |  | 🆕 7d |
+| [Connor, Clark & Lunn Investment Management](https://job-boards.greenhouse.io/cclim) | [Intern, Client Solutions](https://job-boards.greenhouse.io/cclim/jobs/4540580009) | Toronto, Ontario, Canada |  | 🆕 7d |
+| [SharkNinja](https://job-boards.greenhouse.io/sharkninjaoperatingllc) | [Spring 2027: Social Shark Social Media & Content Co-op, Canada (January to June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4733331006) | Mississauga, Ontario, Canada |  | 11d |
+| [Nuclear Promise X](https://jobs.ashbyhq.com/NPX) | [Software Developer Intern (Coming Soon!)](https://jobs.ashbyhq.com/NPX/048ca8da-bfb9-4454-8147-ac9497629634) | Ontario |  | 11d |
+| [Fever](https://job-boards.greenhouse.io/feverup) | [Candlelight Intern - Vancouver](https://job-boards.eu.greenhouse.io/feverup/jobs/5083258101) | Vancouver |  | 11d |
+| [Fever](https://job-boards.greenhouse.io/feverup) | [Candlelight Production Intern - Vancouver](https://job-boards.eu.greenhouse.io/feverup/jobs/5083295101) | Vancouver |  | 11d |
+| [Cyclic Materials Inc.](https://job-boards.greenhouse.io/cyclicmaterialsinc) | [Operations Intern - Metallurgy Hub500](https://job-boards.greenhouse.io/cyclicmaterialsinc/jobs/4470881009) | Kingston, ON +2 | ❌ No | 11d |
+| [kepler](https://jobs.lever.co/kepler) | [RF Engineering Intern (May 2027) (8-16 months)](https://jobs.lever.co/kepler/ec6697a7-745e-4ed0-90cc-4a812ef50f31) | Toronto, Ontario +1 |  | 12d |
+| [evr](https://jobs.lever.co/evr) | [May 2027 Occupational Health & Hygiene Co-op](https://jobs.lever.co/evr/3408b26f-54d7-41d6-bc52-bf5d60d84390) | Elkford, BC +1 |  | 13d |
+| [evr](https://jobs.lever.co/evr) | [May 2027 Supply Chain Management Co-op](https://jobs.lever.co/evr/0ab0878a-aae5-4599-abe7-f84dd8a0cf5c) | Sparwood, BC +2 |  | 13d |
+| [Orennia](https://job-boards.greenhouse.io/orennia) | [Analytics Intern](https://boards.greenhouse.io/orennia/jobs/5510007008?gh_jid=5510007008) | Calgary Headquarters +1 |  | 14d |
+| [Kensington](https://job-boards.greenhouse.io/kensingtontours) | [Event Intern (12-month)](https://job-boards.greenhouse.io/kensingtontours/jobs/5316042007) | Toronto, ON, Canada +1 |  | 14d |
+| [AlayaCare](https://job-boards.greenhouse.io/alayacare) | [Intern - Fullstack Developer (Python - Summer 2027)](https://alayacare.com/open-positions?gh_jid=8982651002) | Montréal, Quebec, Canada |  | 17d |
+| [Asana](https://job-boards.greenhouse.io/asana) | [Software Engineer Intern](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) | Vancouver, BC +1 |  | 18d |
+| [mirego](https://jobs.lever.co/mirego) | [Stagiaire en développement logiciel - Été 2027](https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf) | Québec, QC +2 |  | 19d |
+| [Jensen Hughes](https://job-boards.greenhouse.io/jensenhughes) | [Intern](https://job-boards.greenhouse.io/jensenhughes/jobs/5475919008) | Mississauga, Ontario, Canada |  | 20d |
+| [evr](https://jobs.lever.co/evr) | [May 2027 Social Responsibility Co-op](https://jobs.lever.co/evr/07f2e2b2-bd62-4420-a171-a333b262255b) | Sparwood, BC +1 |  | 20d |
+| [Rivian and Volkswagen Group Technologies](https://jobs.ashbyhq.com/rivianvw.tech) | [Data Engineering Intern - AI & Analytics (May - December 2027)](https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083) | Toronto, Ontario +1 |  | 25d |
+| [Wayve](https://jobs.ashbyhq.com/wayve) | [Intern, FORGE](https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1) | London, United Kingdom +3 |  | 26d |
+| [Snowflake](https://jobs.ashbyhq.com/snowflake) | [Sales Development Representative Intern (Summer 2027, Toronto)](https://jobs.ashbyhq.com/snowflake/6c1db466-b22f-4f44-afd2-ff9895cec221) | CA-Ontario-Toronto +1 |  | 28d |
+| [evr](https://jobs.lever.co/evr) | [May 2027 Business Administration (Maintenance Excellence) Co-op](https://jobs.lever.co/evr/8abe681c-83b1-4652-a2fe-b2a7c0c9d0b6) | Sparwood, BC +1 |  | 32d |
+| [evr](https://jobs.lever.co/evr) | [May 2027 Desktop Support Co-op](https://jobs.lever.co/evr/303e50c4-a186-4eeb-9a02-841b85972c01) | Sparwood, BC +2 |  | 32d |
+| [evr](https://jobs.lever.co/evr) | [May 2027 Electrical Engineering Co-op](https://jobs.lever.co/evr/a40c749b-f028-496e-afd3-452fa757bf1e) | Sparwood, BC +2 |  | 32d |
+| [evr](https://jobs.lever.co/evr) | [May 2027 Environmental Performance Co-op](https://jobs.lever.co/evr/f3c1ebeb-2f04-4c68-8019-ab5ec9bc216e) | Sparwood, BC +2 |  | 32d |
+| [evr](https://jobs.lever.co/evr) | [May 2027 Environmental Science Co-op](https://jobs.lever.co/evr/eb6cb4ac-53da-45b1-adbd-4dc2e91cf553) | Sparwood, BC +2 |  | 32d |
+| [evr](https://jobs.lever.co/evr) | [May 2027 Finance and Accounting Co-op](https://jobs.lever.co/evr/b5ed1c28-8eda-4f21-a712-51687bc84fae) | Sparwood, BC +2 |  | 32d |
+| [evr](https://jobs.lever.co/evr) | [May 2027 Geology Co-op](https://jobs.lever.co/evr/ce2ca240-0d38-4334-9084-232b3e346896) | Sparwood, BC +2 |  | 32d |
+| [evr](https://jobs.lever.co/evr) | [May 2027 Geotechnical/Geological Engineering Co-op](https://jobs.lever.co/evr/98e05320-fbd2-4f2b-831a-f24df17486db) | Sparwood, BC +2 |  | 32d |
+| [evr](https://jobs.lever.co/evr) | [May 2027 HRIS Co-op](https://jobs.lever.co/evr/6ed96c2b-0419-4b21-ab6b-cafeb4ccabc6) | Vancouver, BC +1 |  | 32d |
+| [evr](https://jobs.lever.co/evr) | [May 2027 Human Resources Co-op](https://jobs.lever.co/evr/312fd297-fbe5-42c4-9212-beab14121766) | Sparwood, BC +2 |  | 32d |
+| [evr](https://jobs.lever.co/evr) | [May 2027 Operational Technology Co-op](https://jobs.lever.co/evr/361fab0a-5009-4b13-a274-f9941b2b5514) | Sparwood, BC +2 |  | 32d |
+| [evr](https://jobs.lever.co/evr) | [May 2027 Process/Chemical Engineering Co-op](https://jobs.lever.co/evr/1b1e768d-faec-4593-bc1b-54c1e1f6ade5) | Sparwood, BC +2 |  | 32d |
+| [evr](https://jobs.lever.co/evr) | [May 2027 Projects/Civil Engineering Co-op](https://jobs.lever.co/evr/0c120814-118c-4dbb-9822-1e85e7b50d17) | Sparwood, BC +2 |  | 32d |
+| [Kensington](https://job-boards.greenhouse.io/kensingtontours) | [Intern - Social Impact](https://job-boards.greenhouse.io/kensingtontours/jobs/5307073007) | Toronto, ON, Canada +1 |  | 35d |
+| [Charles River Associates](https://job-boards.greenhouse.io/charlesriverassociates) | [(2028 Bachelor's/Master's graduates) Economics Consulting Analyst/Associate Intern (Summer 2027)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8413002) | Toronto, ON, Canada |  | 35d |
+| [Brave](https://job-boards.greenhouse.io/brave) | [Software Development Intern - Waterloo University - Web3 Core](https://job-boards.greenhouse.io/brave/jobs/8412532) | Canada |  | 35d |
+| [AON3D](https://job-boards.greenhouse.io/aon3d) | [Mechanical Designer Intern](https://job-boards.greenhouse.io/aon3d/jobs/4504779009) | Montréal, Quebec, Canada |  | 38d |
+| [AON3D](https://job-boards.greenhouse.io/aon3d) | [Software Developer Intern](https://job-boards.greenhouse.io/aon3d/jobs/4504702009) | Montréal, Quebec, Canada |  | 38d |
+| [AON3D](https://job-boards.greenhouse.io/aon3d) | [Electrical Engineering Intern](https://job-boards.greenhouse.io/aon3d/jobs/4504768009) | Montréal, Quebec, Canada |  | 39d |
+| [Roblox](https://job-boards.greenhouse.io/roblox) | [[Summer 2027 Canada] Software Engineer Intern, Engine](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) | Vancouver, British Columbia, Canada |  | 40d |
+| [Steel](https://jobs.ashbyhq.com/steel) | [Software Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/steel/5fbdbebf-ddb2-4264-a941-3ab6d475208c) | Toronto +1 |  | 43d |
+| [AutoTrader.ca](https://job-boards.greenhouse.io/autotradercanada) | [Co-op Student](https://job-boards.greenhouse.io/autotradercanada/jobs/8201416003) | Toronto, ON (Canada) +1 |  | 46d |
+| [epwealth](https://jobs.lever.co/epwealth) | [Wealth Management Intern](https://jobs.lever.co/epwealth/bbfc0d39-fa97-4014-8ecf-e370e7083f5a) | Vancouver WA +1 |  | 47d |
+| [LawZero](https://job-boards.greenhouse.io/lawzero) | [Expression of interest : 2027 internships](https://job-boards.greenhouse.io/lawzero/jobs/4484792009) | Berlin; Montreal |  | 52d |
+| [Stripe](https://job-boards.greenhouse.io/stripe) | [Product Design Intern](https://stripe.com/jobs/search?gh_jid=8332683) | Toronto +1 |  | 53d |
+| [Reedsy](https://jobs.ashbyhq.com/reedsy) | [Growth Marketing Intern (Discovery) - Remote](https://jobs.ashbyhq.com/reedsy/5ae9e48e-1b22-431a-baac-1250b37de581) | United Kingdom +7 |  | 53d |
+| [Stripe](https://job-boards.greenhouse.io/stripe) | [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333122) | Toronto +1 |  | 59d |
+| [Stripe](https://job-boards.greenhouse.io/stripe) | [PhD Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8328664) | Toronto +1 |  | 59d |
 | [shyftlabs](https://jobs.lever.co/shyftlabs) | [Business Development Intern](https://jobs.lever.co/shyftlabs/402f57f4-ef06-49e2-8ec6-07bc1ea7c4ba) | Toronto, Ontario +1 |  | 2mo |
 | [shyftlabs](https://jobs.lever.co/shyftlabs) | [Graphic Design Intern](https://jobs.lever.co/shyftlabs/b9de405d-1a6b-401e-b093-6a6f81d1ecde) | Toronto, Ontario +1 |  | 2mo |
 | [evr](https://jobs.lever.co/evr) | [May 2027 Mechanical Engineering Co-op](https://jobs.lever.co/evr/d67574c7-5d34-4d4b-83ae-3ef92fb77806) | Sparwood, BC +2 |  | 2mo |
@@ -76,7 +77,6 @@ Updated 2026-12-27. Newest first. [Back to all regions](../README.md)
 | [Lyft](https://job-boards.greenhouse.io/lyft) | [Hardware Field Quality Engineer Intern (Summer 2027)](https://app.careerpuck.com/job-board/lyft/job/8862215002?gh_jid=8862215002) | Longueuil, Canada +1 |  | 2mo |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | [Stagiaire en ingénierie de la qualité terrain, matériel (été 2027)](https://app.careerpuck.com/job-board/lyft/job/8862007002?gh_jid=8862007002) | Longueuil, Canada +1 |  | 2mo |
 | [Pinterest](https://job-boards.greenhouse.io/pinterest) | [Software Engineering Intern 2027 (Toronto)](https://www.pinterestcareers.com/jobs/?gh_jid=8138039) | Toronto, ON, CA |  | 2mo |
-| [Lyft](https://job-boards.greenhouse.io/lyft) | [Business Systems Engineer Intern, Finance Technology (Summer 2027)](https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002) | Toronto, Canada +1 |  | 3mo |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | [Industrialization Engineer Intern (Summer 2027)](https://app.careerpuck.com/job-board/lyft/job/8817930002?gh_jid=8817930002) | Longueuil, Canada +1 |  | 3mo |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | [Stagiaire en ingénierie d'industrialisation (été 2027)](https://app.careerpuck.com/job-board/lyft/job/8817932002?gh_jid=8817932002) | Longueuil, Canada +1 |  | 3mo |
 | [extremenetworks](https://jobs.lever.co/extremenetworks) | [Multimedia Project Management - Intern](https://jobs.lever.co/extremenetworks/5cb8361e-6415-4fcd-a51c-73c73c7049db) | Thornhill, Canada +1 |  | 3mo |
