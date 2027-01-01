@@ -940,7 +940,7 @@ Newest 150 of 429.
 
 ## How it works
 
-A daily GitHub Action reads the public job-board APIs of the companies listed in [ats-job-boards](https://github.com/dougal-paw/ats-job-boards) (an open directory of 8,000+ boards) and keeps every role whose title (or job type) says intern, internship, co-op, working student, Praktikum, stage or industrial placement. Visa statements use the same rules as [companies that sponsor visas](https://github.com/dougal-paw/companies-that-sponsor-visas).
+A daily GitHub Action reads the public job-board APIs of the companies listed in [ats-job-boards](https://github.com/dougal-paw/ats-job-boards) (an open directory of 8,000+ boards) and keeps every role whose title (or job type) says intern, internship, co-op, working student, Praktikum, stage or industrial placement. Visa statements use the same rules as [companies that sponsor visas](https://github.com/dougal-paw/companies-that-sponsor-visas). Looking in the UK? [UK visa sponsor jobs](https://github.com/dougal-paw/uk-visa-sponsor-jobs) checks each employer against the Home Office register of licensed sponsors.
 
 - Missing a company? [Open an issue](../../issues) with its Greenhouse, Ashby or Lever job-board link and it'll be picked up.
 - Want the full job descriptions, salary ranges or your own filters as JSON/CSV? The [ATS Jobs Feed](https://apify.com/dougalpaw/ats-jobs-feed) Apify Actor covers every job on these boards (paid per job, $0.002).
