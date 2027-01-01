@@ -1,10 +1,76 @@
 {
 "meta": {
-"generatedAt": "2026-12-31T14:11:32Z",
+"generatedAt": "2027-01-01T14:41:00Z",
 "boardsScanned": 8176,
-"internships": 4436
+"internships": 4422
 },
 "internships": [
+{
+"title": "Growth & Marketing Intern / New Graduate",
+"url": "https://jobs.ashbyhq.com/Clera/220318b0-3382-4e64-a38c-7e830ebd6290",
+"posted": "2027-01-01",
+"locs": [
+"San Francisco",
+"United States"
+],
+"remote": false,
+"company": "Clera",
+"ats": "ashby",
+"board": "https://jobs.ashbyhq.com/clera",
+"countries": [
+"United States"
+],
+"visa": "offered",
+"visa_quote": "Visa sponsorship is available.",
+"season": ""
+},
+{
+"title": "2027 Summer Intern, AI Wireless Research",
+"url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002",
+"posted": "2026-12-31",
+"locs": [
+"6105 Tennyson Pkwy, Suite 300, Plano TX 75024"
+],
+"company": "Samsung Research America Internship",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/samsungresearchamericainternship",
+"countries": [],
+"visa": null,
+"visa_quote": "",
+"season": "Summer 2027"
+},
+{
+"title": "2027 Summer Intern, Information-Theoretic Foundations of On-Device Intelligence  ",
+"url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993715002",
+"posted": "2026-12-31",
+"locs": [
+"6105 Tennyson Pkwy, Suite 300, Plano TX 75024"
+],
+"company": "Samsung Research America Internship",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/samsungresearchamericainternship",
+"countries": [],
+"visa": null,
+"visa_quote": "",
+"season": "Summer 2027"
+},
+{
+"title": "Prometheus Summer Internship - Promethean Services (HR) and Learning & Development",
+"url": "https://job-boards.greenhouse.io/prometheusrealestategroup/jobs/8247867003",
+"posted": "2026-12-31",
+"locs": [
+"San Mateo, California, United States"
+],
+"company": "Prometheus Real Estate Group",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/prometheusrealestategroup",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
 {
 "title": "2027 Summer Internship - NODA AI",
 "url": "https://jobs.ashbyhq.com/noda-ai/22ec91cc-ce2a-4967-ab55-46ccbb712be1",
@@ -43,6 +109,76 @@
 "visa": "not-offered",
 "visa_quote": "WE CANNOT PROVIDE VISA SPONSORSHIP",
 "season": ""
+},
+{
+"title": "Business Development Intern",
+"url": "https://job-boards.greenhouse.io/elitedentalpartnersllc/jobs/5342022007",
+"posted": "2026-12-31",
+"locs": [
+"Chicago, Illinois, United States"
+],
+"company": "Elite Dental Partners",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/elitedentalpartnersllc",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Civil Engineering Internship - Summer 2027",
+"url": "https://job-boards.greenhouse.io/atwellinternships/jobs/5341977007",
+"posted": "2026-12-31",
+"locs": [
+"Bonita Springs, Florida, United States; Fort Myers, Florida, United States; Palm Beach Gardens, Florida, United States; Tampa, Florida, United States",
+"Miami, Florida, United States"
+],
+"company": "Atwell Internships",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/atwellinternships",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": "Summer 2027"
+},
+{
+"title": "Land Surveying Internship - Summer 2027",
+"url": "https://job-boards.greenhouse.io/atwellinternships/jobs/5342025007",
+"posted": "2026-12-31",
+"locs": [
+"Fort Worth, Texas, United States",
+"Atwell"
+],
+"company": "Atwell Internships",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/atwellinternships",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": "Summer 2027"
+},
+{
+"title": "Land Surveying Internship - Summer 2027",
+"url": "https://job-boards.greenhouse.io/atwellinternships/jobs/5341983007",
+"posted": "2026-12-31",
+"locs": [
+"Broadview Heights, Ohio, United States"
+],
+"company": "Atwell Internships",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/atwellinternships",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": "Summer 2027"
 },
 {
 "title": "Marketing Intern",
@@ -227,11 +363,11 @@
 },
 {
 "title": "Spacecraft Operations Intern Summer 2027",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8246867003",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8246878003",
 "posted": "2026-12-30",
 "locs": [
-"Long Beach, CA",
-"Long Beach, California, United States"
+"Littleton, CO",
+"Littleton, Colorado, United States"
 ],
 "company": "Rocket Lab Corporation",
 "ats": "greenhouse",
@@ -245,11 +381,11 @@
 },
 {
 "title": "Spacecraft Operations Intern Summer 2027",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8246878003",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8246867003",
 "posted": "2026-12-30",
 "locs": [
-"Littleton, CO",
-"Littleton, Colorado, United States"
+"Long Beach, CA",
+"Long Beach, California, United States"
 ],
 "company": "Rocket Lab Corporation",
 "ats": "greenhouse",
@@ -275,6 +411,23 @@
 "board": "https://jobs.ashbyhq.com/prosus",
 "countries": [
 "Netherlands"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Pharmacy Intern",
+"url": "https://oscarhealth.com/careers/jobs?gh_jid=8521556",
+"posted": "2026-12-30",
+"locs": [
+"New York, New York, United States"
+],
+"company": "Oscar Health",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/oscar",
+"countries": [
+"United States"
 ],
 "visa": null,
 "visa_quote": "",
@@ -1171,6 +1324,24 @@
 "season": ""
 },
 {
+"title": "Graphic Design Intern",
+"url": "https://traderepublic.com/en-de/about?jobId=8243790003&gh_jid=8243790003",
+"posted": "2026-12-28",
+"locs": [
+"Headquarter",
+"Berlin, Berlin, Germany"
+],
+"company": "Trade Republic",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/traderepublicbank",
+"countries": [
+"Germany"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
 "title": "Program Management Intern",
 "url": "https://job-boards.greenhouse.io/trace3/jobs/8517788?gh_jid=8517788",
 "posted": "2026-12-28",
@@ -1371,6 +1542,38 @@
 "countries": [
 "Germany"
 ],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Working Student (f/m/d) Domain Compliance & Policy",
+"url": "https://job-boards.eu.greenhouse.io/ionos2/jobs/5088597101",
+"posted": "2026-12-28",
+"locs": [
+"Hinterm Hauptbahnhof 3-5, 76137 Karlsruhe",
+"IONOS SE"
+],
+"company": "IONOS EN",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/ionos2",
+"countries": [],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Working Student (f/m/d) Domain Operations",
+"url": "https://job-boards.eu.greenhouse.io/ionos2/jobs/5089407101",
+"posted": "2026-12-28",
+"locs": [
+"Karlsruhe",
+"IONOS SE"
+],
+"company": "IONOS EN",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/ionos2",
+"countries": [],
 "visa": null,
 "visa_quote": "",
 "season": ""
@@ -1887,24 +2090,6 @@
 "season": ""
 },
 {
-"title": "Product Engineer Intern, Mobile",
-"url": "https://jobs.ashbyhq.com/Clera/07b5eb62-a8b8-418e-87a3-b18a9201b20a",
-"posted": "2026-12-27",
-"locs": [
-"United States"
-],
-"remote": false,
-"company": "Clera",
-"ats": "ashby",
-"board": "https://jobs.ashbyhq.com/clera",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
 "title": "Werkstudent Content & Brand (m/w/d)",
 "url": "https://jobs.ashbyhq.com/Clera/d67d29be-fc00-4881-9a21-2d740b899a14",
 "posted": "2026-12-27",
@@ -2313,24 +2498,6 @@
 "countries": [
 "France",
 "United Kingdom"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Marketing Intern ",
-"url": "https://boards.eu.greenhouse.io/openup/jobs/5088533101?gh_jid=5088533101",
-"posted": "2026-12-24",
-"locs": [
-"Amsterdam",
-"Amsterdam, North Holland, Netherlands"
-],
-"company": "OpenUp",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/openup",
-"countries": [
-"Netherlands"
 ],
 "visa": null,
 "visa_quote": "",
@@ -4807,6 +4974,23 @@
 "season": ""
 },
 {
+"title": "Product Design Intern",
+"url": "https://oscarhealth.com/careers/jobs?gh_jid=8484120",
+"posted": "2026-12-21",
+"locs": [
+"New York, New York, United States"
+],
+"company": "Oscar Health",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/oscar",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
 "title": "2027 Engineering Intern – MS/PhD – Infrastructure (Data Foundry)",
 "url": "https://motional.com/open-positions/?gh_jid=8238599003#/8238599003",
 "posted": "2026-12-21",
@@ -5298,6 +5482,41 @@
 "season": ""
 },
 {
+"title": "Intern, Client Solutions",
+"url": "https://job-boards.greenhouse.io/cclim/jobs/4559393009",
+"posted": "2026-12-21",
+"locs": [
+"Vancouver, British Columbia, Canada",
+"Toronto, Ontario, Canada"
+],
+"company": "Connor, Clark & Lunn Investment Management",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/cclim",
+"countries": [
+"Canada"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Intern, Client Solutions",
+"url": "https://job-boards.greenhouse.io/cclim/jobs/4540580009",
+"posted": "2026-12-21",
+"locs": [
+"Toronto, Ontario, Canada"
+],
+"company": "Connor, Clark & Lunn Investment Management",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/cclim",
+"countries": [
+"Canada"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
 "title": "Security Researcher - Intern",
 "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6251277004",
 "posted": "2026-12-21",
@@ -5738,23 +5957,6 @@
 "company": "Revolution Medicines",
 "ats": "greenhouse",
 "board": "https://job-boards.greenhouse.io/revolutionmedicines",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Government Affairs Intern",
-"url": "https://job-boards.greenhouse.io/renaissancelearning-nam/jobs/5508493008",
-"posted": "2026-12-18",
-"locs": [
-"Remote - US"
-],
-"company": "Renaissance Learning North America",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/renaissancelearning-nam",
 "countries": [
 "United States"
 ],
@@ -6848,7 +7050,8 @@
 "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8498226",
 "posted": "2026-12-17",
 "locs": [
-"Greenwich, Connecticut, United States"
+"Greenwich, Connecticut, United States",
+"United States"
 ],
 "company": "Schonfeld",
 "ats": "greenhouse",
@@ -6940,24 +7143,6 @@
 "company": "Revolution Medicines",
 "ats": "greenhouse",
 "board": "https://job-boards.greenhouse.io/revolutionmedicines",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Software Engineer Intern — AI Foundry & Digital Growth",
-"url": "https://job-boards.greenhouse.io/prophet/jobs/4765482005",
-"posted": "2026-12-17",
-"locs": [
-"New York",
-"New York, New York, United States"
-],
-"company": "Prophet",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/prophet",
 "countries": [
 "United States"
 ],
@@ -7411,6 +7596,25 @@
 "season": ""
 },
 {
+"title": "Operations Intern - Metallurgy Hub500",
+"url": "https://job-boards.greenhouse.io/cyclicmaterialsinc/jobs/4470881009",
+"posted": "2026-12-17",
+"locs": [
+"Kingston, ON",
+"Kingston",
+"Toronto, Ontario, Canada"
+],
+"company": "Cyclic Materials Inc.",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/cyclicmaterialsinc",
+"countries": [
+"Canada"
+],
+"visa": "not-offered",
+"visa_quote": "Applicants for roles in Canada or the United States must be authorized to work in the applicable country without current or future sponsorship from Cyclic Materials, including for an H1-B visa, F-1 vi",
+"season": ""
+},
+{
 "title": "Internship - Marketing & Events (m/f/d)",
 "url": "https://jobs.ashbyhq.com/bliro/c804ea37-d506-4bea-81b1-38e3950b160f",
 "posted": "2026-12-17",
@@ -7683,7 +7887,7 @@
 },
 {
 "title": "MBA Intern",
-"url": "https://job-boards.greenhouse.io/vulcanelements/jobs/5510802008",
+"url": "https://job-boards.greenhouse.io/vulcanelements/jobs/5502998008",
 "posted": "2026-12-16",
 "locs": [
 "Research Triangle Park, NC",
@@ -7701,7 +7905,7 @@
 },
 {
 "title": "MBA Intern",
-"url": "https://job-boards.greenhouse.io/vulcanelements/jobs/5502998008",
+"url": "https://job-boards.greenhouse.io/vulcanelements/jobs/5510802008",
 "posted": "2026-12-16",
 "locs": [
 "Research Triangle Park, NC",
@@ -7765,6 +7969,78 @@
 "company": "Venti Technologies",
 "ats": "ashby",
 "board": "https://jobs.ashbyhq.com/GoVenti",
+"countries": [
+"Singapore"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Brand & Creative Intern",
+"url": "https://job-boards.greenhouse.io/trustbank/jobs/8236746003",
+"posted": "2026-12-16",
+"locs": [
+"Singapore",
+"Singapore, Central Singapore, Singapore"
+],
+"company": "Trust Bank",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/trustbank",
+"countries": [
+"Singapore"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Design Creative Intern",
+"url": "https://job-boards.greenhouse.io/trustbank/jobs/8236748003",
+"posted": "2026-12-16",
+"locs": [
+"Singapore",
+"Singapore, Central Singapore, Singapore"
+],
+"company": "Trust Bank",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/trustbank",
+"countries": [
+"Singapore"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Technology Intern (Backend Engineering)",
+"url": "https://job-boards.greenhouse.io/trustbank/jobs/8236742003",
+"posted": "2026-12-16",
+"locs": [
+"Singapore",
+"Singapore, Central Singapore, Singapore"
+],
+"company": "Trust Bank",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/trustbank",
+"countries": [
+"Singapore"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Technology Intern (Mobile Engineering)",
+"url": "https://job-boards.greenhouse.io/trustbank/jobs/8236744003",
+"posted": "2026-12-16",
+"locs": [
+"Singapore",
+"Singapore, Central Singapore, Singapore"
+],
+"company": "Trust Bank",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/trustbank",
 "countries": [
 "Singapore"
 ],
@@ -10426,24 +10702,6 @@
 "season": ""
 },
 {
-"title": "Summer Analyst, Private Debt (2028)",
-"url": "https://job-boards.greenhouse.io/audaxprivatedebt/jobs/4764330005",
-"posted": "2026-12-15",
-"locs": [
-"New York, NY",
-"New City, New York, United States"
-],
-"company": "Audax Private Debt",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/audaxprivatedebt",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
 "title": "Software Engineer Intern",
 "url": "https://jobs.ashbyhq.com/atalanta/52011b21-df9a-4304-81a9-005a79f55335",
 "posted": "2026-12-15",
@@ -11594,6 +11852,24 @@
 "season": ""
 },
 {
+"title": "ML PhD Intern - LLMs & Generative AI",
+"url": "https://job-boards.greenhouse.io/truveta/jobs/6290567004",
+"posted": "2026-12-11",
+"locs": [
+"Seattle, WA",
+"Seattle, Washington, United States"
+],
+"company": "Truveta",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/truveta",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
 "title": "Human-Centered AI Research Intern, Human Computer Interaction",
 "url": "https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e",
 "posted": "2026-12-11",
@@ -11697,23 +11973,6 @@
 "company": "Rocket Lab Corporation",
 "ats": "greenhouse",
 "board": "https://job-boards.greenhouse.io/rocketlab",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
-},
-{
-"title": "Financial Reporting Intern (Summer 2027)",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src=&gh_jid=8475675",
-"posted": "2026-12-11",
-"locs": [
-"Menlo Park, CA"
-],
-"company": "Robinhood",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/robinhood",
 "countries": [
 "United States"
 ],
@@ -12378,7 +12637,7 @@
 },
 {
 "title": "MBA Technical Strategy and Operations Intern",
-"url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980589002",
+"url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980509002",
 "posted": "2026-12-11",
 "locs": [
 "San Francisco, CA",
@@ -12396,7 +12655,7 @@
 },
 {
 "title": "MBA Technical Strategy and Operations Intern",
-"url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980509002",
+"url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980589002",
 "posted": "2026-12-11",
 "locs": [
 "San Francisco, CA",
@@ -12590,23 +12849,6 @@
 "season": ""
 },
 {
-"title": "Intern - Fullstack Developer (Python - Summer 2027) ",
-"url": "https://alayacare.com/open-positions?gh_jid=8982651002",
-"posted": "2026-12-11",
-"locs": [
-"Montréal, Quebec, Canada"
-],
-"company": "AlayaCare",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/alayacare",
-"countries": [
-"Canada"
-],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
-},
-{
 "title": "Toys | Sales Intern ",
 "url": "https://jobs.ashbyhq.com/zuru/ce131172-be1c-4ae4-959a-6d7a3c04c7da",
 "posted": "2026-12-10",
@@ -12630,7 +12872,8 @@
 "url": "https://www.workato.com/careers?gh_jid=8971856002#open-roles",
 "posted": "2026-12-10",
 "locs": [
-"Singapore"
+"Singapore",
+"6 Temasek Boulevard, Suntec Tower 4, #22-01/02/03/06, Singapore 038986"
 ],
 "company": "Workato",
 "ats": "greenhouse",
@@ -13181,6 +13424,24 @@
 "season": ""
 },
 {
+"title": "Working Student (f/m/d) 1st & 2nd Level IT Support",
+"url": "https://job-boards.eu.greenhouse.io/ionos2/jobs/5074414101",
+"posted": "2026-12-10",
+"locs": [
+"Revaler Straße 28-31, 10245 Berlin",
+"IONOS SE"
+],
+"company": "IONOS EN",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/ionos2",
+"countries": [
+"Germany"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
 "title": "Autonomy Engineer, Data - 2027 Internship",
 "url": "https://jobs.lever.co/humble-robotics/01948ad0-47d3-48c0-9961-340c0d8e6aeb",
 "posted": "2026-12-10",
@@ -13717,10 +13978,10 @@
 },
 {
 "title": "Intern, Supply Chain - Summer 2027 ",
-"url": "https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007",
+"url": "https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007",
 "posted": "2026-12-09",
 "locs": [
-"Phoenix, AZ"
+"Newark, CA"
 ],
 "company": "Lucid Motors",
 "ats": "greenhouse",
@@ -13734,10 +13995,10 @@
 },
 {
 "title": "Intern, Supply Chain - Summer 2027 ",
-"url": "https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007",
+"url": "https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007",
 "posted": "2026-12-09",
 "locs": [
-"Newark, CA"
+"Phoenix, AZ"
 ],
 "company": "Lucid Motors",
 "ats": "greenhouse",
@@ -13989,8 +14250,7 @@
 "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5072571101",
 "posted": "2026-12-09",
 "locs": [
-"Pakistan - Remote",
-"Remote Non-EU"
+"Pakistan - Remote"
 ],
 "company": "Bybit",
 "ats": "greenhouse",
@@ -14826,10 +15086,10 @@
 },
 {
 "title": "Intern/Co-op – Landscape Architecture + Planning (Summer 2027)",
-"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4532289009",
+"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4532273009",
 "posted": "2026-12-08",
 "locs": [
-"Arlington, VA"
+"Doylestown, PA"
 ],
 "company": "Langan Engineering & Environmental Services",
 "ats": "greenhouse",
@@ -14843,10 +15103,10 @@
 },
 {
 "title": "Intern/Co-op – Landscape Architecture + Planning (Summer 2027)",
-"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4532273009",
+"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4532289009",
 "posted": "2026-12-08",
 "locs": [
-"Doylestown, PA"
+"Arlington, VA"
 ],
 "company": "Langan Engineering & Environmental Services",
 "ats": "greenhouse",
@@ -15037,6 +15297,22 @@
 "season": ""
 },
 {
+"title": "Working student (f/m/d) - Compensation & Benefits",
+"url": "https://job-boards.eu.greenhouse.io/ionos2/jobs/5072620101",
+"posted": "2026-12-08",
+"locs": [
+"Hinterm Hauptbahnhof 3-5, 76137 Karlsruhe",
+"IONOS SE"
+],
+"company": "IONOS EN",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/ionos2",
+"countries": [],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
 "title": "People Experience and Development Intern",
 "url": "https://jobs.lever.co/insiderone/f4056661-9825-4709-9457-65d1071afe4e",
 "posted": "2026-12-08",
@@ -15197,6 +15473,23 @@
 "ats": "greenhouse",
 "board": "https://job-boards.greenhouse.io/datacamp",
 "countries": [],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Supply Chain Intern",
+"url": "https://job-boards.greenhouse.io/clenera/jobs/5320504007",
+"posted": "2026-12-08",
+"locs": [
+"Boise, Idaho, United States"
+],
+"company": "Clēnera, LLC",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/clenera",
+"countries": [
+"United States"
+],
 "visa": null,
 "visa_quote": "",
 "season": ""
@@ -16134,7 +16427,8 @@
 "url": "https://job-boards.greenhouse.io/attainsports/jobs/5504447008",
 "posted": "2026-12-07",
 "locs": [
-"Bowie, MD"
+"Bowie, MD",
+"Bowie, Maryland, United States"
 ],
 "company": "Attain Sports",
 "ats": "greenhouse",
@@ -16475,24 +16769,6 @@
 "season": ""
 },
 {
-"title": "Legal Intern, Contracts - Spring 2027",
-"url": "https://www.golden-careers.com/jobs/4761087005?gh_jid=4761087005",
-"posted": "2026-12-05",
-"locs": [
-"Remote",
-"Woodland Hills, California, United States"
-],
-"company": "Golden Hippo",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/goldenhippo",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": "Spring 2027"
-},
-{
 "title": "Corporate Development Intern",
 "url": "https://job-boards.greenhouse.io/xometry/jobs/5317293007",
 "posted": "2026-12-04",
@@ -16653,6 +16929,24 @@
 "board": "https://jobs.lever.co/tri",
 "countries": [
 "United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Talent Retention Intern",
+"url": "https://traderepublic.com/en-de/about?jobId=8225376003&gh_jid=8225376003",
+"posted": "2026-12-04",
+"locs": [
+"Headquarter",
+"Berlin, Berlin, Germany"
+],
+"company": "Trade Republic",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/traderepublicbank",
+"countries": [
+"Germany"
 ],
 "visa": null,
 "visa_quote": "",
@@ -16882,24 +17176,6 @@
 "season": ""
 },
 {
-"title": "Survey Rod Person Intern",
-"url": "https://job-boards.greenhouse.io/mackaysposito/jobs/4532055009",
-"posted": "2026-12-04",
-"locs": [
-"New Orleans, LA",
-"Mandeville, Louisiana, United States"
-],
-"company": "MacKay",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/mackaysposito",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
 "title": "Countries Intern (6 - 12 month Internship)",
 "url": "https://job-boards.greenhouse.io/luno/jobs/8445682",
 "posted": "2026-12-04",
@@ -17091,7 +17367,7 @@
 },
 {
 "title": "Intern: Accounting",
-"url": "https://www.equipmentshare.com/careers/openings/?gh_jid=8446892",
+"url": "https://www.equipmentshare.com/careers/openings/?gh_jid=8446717",
 "posted": "2026-12-04",
 "locs": [
 "Columbia, MO (Headquarters)",
@@ -17109,7 +17385,7 @@
 },
 {
 "title": "Intern: Accounting",
-"url": "https://www.equipmentshare.com/careers/openings/?gh_jid=8446717",
+"url": "https://www.equipmentshare.com/careers/openings/?gh_jid=8446892",
 "posted": "2026-12-04",
 "locs": [
 "Columbia, MO (Headquarters)",
@@ -17513,21 +17789,6 @@
 "season": ""
 },
 {
-"title": "Curation Internship - Summer 2027",
-"url": "https://boards.greenhouse.io/opensesame/jobs/8444587?gh_jid=8444587",
-"posted": "2026-12-03",
-"locs": [
-"Remote"
-],
-"company": "OpenSesame",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/opensesame",
-"countries": [],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
-},
-{
 "title": "[NEOWIZ Taiwan] Fandom & Community Marketing Intern",
 "url": "https://jobs.lever.co/neowiz/34114fc5-fccd-4d2c-8823-af07045e759e",
 "posted": "2026-12-03",
@@ -17705,23 +17966,6 @@
 "season": "Summer 2027"
 },
 {
-"title": "Crisis, Conflict and Arms Division Intern",
-"url": "https://job-boards.greenhouse.io/humanrightswatch/jobs/8970415002",
-"posted": "2026-12-03",
-"locs": [
-"London, England, United Kingdom"
-],
-"company": "Human Rights Watch",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/humanrightswatch",
-"countries": [
-"United Kingdom"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
 "title": "Quality Control (QC) Intern",
 "url": "https://job-boards.greenhouse.io/genscript/jobs/5316104007",
 "posted": "2026-12-03",
@@ -17815,8 +18059,7 @@
 "url": "https://www.clintonfoundation.org/careers/apply/?gh_jid=8221691003",
 "posted": "2026-12-03",
 "locs": [
-"New York, New York",
-"New York, New York, United States"
+"New York, New York"
 ],
 "company": "Clinton Foundation",
 "ats": "greenhouse",
@@ -17929,7 +18172,8 @@
 "url": "https://www.workato.com/careers?gh_jid=8952408002#open-roles",
 "posted": "2026-12-02",
 "locs": [
-"Singapore"
+"Singapore",
+"6 Temasek Boulevard, Suntec Tower 4, #22-01/02/03/06, Singapore 038986"
 ],
 "company": "Workato",
 "ats": "greenhouse",
@@ -18034,6 +18278,23 @@
 "visa": null,
 "visa_quote": "",
 "season": "Summer 2027"
+},
+{
+"title": "UX Research Intern",
+"url": "https://www.sagesure.com/careers/current-job-openings/?gh_jid=4728685006",
+"posted": "2026-12-02",
+"locs": [
+"Jersey City, New Jersey, United States"
+],
+"company": "SageSure",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/sagesure",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
 },
 {
 "title": "Software Engineering Intern - Applications, Infotainment & Mobile (May/June - December 2027)",
@@ -18239,10 +18500,10 @@
 },
 {
 "title": "Intern/Co-op - GIS (Summer 2027)",
-"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519474009",
+"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519576009",
 "posted": "2026-12-02",
 "locs": [
-"Charlotte, NC"
+"Denver, Colorado, United States"
 ],
 "company": "Langan Engineering & Environmental Services",
 "ats": "greenhouse",
@@ -18273,10 +18534,10 @@
 },
 {
 "title": "Intern/Co-op - GIS (Summer 2027)",
-"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519576009",
+"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519474009",
 "posted": "2026-12-02",
 "locs": [
-"Denver, Colorado, United States"
+"Charlotte, NC"
 ],
 "company": "Langan Engineering & Environmental Services",
 "ats": "greenhouse",
@@ -19261,132 +19522,11 @@
 "season": "Summer 2027"
 },
 {
-"title": "Capital Markets Intern (Summer 2027)",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892",
-"posted": "2026-12-01",
-"locs": [
-"New York, NY"
-],
-"company": "Robinhood",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/robinhood",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
-},
-{
-"title": "Corporate and Commercial Legal Intern (Summer 2027)",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8415840?t=gh_src=&gh_jid=8415840",
-"posted": "2026-12-01",
-"locs": [
-"Washington, DC"
-],
-"company": "Robinhood",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/robinhood",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
-},
-{
-"title": "Corporate Systems Intern (Summer 2027)",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411",
-"posted": "2026-12-01",
-"locs": [
-"Menlo Park, CA"
-],
-"company": "Robinhood",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/robinhood",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
-},
-{
-"title": "Corporate Treasury Operations Intern (Summer 2027)",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835",
-"posted": "2026-12-01",
-"locs": [
-"New York, NY; Washington, DC",
-"New York, NY",
-"Washington, DC"
-],
-"company": "Robinhood",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/robinhood",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
-},
-{
-"title": "Crypto Compliance Intern (Summer 2027)",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058",
-"posted": "2026-12-01",
-"locs": [
-"New York, NY"
-],
-"company": "Robinhood",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/robinhood",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
-},
-{
-"title": "Crypto Legal Intern (Summer 2027)",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8417792?t=gh_src=&gh_jid=8417792",
-"posted": "2026-12-01",
-"locs": [
-"Washington, DC"
-],
-"company": "Robinhood",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/robinhood",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
-},
-{
 "title": "Enterprise Risk Management Intern (Summer 2027)",
 "url": "https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src=&gh_jid=8421861",
 "posted": "2026-12-01",
 "locs": [
 "Washington, DC"
-],
-"company": "Robinhood",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/robinhood",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
-},
-{
-"title": "Enterprise Security Intern (Summer 2027)",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312",
-"posted": "2026-12-01",
-"locs": [
-"Menlo Park, CA"
 ],
 "company": "Robinhood",
 "ats": "greenhouse",
@@ -19418,99 +19558,11 @@
 "season": "Summer 2027"
 },
 {
-"title": "Financial Analyst Intern (Summer 2027)",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220",
-"posted": "2026-12-01",
-"locs": [
-"New York, NY"
-],
-"company": "Robinhood",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/robinhood",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
-},
-{
-"title": "Government Affairs Intern (Summer 2027)",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src=&gh_jid=8415762",
-"posted": "2026-12-01",
-"locs": [
-"Washington, DC"
-],
-"company": "Robinhood",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/robinhood",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
-},
-{
-"title": "Internal Audit Intern (Summer 2027)",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547",
-"posted": "2026-12-01",
-"locs": [
-"Chicago, IL; Menlo Park, CA",
-"Chicago, IL",
-"Menlo Park, CA"
-],
-"company": "Robinhood",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/robinhood",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
-},
-{
-"title": "Internal Communications Intern (Summer 2027)",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429",
-"posted": "2026-12-01",
-"locs": [
-"New York, NY"
-],
-"company": "Robinhood",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/robinhood",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
-},
-{
 "title": "Investor Relations Intern (Summer 2027)",
 "url": "https://boards.greenhouse.io/robinhood/jobs/8421891?t=gh_src=&gh_jid=8421891",
 "posted": "2026-12-01",
 "locs": [
 "New York, NY"
-],
-"company": "Robinhood",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/robinhood",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
-},
-{
-"title": "Product Design Intern (Summer 2027)",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644",
-"posted": "2026-12-01",
-"locs": [
-"New York, NY",
-"Menlo Park, CA"
 ],
 "company": "Robinhood",
 "ats": "greenhouse",
@@ -19530,24 +19582,6 @@
 "New York, NY; Washington, DC",
 "New York, NY",
 "Washington, DC"
-],
-"company": "Robinhood",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/robinhood",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
-},
-{
-"title": "Software Engineering Intern, iOS (Summer 2027)",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
-"posted": "2026-12-01",
-"locs": [
-"Menlo Park, CA",
-"New York, NY"
 ],
 "company": "Robinhood",
 "ats": "greenhouse",
@@ -19650,21 +19684,6 @@
 "visa": null,
 "visa_quote": "",
 "season": ""
-},
-{
-"title": "AI Internship - Summer 2027",
-"url": "https://boards.greenhouse.io/opensesame/jobs/8435502?gh_jid=8435502",
-"posted": "2026-12-01",
-"locs": [
-"Remote"
-],
-"company": "OpenSesame",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/opensesame",
-"countries": [],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
 },
 {
 "title": "Intern (IT) - SF",
@@ -20633,8 +20652,7 @@
 "url": "https://job-boards.greenhouse.io/woolpert/jobs/4426161009",
 "posted": "2026-11-30",
 "locs": [
-"Boston, MA",
-"Braintree, Massachusetts, United States"
+"Boston, MA"
 ],
 "company": "Woolpert",
 "ats": "greenhouse",
@@ -20642,8 +20660,8 @@
 "countries": [
 "United States"
 ],
-"visa": "not-offered",
-"visa_quote": "Woolpert is unable to provide visa sponsorship for this position.",
+"visa": null,
+"visa_quote": "",
 "season": "Summer 2027"
 },
 {
@@ -21774,61 +21792,6 @@
 "season": "Summer 2027"
 },
 {
-"title": "Supply Chain Engineer Internship - Summer 2027",
-"url": "https://jobs.ashbyhq.com/vital-lyfe/0a604bb1-8230-45fa-8f65-5101e5774a8c",
-"posted": "2026-11-26",
-"locs": [
-"Los Angeles - Greater Area",
-"United States"
-],
-"remote": false,
-"company": "Vital Lyfe",
-"ats": "ashby",
-"board": "https://jobs.ashbyhq.com/vital-lyfe",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
-},
-{
-"title": "Internship - Hardware Engineer (Placement Year 2027)",
-"url": "https://pqshield.com/careers/apply/5049819101?gh_jid=5049819101",
-"posted": "2026-11-26",
-"locs": [
-"Oxford preferred",
-"UK - Remote"
-],
-"company": "PQShield",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/pqshield",
-"countries": [
-"United Kingdom"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Internship - Software Engineer (Placement Year 2027)",
-"url": "https://pqshield.com/careers/apply/5049820101?gh_jid=5049820101",
-"posted": "2026-11-26",
-"locs": [
-"Oxford preferred",
-"UK - Remote"
-],
-"company": "PQShield",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/pqshield",
-"countries": [
-"United Kingdom"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
 "title": "Marketing Intern, Europe (B2B Events & Growth)",
 "url": "https://jobs.ashbyhq.com/meshy/06b8383e-4715-4947-b3f2-a52efeac80e0",
 "posted": "2026-11-26",
@@ -22867,41 +22830,6 @@
 "season": ""
 },
 {
-"title": "Internship – Data Management",
-"url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5495029008",
-"posted": "2026-11-25",
-"locs": [
-"Boston, MA, USA"
-],
-"company": "QuEra Computing, Inc.",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/queracomputinginc",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Internship – Technical Product Management",
-"url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5495037008",
-"posted": "2026-11-25",
-"locs": [
-"Boston, MA, USA",
-"Boston, MA, United States"
-],
-"company": "QuEra Computing, Inc.",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/queracomputinginc",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
 "title": "Talent Acquisition Intern- Product  hiring",
 "url": "https://jobs.lever.co/paytm/088a2cf3-101d-4ce8-91a7-880551d9cfd1",
 "posted": "2026-11-25",
@@ -22919,156 +22847,6 @@
 "visa": null,
 "visa_quote": "",
 "season": ""
-},
-{
-"title": "Accounting & Finance Internship - Summer 2027",
-"url": "https://boards.greenhouse.io/opensesame/jobs/8418223?gh_jid=8418223",
-"posted": "2026-11-25",
-"locs": [
-"Remote"
-],
-"company": "OpenSesame",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/opensesame",
-"countries": [],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
-},
-{
-"title": "Customer Success Internship - Summer 2027",
-"url": "https://boards.greenhouse.io/opensesame/jobs/8418220?gh_jid=8418220",
-"posted": "2026-11-25",
-"locs": [
-"Remote"
-],
-"company": "OpenSesame",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/opensesame",
-"countries": [],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
-},
-{
-"title": "Legal Internship - Summer 2027",
-"url": "https://boards.greenhouse.io/opensesame/jobs/8418253?gh_jid=8418253",
-"posted": "2026-11-25",
-"locs": [
-"Remote"
-],
-"company": "OpenSesame",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/opensesame",
-"countries": [],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
-},
-{
-"title": "Marketing Internship - Summer 2027",
-"url": "https://boards.greenhouse.io/opensesame/jobs/8418164?gh_jid=8418164",
-"posted": "2026-11-25",
-"locs": [
-"Remote"
-],
-"company": "OpenSesame",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/opensesame",
-"countries": [],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
-},
-{
-"title": "Partnerships Internship - Summer 2027",
-"url": "https://boards.greenhouse.io/opensesame/jobs/8418225?gh_jid=8418225",
-"posted": "2026-11-25",
-"locs": [
-"Remote"
-],
-"company": "OpenSesame",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/opensesame",
-"countries": [],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
-},
-{
-"title": "People Team Internship - Summer 2027",
-"url": "https://boards.greenhouse.io/opensesame/jobs/8418231?gh_jid=8418231",
-"posted": "2026-11-25",
-"locs": [
-"Remote"
-],
-"company": "OpenSesame",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/opensesame",
-"countries": [],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
-},
-{
-"title": "Product Internship - Summer 2027",
-"url": "https://boards.greenhouse.io/opensesame/jobs/8418204?gh_jid=8418204",
-"posted": "2026-11-25",
-"locs": [
-"Remote"
-],
-"company": "OpenSesame",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/opensesame",
-"countries": [],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
-},
-{
-"title": "Sales Internship - Summer 2027",
-"url": "https://boards.greenhouse.io/opensesame/jobs/8418206?gh_jid=8418206",
-"posted": "2026-11-25",
-"locs": [
-"Remote"
-],
-"company": "OpenSesame",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/opensesame",
-"countries": [],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
-},
-{
-"title": "Sales Operations Internship - Summer 2027",
-"url": "https://boards.greenhouse.io/opensesame/jobs/8417908?gh_jid=8417908",
-"posted": "2026-11-25",
-"locs": [
-"Remote"
-],
-"company": "OpenSesame",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/opensesame",
-"countries": [],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
-},
-{
-"title": "Software Engineering Internship - Summer 2027",
-"url": "https://boards.greenhouse.io/opensesame/jobs/8418272?gh_jid=8418272",
-"posted": "2026-11-25",
-"locs": [
-"Remote"
-],
-"company": "OpenSesame",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/opensesame",
-"countries": [],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
 },
 {
 "title": "Marketing Assistant Intern",
@@ -23554,6 +23332,24 @@
 "season": ""
 },
 {
+"title": "CRM Intern",
+"url": "https://traderepublic.com/en-de/about?jobId=8215182003&gh_jid=8215182003",
+"posted": "2026-11-24",
+"locs": [
+"Headquarter",
+"Berlin, Berlin, Germany"
+],
+"company": "Trade Republic",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/traderepublicbank",
+"countries": [
+"Germany"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
 "title": "Healthcare Communications Intern",
 "url": "https://job-boards.greenhouse.io/lockwood/jobs/5231381007",
 "posted": "2026-11-24",
@@ -23716,24 +23512,6 @@
 "season": ""
 },
 {
-"title": "Control Systems & Site Reliability Engineering Co-op",
-"url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5493521008",
-"posted": "2026-11-24",
-"locs": [
-"Boston, MA, USA",
-"Boston, MA, United States"
-],
-"company": "QuEra Computing, Inc.",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/queracomputinginc",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
 "title": "Marketing Intern - Demand Generation",
 "url": "https://jobs.lever.co/protolabs/d141e6ab-9899-4565-a452-a82c8f905983",
 "posted": "2026-11-24",
@@ -23811,6 +23589,23 @@
 "season": "Summer 2027"
 },
 {
+"title": "Mergers and Acquisitions Intern",
+"url": "https://oscarhealth.com/careers/jobs?gh_jid=8414269",
+"posted": "2026-11-24",
+"locs": [
+"New York, New York, United States"
+],
+"company": "Oscar Health",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/oscar",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
 "title": "Intern Middle Mile - Freight Customs Coordinator",
 "url": "https://jobs.lever.co/ninjavan/d3d11c98-bbd3-42aa-ac2d-51dba0077891",
 "posted": "2026-11-24",
@@ -23868,8 +23663,7 @@
 "url": "https://job-boards.greenhouse.io/morrisonmaierle/jobs/4520425009",
 "posted": "2026-11-24",
 "locs": [
-"Billings, MT; Bozeman, MT; Kalispell, MT",
-"Kalispell, MT"
+"Billings, MT; Bozeman, MT; Kalispell, MT"
 ],
 "company": "Morrison-Maierle",
 "ats": "greenhouse",
@@ -24369,7 +24163,8 @@
 "url": "https://job-boards.eu.greenhouse.io/caronsale/jobs/5040453101",
 "posted": "2026-11-24",
 "locs": [
-"Berlin, Germany"
+"Berlin, Germany",
+"Berlin, Berlin, Germany"
 ],
 "company": "CarOnSale",
 "ats": "greenhouse",
@@ -24777,6 +24572,23 @@
 "season": ""
 },
 {
+"title": "Software Engineering Intern",
+"url": "https://oscarhealth.com/careers/jobs?gh_jid=8407472",
+"posted": "2026-11-23",
+"locs": [
+"New York, New York, United States"
+],
+"company": "Oscar Health",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/oscar",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
 "title": "IT Intern",
 "url": "https://www.opswat.com/jobs/4757756005?gh_jid=4757756005",
 "posted": "2026-11-23",
@@ -24891,6 +24703,24 @@
 "board": "https://job-boards.greenhouse.io/lakefrontbiotherapeuticsinc",
 "countries": [
 "United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Intern - Social Impact",
+"url": "https://job-boards.greenhouse.io/kensingtontours/jobs/5307073007",
+"posted": "2026-11-23",
+"locs": [
+"Toronto, ON, Canada",
+"Range"
+],
+"company": "Kensington",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/kensingtontours",
+"countries": [
+"Canada"
 ],
 "visa": null,
 "visa_quote": "",
@@ -25690,8 +25520,7 @@
 "url": "https://job-boards.greenhouse.io/woolpert/jobs/4426156009",
 "posted": "2026-11-20",
 "locs": [
-"Boston, MA; Virginia Beach, VA",
-"Virginia Beach, Virginia, United States"
+"Boston, MA; Virginia Beach, VA"
 ],
 "company": "Woolpert",
 "ats": "greenhouse",
@@ -25699,8 +25528,8 @@
 "countries": [
 "United States"
 ],
-"visa": "not-offered",
-"visa_quote": "Woolpert is unable to provide visa sponsorship for this position.",
+"visa": null,
+"visa_quote": "",
 "season": "Summer 2027"
 },
 {
@@ -26007,8 +25836,7 @@
 "url": "https://job-boards.greenhouse.io/mooreholdingsllc/jobs/4425657009",
 "posted": "2026-11-20",
 "locs": [
-"Nashville, TN",
-"Nashville"
+"Nashville, TN"
 ],
 "company": "Renewal by Andersen Metro & Midwest",
 "ats": "greenhouse",
@@ -26377,8 +26205,7 @@
 "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4515611009",
 "posted": "2026-11-20",
 "locs": [
-"New York, NY, United States",
-"New York, New York, United States"
+"New York, NY, United States"
 ],
 "company": "Fanatics Collectibles",
 "ats": "greenhouse",
@@ -26798,23 +26625,6 @@
 "season": "Summer 2027"
 },
 {
-"title": "Intern, Quantum Calibrations, Quantum Computing Services ",
-"url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5490107008",
-"posted": "2026-11-19",
-"locs": [
-"Boston, MA, USA"
-],
-"company": "QuEra Computing, Inc.",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/queracomputinginc",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
 "title": "Internship, Autonomy - Path Planning (Summer 2027)",
 "url": "https://jobs.lever.co/pivotal/092eb283-16ac-4f68-a6e9-b6a0a9564067",
 "posted": "2026-11-19",
@@ -27186,23 +26996,6 @@
 "visa": null,
 "visa_quote": "",
 "season": "Summer 2027"
-},
-{
-"title": "2027 Ventures Intern - NYC",
-"url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6266798004",
-"posted": "2026-11-19",
-"locs": [
-"New York"
-],
-"company": "Galaxy",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/galaxydigitalservices",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
 },
 {
 "title": "Intern, Research & Insights",
@@ -27585,6 +27378,24 @@
 "visa": null,
 "visa_quote": "",
 "season": "Summer 2028"
+},
+{
+"title": "Winter Software Engineering Intern",
+"url": "https://job-boards.greenhouse.io/truveta/jobs/6249810004",
+"posted": "2026-11-18",
+"locs": [
+"Seattle, WA",
+"Seattle, Washington, United States"
+],
+"company": "Truveta",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/truveta",
+"countries": [
+"United States"
+],
+"visa": "not-offered",
+"visa_quote": "Please note that all applicants must be authorized to work in the United States for any employer as we are unable to sponsor work visas or permits (e.",
+"season": ""
 },
 {
 "title": "Robotics Intern, Generalist Robot Learning (GRL)",
@@ -28088,21 +27899,6 @@
 "countries": [
 "United States"
 ],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "2027 Site Reliability Engineer Intern-Afton, Texas",
-"url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6265138004",
-"posted": "2026-11-18",
-"locs": [
-"Afton, Texas"
-],
-"company": "Galaxy",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/galaxydigitalservices",
-"countries": [],
 "visa": null,
 "visa_quote": "",
 "season": ""
@@ -29034,10 +28830,10 @@
 },
 {
 "title": "Sales Intern",
-"url": "https://job-boards.greenhouse.io/xometry/jobs/5296559007",
+"url": "https://job-boards.greenhouse.io/xometry/jobs/5296555007",
 "posted": "2026-11-16",
 "locs": [
-"Lexington, KY",
+"North Bethesda, MD",
 "North Bethesda, Maryland, United States"
 ],
 "company": "Xometry",
@@ -29052,10 +28848,10 @@
 },
 {
 "title": "Sales Intern",
-"url": "https://job-boards.greenhouse.io/xometry/jobs/5296555007",
+"url": "https://job-boards.greenhouse.io/xometry/jobs/5296559007",
 "posted": "2026-11-16",
 "locs": [
-"North Bethesda, MD",
+"Lexington, KY",
 "North Bethesda, Maryland, United States"
 ],
 "company": "Xometry",
@@ -29099,8 +28895,8 @@
 "countries": [
 "United States"
 ],
-"visa": "not-offered",
-"visa_quote": "We are unable to provide visa sponsorship for this position.",
+"visa": null,
+"visa_quote": "",
 "season": "Summer 2027"
 },
 {
@@ -29706,24 +29502,6 @@
 "season": ""
 },
 {
-"title": "2027 Environmental Health & Safety Engineer Intern-Afton Texas ",
-"url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6262681004",
-"posted": "2026-11-16",
-"locs": [
-"Afton, Texas",
-"Texas, United States"
-],
-"company": "Galaxy",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/galaxydigitalservices",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
 "title": "Global Operations MBA Intern (Summer 2027)",
 "url": "https://careers.formlabs.com/job/8385550/apply/?gh_jid=8385550",
 "posted": "2026-11-16",
@@ -29805,25 +29583,6 @@
 "company": "Bottomline",
 "ats": "greenhouse",
 "board": "https://job-boards.greenhouse.io/bottomlinetechnologies",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Licensing Intern - Summer 27' ",
-"url": "https://jobs.ashbyhq.com/blue-energy/dee90df5-22fc-4863-a75a-12075bdc09a5",
-"posted": "2026-11-16",
-"locs": [
-"DC - Chevy Chase, MD",
-"United States"
-],
-"remote": true,
-"company": "Blue Energy",
-"ats": "ashby",
-"board": "https://jobs.ashbyhq.com/blue-energy",
 "countries": [
 "United States"
 ],
@@ -30215,8 +29974,7 @@
 "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507489009",
 "posted": "2026-11-15",
 "locs": [
-"Los Angeles, CA, United States",
-"Los Angeles, California, United States"
+"Los Angeles, CA, United States"
 ],
 "company": "Fanatics Collectibles",
 "ats": "greenhouse",
@@ -30233,8 +29991,7 @@
 "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507770009",
 "posted": "2026-11-15",
 "locs": [
-"Los Angeles, CA, United States",
-"Los Angeles, California, United States"
+"Los Angeles, CA, United States"
 ],
 "company": "Fanatics Collectibles",
 "ats": "greenhouse",
@@ -30859,6 +30616,42 @@
 "board": "https://jobs.ashbyhq.com/lemlist",
 "countries": [
 "France"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Working Student (f/m/d) Sales Operations Cloud",
+"url": "https://job-boards.eu.greenhouse.io/ionos2/jobs/5035907101",
+"posted": "2026-11-13",
+"locs": [
+"Hinterm Hauptbahnhof 3-5, 76137 Karlsruhe",
+"Karlsruhe, Baden-Württemberg, Germany"
+],
+"company": "IONOS EN",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/ionos2",
+"countries": [
+"Germany"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Working Student (f/m/d) Sales Operations Cloud",
+"url": "https://job-boards.eu.greenhouse.io/ionos2/jobs/5035908101",
+"posted": "2026-11-13",
+"locs": [
+"Revaler Straße 28-31, 10245 Berlin",
+"Karlsruhe, Baden-Württemberg, Germany"
+],
+"company": "IONOS EN",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/ionos2",
+"countries": [
+"Germany"
 ],
 "visa": null,
 "visa_quote": "",
@@ -31542,24 +31335,6 @@
 "season": ""
 },
 {
-"title": "2027 Construction Intern-Afton, Texas",
-"url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6256113004",
-"posted": "2026-11-12",
-"locs": [
-"Afton, Texas",
-"Texas, United States"
-],
-"company": "Galaxy",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/galaxydigitalservices",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
 "title": "Praktikum KI-Lösungen & Automatisierung im Energiemarkt (m/w/d)",
 "url": "https://jobs.ashbyhq.com/enpal/fdb35915-85a7-4616-bc78-c7db06e2411f",
 "posted": "2026-11-12",
@@ -32094,25 +31869,6 @@
 "season": ""
 },
 {
-"title": "State Estimation Intern (Summer)",
-"url": "https://jobs.ashbyhq.com/REGENT/8c76e568-34ce-49d0-ade8-fcc6bdf656cf",
-"posted": "2026-11-11",
-"locs": [
-"North Kingstown, Rhode Island, USA",
-"United States"
-],
-"remote": false,
-"company": "REGENT",
-"ats": "ashby",
-"board": "https://jobs.ashbyhq.com/regent",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
 "title": "Radar Signal Processing Intern (Summer)",
 "url": "https://jobs.ashbyhq.com/REGENT/2b98602b-2060-45c7-a916-ae7ca9656fd3",
 "posted": "2026-11-11",
@@ -32419,6 +32175,24 @@
 "season": ""
 },
 {
+"title": "Experience Design Intern (Summer 2027)",
+"url": "https://job-boards.greenhouse.io/hpiq/jobs/6230959004",
+"posted": "2026-11-11",
+"locs": [
+"San Francisco, CA",
+"San Francisco, California, United States"
+],
+"company": "HP IQ",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/hpiq",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": "Summer 2027"
+},
+{
 "title": "HR Operations Intern",
 "url": "https://job-boards.greenhouse.io/genscript/jobs/5292736007",
 "posted": "2026-11-11",
@@ -32465,332 +32239,6 @@
 "ats": "greenhouse",
 "board": "https://job-boards.greenhouse.io/exoduspoint",
 "countries": [],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Cybersecurity Intern",
-"url": "https://jobs.lever.co/epwealth/6f92e3ad-ab55-44bf-b2d6-395cdd4dc7a9",
-"posted": "2026-11-11",
-"locs": [
-"Torrance CA",
-"US"
-],
-"remote": false,
-"company": "epwealth",
-"ats": "lever",
-"board": "https://jobs.lever.co/epwealth",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Data AI Engineering Intern",
-"url": "https://jobs.lever.co/epwealth/b9b8ce36-70e5-495e-8ec2-f06456b5851b",
-"posted": "2026-11-11",
-"locs": [
-"Torrance CA",
-"US",
-"Austin TX"
-],
-"remote": false,
-"company": "epwealth",
-"ats": "lever",
-"board": "https://jobs.lever.co/epwealth",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Estate Planning Intern",
-"url": "https://jobs.lever.co/epwealth/9620e011-fbcd-48be-b8ea-935543dc057c",
-"posted": "2026-11-11",
-"locs": [
-"Torrance CA",
-"US"
-],
-"remote": false,
-"company": "epwealth",
-"ats": "lever",
-"board": "https://jobs.lever.co/epwealth",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "HR Intern",
-"url": "https://jobs.lever.co/epwealth/34ddfd6f-b6d0-4295-8b16-c44b1c57e163",
-"posted": "2026-11-11",
-"locs": [
-"Torrance CA",
-"US"
-],
-"remote": false,
-"company": "epwealth",
-"ats": "lever",
-"board": "https://jobs.lever.co/epwealth",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "IT Service Desk Intern",
-"url": "https://jobs.lever.co/epwealth/59bcae35-8a8c-4829-bede-8b9d4b9f10a6",
-"posted": "2026-11-11",
-"locs": [
-"Torrance CA",
-"US",
-"Brighton MI"
-],
-"remote": false,
-"company": "epwealth",
-"ats": "lever",
-"board": "https://jobs.lever.co/epwealth",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "M&A Partnerships Intern",
-"url": "https://jobs.lever.co/epwealth/cf36aa2e-831e-4cc6-9085-c140a484dba2",
-"posted": "2026-11-11",
-"locs": [
-"Torrance CA",
-"US"
-],
-"remote": false,
-"company": "epwealth",
-"ats": "lever",
-"board": "https://jobs.lever.co/epwealth",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Marketing Intern",
-"url": "https://jobs.lever.co/epwealth/31ba8fbf-48c2-4339-9cb3-cccb5e3b51d7",
-"posted": "2026-11-11",
-"locs": [
-"Torrance CA",
-"US"
-],
-"remote": false,
-"company": "epwealth",
-"ats": "lever",
-"board": "https://jobs.lever.co/epwealth",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Wealth Management Intern",
-"url": "https://jobs.lever.co/epwealth/1a433b78-fd46-4acf-91c3-9363661dfc92",
-"posted": "2026-11-11",
-"locs": [
-"Walnut Creek CA",
-"US"
-],
-"remote": false,
-"company": "epwealth",
-"ats": "lever",
-"board": "https://jobs.lever.co/epwealth",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Wealth Management Intern",
-"url": "https://jobs.lever.co/epwealth/3b89bf77-8841-44ef-99f3-736b1bdde15f",
-"posted": "2026-11-11",
-"locs": [
-"Santa Fe NM",
-"US"
-],
-"remote": false,
-"company": "epwealth",
-"ats": "lever",
-"board": "https://jobs.lever.co/epwealth",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Wealth Management Intern",
-"url": "https://jobs.lever.co/epwealth/8fd7eb78-cd90-4b8b-a8a2-8291af238b0b",
-"posted": "2026-11-11",
-"locs": [
-"San Diego CA",
-"US"
-],
-"remote": false,
-"company": "epwealth",
-"ats": "lever",
-"board": "https://jobs.lever.co/epwealth",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Wealth Management Intern",
-"url": "https://jobs.lever.co/epwealth/90bf753d-f2ef-495a-9e5d-7ecc7ac277be",
-"posted": "2026-11-11",
-"locs": [
-"Norwood MA",
-"US"
-],
-"remote": false,
-"company": "epwealth",
-"ats": "lever",
-"board": "https://jobs.lever.co/epwealth",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Wealth Management Intern",
-"url": "https://jobs.lever.co/epwealth/bbfc0d39-fa97-4014-8ecf-e370e7083f5a",
-"posted": "2026-11-11",
-"locs": [
-"Vancouver WA",
-"US"
-],
-"remote": false,
-"company": "epwealth",
-"ats": "lever",
-"board": "https://jobs.lever.co/epwealth",
-"countries": [
-"Canada",
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Wealth Management Intern",
-"url": "https://jobs.lever.co/epwealth/c77ac1d0-fe2f-4d00-8324-2fbe6f303df6",
-"posted": "2026-11-11",
-"locs": [
-"Irvine CA",
-"US"
-],
-"remote": false,
-"company": "epwealth",
-"ats": "lever",
-"board": "https://jobs.lever.co/epwealth",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Wealth Management Intern",
-"url": "https://jobs.lever.co/epwealth/d3b9db3d-2a26-4635-95be-bfbffbed0a06",
-"posted": "2026-11-11",
-"locs": [
-"Brighton MI",
-"US"
-],
-"remote": false,
-"company": "epwealth",
-"ats": "lever",
-"board": "https://jobs.lever.co/epwealth",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Wealth Management Intern",
-"url": "https://jobs.lever.co/epwealth/e3f210b2-5dae-4a1e-b5d5-68985fb4a4a4",
-"posted": "2026-11-11",
-"locs": [
-"Chicago/Skokie IL",
-"US"
-],
-"remote": false,
-"company": "epwealth",
-"ats": "lever",
-"board": "https://jobs.lever.co/epwealth",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Wealth Management Intern",
-"url": "https://jobs.lever.co/epwealth/eb68f365-2d79-4c78-98fd-f62183c19255",
-"posted": "2026-11-11",
-"locs": [
-"Salt Lake City UT",
-"US"
-],
-"remote": false,
-"company": "epwealth",
-"ats": "lever",
-"board": "https://jobs.lever.co/epwealth",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Wealth Management Intern",
-"url": "https://jobs.lever.co/epwealth/f73a2a50-c32d-4c43-8cbf-37667e546d28",
-"posted": "2026-11-11",
-"locs": [
-"Torrance CA",
-"US"
-],
-"remote": false,
-"company": "epwealth",
-"ats": "lever",
-"board": "https://jobs.lever.co/epwealth",
-"countries": [
-"United States"
-],
 "visa": null,
 "visa_quote": "",
 "season": ""
@@ -33009,6 +32457,24 @@
 "season": "Summer 2027"
 },
 {
+"title": "Finance Intern",
+"url": "https://www.tower-research.com/open-positions/?gh_jid=8372658",
+"posted": "2026-11-10",
+"locs": [
+"New York",
+"New York, NY, United States"
+],
+"company": "Tower Research Capital",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/towerresearchcapital",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
 "title": "Hardware In Loop (HIL) Software Engineer Intern - Winter 2027",
 "url": "https://jobs.ashbyhq.com/skydio/add7fd86-78e6-483e-98cd-cdfc1029fded",
 "posted": "2026-11-10",
@@ -33129,101 +32595,6 @@
 "board": "https://job-boards.greenhouse.io/reolink",
 "countries": [
 "Singapore"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Mission Software Engineering Intern (Summer)",
-"url": "https://jobs.ashbyhq.com/REGENT/1da518a0-9030-48d1-a58c-15d1f88f0eaa",
-"posted": "2026-11-10",
-"locs": [
-"North Kingstown, Rhode Island, USA",
-"United States"
-],
-"remote": false,
-"company": "REGENT",
-"ats": "ashby",
-"board": "https://jobs.ashbyhq.com/regent",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Human Factors Intern (Summer)",
-"url": "https://jobs.ashbyhq.com/REGENT/f2a3c474-c7e6-47b5-bf78-1ebbf3298526",
-"posted": "2026-11-10",
-"locs": [
-"North Kingstown, Rhode Island, USA",
-"United States"
-],
-"remote": false,
-"company": "REGENT",
-"ats": "ashby",
-"board": "https://jobs.ashbyhq.com/regent",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Performance Intern (Summer)",
-"url": "https://jobs.ashbyhq.com/REGENT/9cdc5628-fa73-4c8a-9aac-7a7399153a5b",
-"posted": "2026-11-10",
-"locs": [
-"North Kingstown, Rhode Island, USA",
-"United States"
-],
-"remote": false,
-"company": "REGENT",
-"ats": "ashby",
-"board": "https://jobs.ashbyhq.com/regent",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Modeling & Simulation Intern (Summer)",
-"url": "https://jobs.ashbyhq.com/REGENT/bca4be90-229d-49c4-8424-44a15dd72b1c",
-"posted": "2026-11-10",
-"locs": [
-"North Kingstown, Rhode Island, USA",
-"United States"
-],
-"remote": false,
-"company": "REGENT",
-"ats": "ashby",
-"board": "https://jobs.ashbyhq.com/regent",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Mass Properties Engineering Intern (Summer)",
-"url": "https://jobs.ashbyhq.com/REGENT/7c8fd767-dbac-41d8-a9f8-a364741d6c2a",
-"posted": "2026-11-10",
-"locs": [
-"North Kingstown, Rhode Island, USA",
-"United States"
-],
-"remote": false,
-"company": "REGENT",
-"ats": "ashby",
-"board": "https://jobs.ashbyhq.com/regent",
-"countries": [
-"United States"
 ],
 "visa": null,
 "visa_quote": "",
@@ -34456,44 +33827,6 @@
 "season": ""
 },
 {
-"title": "Electric Propulsion Unit (EPU) Intern (Summer)",
-"url": "https://jobs.ashbyhq.com/REGENT/eec58f59-934a-4426-95b1-312fa5d9f7c2",
-"posted": "2026-11-06",
-"locs": [
-"North Kingstown, Rhode Island, USA",
-"United States"
-],
-"remote": null,
-"company": "REGENT",
-"ats": "ashby",
-"board": "https://jobs.ashbyhq.com/regent",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Energy Storage System (ESS) Intern (Summer)",
-"url": "https://jobs.ashbyhq.com/REGENT/ddde6e0f-38ba-4e95-abff-eceb8a79a4d3",
-"posted": "2026-11-06",
-"locs": [
-"North Kingstown, Rhode Island, USA",
-"United States"
-],
-"remote": null,
-"company": "REGENT",
-"ats": "ashby",
-"board": "https://jobs.ashbyhq.com/regent",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
 "title": "2027 Economist Intern",
 "url": "https://boards.greenhouse.io/point72/jobs/8932491002?gh_jid=8932491002",
 "posted": "2026-11-06",
@@ -34669,6 +34002,23 @@
 "company": "Niural",
 "ats": "ashby",
 "board": "https://jobs.ashbyhq.com/niural",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Internship: Events Services (Part-Time/Seasonal)",
+"url": "https://job-boards.greenhouse.io/monumentalsports/jobs/5287399007",
+"posted": "2026-11-06",
+"locs": [
+"Fairfax, VA 22030"
+],
+"company": "Monumental Sports & Entertainment",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/monumentalsports",
 "countries": [
 "United States"
 ],
@@ -34940,24 +34290,6 @@
 "company": "HoYoverse",
 "ats": "ashby",
 "board": "https://jobs.ashbyhq.com/hoyoverse",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "2027 Research Intern - NYC",
-"url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250004004",
-"posted": "2026-11-06",
-"locs": [
-"New York",
-"New York, New York, United States"
-],
-"company": "Galaxy",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/galaxydigitalservices",
 "countries": [
 "United States"
 ],
@@ -36889,6 +36221,60 @@
 "season": ""
 },
 {
+"title": "2027 Summer Internships - Commercial - [LONDON, UK]",
+"url": "https://job-boards.greenhouse.io/hasbro/jobs/4479105009",
+"posted": "2026-11-04",
+"locs": [
+"London, England, United Kingdom",
+"United Kingdom"
+],
+"company": "Hasbro",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/hasbro",
+"countries": [
+"United Kingdom"
+],
+"visa": "not-offered",
+"visa_quote": "The Company is unable to provide immigration sponsorship for this position.",
+"season": "Summer 2027"
+},
+{
+"title": "2027 Summer Internships - Finance - [LONDON, UK]",
+"url": "https://job-boards.greenhouse.io/hasbro/jobs/4476505009",
+"posted": "2026-11-04",
+"locs": [
+"London, England, United Kingdom",
+"United Kingdom"
+],
+"company": "Hasbro",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/hasbro",
+"countries": [
+"United Kingdom"
+],
+"visa": "not-offered",
+"visa_quote": "The Company is unable to provide immigration sponsorship for this position.",
+"season": "Summer 2027"
+},
+{
+"title": "2027 Summer Internships - Marketing - [LONDON, UK]",
+"url": "https://job-boards.greenhouse.io/hasbro/jobs/4476558009",
+"posted": "2026-11-04",
+"locs": [
+"London, England, United Kingdom",
+"United Kingdom"
+],
+"company": "Hasbro",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/hasbro",
+"countries": [
+"United Kingdom"
+],
+"visa": "not-offered",
+"visa_quote": "The Company is unable to provide immigration sponsorship for this position.",
+"season": "Summer 2027"
+},
+{
 "title": "MBA Business Operations Intern, Summer 2027",
 "url": "https://job-boards.greenhouse.io/gofundme/jobs/8350137",
 "posted": "2026-11-04",
@@ -37141,6 +36527,24 @@
 "visa": null,
 "visa_quote": "",
 "season": "Summer 2027"
+},
+{
+"title": "Machine Learning Engineer Intern, AI & Robotics",
+"url": "https://job-boards.greenhouse.io/roboforce/jobs/5470001008",
+"posted": "2026-11-03",
+"locs": [
+"Milpitas, CA",
+"Milpitas, California, United States"
+],
+"company": "RoboForce",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/roboforce",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
 },
 {
 "title": "Commercial Business Development, Data Intern (Spring Co-Op/Summer)",
@@ -37520,23 +36924,6 @@
 "season": "Spring 2027"
 },
 {
-"title": "2027 Sales and Trading Internships - NYC",
-"url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6242350004",
-"posted": "2026-11-03",
-"locs": [
-"New York"
-],
-"company": "Galaxy",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/galaxydigitalservices",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
 "title": "Athletic Development Intern",
 "url": "https://job-boards.greenhouse.io/fccincinnati/jobs/8177629003",
 "posted": "2026-11-03",
@@ -37772,6 +37159,43 @@
 "company": "Trace3",
 "ats": "greenhouse",
 "board": "https://job-boards.greenhouse.io/trace3",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "5G SA O-RAN Test Bed Co-Op (Engineering Co-Op)",
+"url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4726405006",
+"posted": "2026-11-02",
+"locs": [
+"Woburn, MA",
+"Woburn, Massachusetts, United States"
+],
+"company": "STR",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/systemstechnologyresearch",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Platforms - Intern",
+"url": "https://jobs.lever.co/rosaiclabs/ee22c3b4-9a3d-433d-adb2-6bb0affb126c",
+"posted": "2026-11-02",
+"locs": [
+"Santa Clara, CA",
+"US"
+],
+"remote": false,
+"company": "rosaiclabs",
+"ats": "lever",
+"board": "https://jobs.lever.co/rosaiclabs",
 "countries": [
 "United States"
 ],
@@ -38273,11 +37697,11 @@
 },
 {
 "title": "Sales Development Representative Summer Internship (Hybrid)",
-"url": "https://job-boards.greenhouse.io/knowbe4/jobs/8919174002",
+"url": "https://job-boards.greenhouse.io/knowbe4/jobs/8919154002",
 "posted": "2026-11-01",
 "locs": [
-"Arlington, Virginia",
-"Arlington, Virginia, United States"
+"Clearwater, FL",
+"Clearwater, Florida, United States"
 ],
 "company": "KnowBe4",
 "ats": "greenhouse",
@@ -38291,11 +37715,11 @@
 },
 {
 "title": "Sales Development Representative Summer Internship (Hybrid)",
-"url": "https://job-boards.greenhouse.io/knowbe4/jobs/8919154002",
+"url": "https://job-boards.greenhouse.io/knowbe4/jobs/8919174002",
 "posted": "2026-11-01",
 "locs": [
-"Clearwater, FL",
-"Clearwater, Florida, United States"
+"Arlington, Virginia",
+"Arlington, Virginia, United States"
 ],
 "company": "KnowBe4",
 "ats": "greenhouse",
@@ -39934,40 +39358,6 @@
 "season": ""
 },
 {
-"title": "2027 1L Summer Associate",
-"url": "https://job-boards.greenhouse.io/koleyjessen/jobs/5466396008",
-"posted": "2026-10-28",
-"locs": [
-"Omaha, Nebraska, United States"
-],
-"company": "Koley Jessen P.C., L.L.O",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/koleyjessen",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "2027 2L Summer Associate",
-"url": "https://job-boards.greenhouse.io/koleyjessen/jobs/5382243008",
-"posted": "2026-10-28",
-"locs": [
-"Omaha, Nebraska, United States"
-],
-"company": "Koley Jessen P.C., L.L.O",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/koleyjessen",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
 "title": "Graphic Design Intern",
 "url": "https://jobs.ashbyhq.com/hirehangar/886f2cd0-2782-483b-9308-9f885f60165c",
 "posted": "2026-10-28",
@@ -39993,6 +39383,25 @@
 "season": ""
 },
 {
+"title": "2027 Summer Finance Internships",
+"url": "https://job-boards.greenhouse.io/hasbro/jobs/4470038009",
+"posted": "2026-10-28",
+"locs": [
+"Boston, Massachusetts, United States; Renton, Washington, United States",
+"Boston, Massachusetts, United States",
+"Renton, Washington, United States"
+],
+"company": "Hasbro",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/hasbro",
+"countries": [
+"United States"
+],
+"visa": "not-offered",
+"visa_quote": "The Company is unable to provide immigration sponsorship for this position.",
+"season": "Summer 2027"
+},
+{
 "title": "Software Engineer Intern (C#)",
 "url": "https://job-boards.greenhouse.io/gardacp/jobs/6238021004",
 "posted": "2026-10-28",
@@ -40002,6 +39411,24 @@
 "company": "Garda Capital Partners",
 "ats": "greenhouse",
 "board": "https://job-boards.greenhouse.io/gardacp",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "PhD Intern, Security Engineer (2027)",
+"url": "https://boards.greenhouse.io/figma/jobs/6238015004?gh_jid=6238015004",
+"posted": "2026-10-28",
+"locs": [
+"San Francisco, CA • New York, NY",
+"US"
+],
+"company": "Figma",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/figma",
 "countries": [
 "United States"
 ],
@@ -40117,6 +39544,29 @@
 "visa": null,
 "visa_quote": "",
 "season": "Summer 2027"
+},
+{
+"title": "Summer Internship 2027",
+"url": "https://job-boards.greenhouse.io/tudorgroup/jobs/8103095",
+"posted": "2026-10-27",
+"locs": [
+"NYC; Stamford, Connecticut; London, Singapore",
+"London, United Kingdom",
+"New York, NY, United States",
+"Singapore",
+"Stamford, Connecticut, United States"
+],
+"company": "Tudor Group",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/tudorgroup",
+"countries": [
+"Singapore",
+"United Kingdom",
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
 },
 {
 "title": "Cloud FinOps Consulting Intern",
@@ -40330,6 +39780,23 @@
 "ats": "greenhouse",
 "board": "https://job-boards.greenhouse.io/sertis",
 "countries": [],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Data Science Product Analyst Intern ",
+"url": "https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719503006",
+"posted": "2026-10-27",
+"locs": [
+"Fairfield, California, United States"
+],
+"company": "SageSure",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/sagesure",
+"countries": [
+"United States"
+],
 "visa": null,
 "visa_quote": "",
 "season": ""
@@ -40880,7 +40347,8 @@
 "url": "https://boards.greenhouse.io/parallel/jobs/5275690007?gh_jid=5275690007",
 "posted": "2026-10-26",
 "locs": [
-"Los Angeles, CA"
+"Los Angeles, CA",
+"Los Angeles, California, United States"
 ],
 "company": "Parallel Systems",
 "ats": "greenhouse",
@@ -40923,6 +40391,44 @@
 "company": "Ohr",
 "ats": "ashby",
 "board": "https://jobs.ashbyhq.com/Ohr",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Co-op, Mechatronics Engineer",
+"url": "https://job-boards.greenhouse.io/lilasciences/jobs/4465068009",
+"posted": "2026-10-26",
+"locs": [
+"Cambridge, MA USA",
+"Alewife, Cambridge, MA"
+],
+"company": "Lila Sciences",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/lilasciences",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Co-Op, Reaction Prediction & Benchmarking",
+"url": "https://job-boards.greenhouse.io/lilasciences/jobs/4465064009",
+"posted": "2026-10-26",
+"locs": [
+"Cambridge, MA USA; San Francisco, CA USA",
+"Alewife, Cambridge, MA",
+"One Charles Park, Cambridge, MA",
+"San Francisco, CA"
+],
+"company": "Lila Sciences",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/lilasciences",
 "countries": [
 "United States"
 ],
@@ -41339,6 +40845,24 @@
 "visa": null,
 "visa_quote": "",
 "season": ""
+},
+{
+"title": "Manufacturing Design Engineering Internship - Spring 2027",
+"url": "https://boards.greenhouse.io/pathrobotics/jobs/8911569002?gh_jid=8911569002",
+"posted": "2026-10-23",
+"locs": [
+"Columbus, Ohio",
+"Columbus, Ohio, United States"
+],
+"company": "Path Robotics",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/pathrobotics",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": "Spring 2027"
 },
 {
 "title": "Creationary Hackathon",
@@ -41870,27 +41394,6 @@
 "season": ""
 },
 {
-"title": "Associate Intern",
-"url": "https://job-boards.greenhouse.io/prophet/jobs/4745104005",
-"posted": "2026-10-22",
-"locs": [
-"Berlin, Munich, Zurich",
-"Berlin, Berlin, Germany",
-"München, Bavaria, Germany",
-"Zürich, Zürich, Switzerland"
-],
-"company": "Prophet",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/prophet",
-"countries": [
-"Germany",
-"Switzerland"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
 "title": "Systems Integration and Test Engineer Intern (Summer 2027)",
 "url": "https://job-boards.greenhouse.io/peakenergy/jobs/5272567007",
 "posted": "2026-10-22",
@@ -41920,23 +41423,6 @@
 "company": "palantir",
 "ats": "lever",
 "board": "https://jobs.lever.co/palantir",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "AI Product Builder Intern",
-"url": "https://boards.greenhouse.io/opensesame/jobs/8313424?gh_jid=8313424",
-"posted": "2026-10-22",
-"locs": [
-"Austin, Texas, United States"
-],
-"company": "OpenSesame",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/opensesame",
 "countries": [
 "United States"
 ],
@@ -43181,8 +42667,7 @@
 "url": "https://job-boards.greenhouse.io/orbitaloperations/jobs/4375099009",
 "posted": "2026-10-19",
 "locs": [
-"Long Beach, CA",
-"Long Beach, California, United States"
+"Long Beach, CA"
 ],
 "company": "Orbital Operations",
 "ats": "greenhouse",
@@ -43669,6 +43154,23 @@
 "season": ""
 },
 {
+"title": "Software Engineer, C++ - 6 Month Internship Opportunity",
+"url": "https://www.tower-research.com/open-positions/?gh_jid=8299894",
+"posted": "2026-10-18",
+"locs": [
+"Singapore"
+],
+"company": "Tower Research Capital",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/towerresearchcapital",
+"countries": [
+"Singapore"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
 "title": "AI Intern - Office of CEO & Head of Product",
 "url": "https://job-boards.greenhouse.io/eulerity/jobs/4722871006",
 "posted": "2026-10-17",
@@ -43737,24 +43239,6 @@
 "visa": null,
 "visa_quote": "",
 "season": "Summer 2027"
-},
-{
-"title": "QPU Build Co-Op – Optics & Data Analysis",
-"url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5455950008",
-"posted": "2026-10-16",
-"locs": [
-"Boston, MA, USA",
-"Boston, MA, United States"
-],
-"company": "QuEra Computing, Inc.",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/queracomputinginc",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
 },
 {
 "title": "Legal Internship",
@@ -43879,6 +43363,24 @@
 "visa": null,
 "visa_quote": "",
 "season": "Summer 2027"
+},
+{
+"title": "Stagiaire en machine learning / Machine Learning Intern",
+"url": "https://www.tower-research.com/open-positions/?gh_jid=7077280",
+"posted": "2026-10-15",
+"locs": [
+"Montreal",
+"Montréal, Quebec, Canada"
+],
+"company": "Tower Research Capital",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/towerresearchcapital",
+"countries": [
+"Canada"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
 },
 {
 "title": "Sensor Characterization Co-Op",
@@ -45063,7 +44565,8 @@
 "url": "https://job-boards.greenhouse.io/attainsports/jobs/5451296008",
 "posted": "2026-10-13",
 "locs": [
-"Frederick, MD"
+"Frederick, MD",
+"Frederick, Maryland, United States"
 ],
 "company": "Attain Sports",
 "ats": "greenhouse",
@@ -45080,7 +44583,8 @@
 "url": "https://job-boards.greenhouse.io/attainsports/jobs/5451309008",
 "posted": "2026-10-13",
 "locs": [
-"Frederick, MD"
+"Frederick, MD",
+"Frederick, Maryland, United States"
 ],
 "company": "Attain Sports",
 "ats": "greenhouse",
@@ -45270,6 +44774,59 @@
 "season": ""
 },
 {
+"title": "Carrier Operations Intern (Operations)",
+"url": "https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719406006",
+"posted": "2026-10-12",
+"locs": [
+"Jersey City, New Jersey, United States",
+"Mountain View, California, United States"
+],
+"company": "SageSure",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/sagesure",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Commercial Underwriting Intern",
+"url": "https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719400006",
+"posted": "2026-10-12",
+"locs": [
+"Tampa, Florida, United States",
+"Cheshire, Connecticut, United States"
+],
+"company": "SageSure",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/sagesure",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Intern (Learning & Culture)",
+"url": "https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719384006",
+"posted": "2026-10-12",
+"locs": [
+"Jersey City, New Jersey, United States"
+],
+"company": "SageSure",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/sagesure",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
 "title": "Export Compliance Intern Spring 2027",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8013534003",
 "posted": "2026-10-12",
@@ -45292,8 +44849,7 @@
 "url": "https://job-boards.greenhouse.io/mooreholdingsllc/jobs/4367204009",
 "posted": "2026-10-12",
 "locs": [
-"Indianapolis, IN",
-"Central Indiana"
+"Indianapolis, IN"
 ],
 "company": "Renewal by Andersen Metro & Midwest",
 "ats": "greenhouse",
@@ -45399,6 +44955,23 @@
 "visa": null,
 "visa_quote": "",
 "season": ""
+},
+{
+"title": "2027 Summer IT & Software Internships",
+"url": "https://job-boards.greenhouse.io/hasbro/jobs/4439483009",
+"posted": "2026-10-12",
+"locs": [
+"Renton, Washington, United States"
+],
+"company": "Hasbro",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/hasbro",
+"countries": [
+"United States"
+],
+"visa": "not-offered",
+"visa_quote": "The Company is unable to provide immigration sponsorship for this position.",
+"season": "Summer 2027"
 },
 {
 "title": "Intern - QA",
@@ -45554,6 +45127,46 @@
 "company": "Salient Motion",
 "ats": "greenhouse",
 "board": "https://job-boards.greenhouse.io/salientmotion",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Software Engineer Intern",
+"url": "https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719536006",
+"posted": "2026-10-09",
+"locs": [
+"Chicago, Illinois, United States; Jersey City, New Jersey, United States; Mountain View, California, United States",
+"Chicago, Illinois, United States",
+"Jersey City, New Jersey, United States",
+"Mountain View, California, United States"
+],
+"company": "SageSure",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/sagesure",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Software Product Management Intern ",
+"url": "https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719520006",
+"posted": "2026-10-09",
+"locs": [
+"Chicago, Illinois, United States; Jersey City, New Jersey, United States; Mountain View, California, United States",
+"Chicago, Illinois, United States",
+"Jersey City, New Jersey, United States",
+"Mountain View, California, United States"
+],
+"company": "SageSure",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/sagesure",
 "countries": [
 "United States"
 ],
@@ -47154,6 +46767,24 @@
 "season": ""
 },
 {
+"title": "PhD Intern, AI Applied Scientist (2027)",
+"url": "https://boards.greenhouse.io/figma/jobs/6207801004?gh_jid=6207801004",
+"posted": "2026-10-05",
+"locs": [
+"San Francisco, CA • New York, NY",
+"US"
+],
+"company": "Figma",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/figma",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
 "title": "Software Engineer Intern (2027)",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8245197?gh_jid=8245197",
 "posted": "2026-10-05",
@@ -47818,8 +47449,7 @@
 "url": "https://job-boards.eu.greenhouse.io/caronsale/jobs/4996786101",
 "posted": "2026-10-02",
 "locs": [
-"Berlin, Germany",
-"Berlin, Berlin, Germany"
+"Berlin, Germany"
 ],
 "company": "CarOnSale",
 "ats": "greenhouse",
@@ -48115,6 +47745,24 @@
 "visa": null,
 "visa_quote": "",
 "season": "Summer 2027"
+},
+{
+"title": "Robotics Mechanical Engineering Intern (Fall/Winter 2026)",
+"url": "https://job-boards.greenhouse.io/roboforce/jobs/5441463008",
+"posted": "2026-10-01",
+"locs": [
+"Milpitas, CA",
+"Milpitas, California, United States"
+],
+"company": "RoboForce",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/roboforce",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": "Winter 2026"
 },
 {
 "title": "2027 Launch Program: Data Science Intern | RVPR",
@@ -49011,25 +48659,6 @@
 "season": "Summer 2027"
 },
 {
-"title": "Plasma Diagnostics Summer 2027 Intern",
-"url": "https://jobs.ashbyhq.com/helion/fdf8229e-34e4-45f2-b97e-57d056f46a31",
-"posted": "2026-09-30",
-"locs": [
-"Everett, WA",
-"United States"
-],
-"remote": false,
-"company": "Helion",
-"ats": "ashby",
-"board": "https://jobs.ashbyhq.com/helion",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
-},
-{
 "title": "Knowledge Management and Training Project Intern",
 "url": "https://job-boards.greenhouse.io/graphcore/jobs/8857642002",
 "posted": "2026-09-30",
@@ -49308,6 +48937,24 @@
 "season": ""
 },
 {
+"title": "HR Intern",
+"url": "https://www.tower-research.com/open-positions/?gh_jid=8239067",
+"posted": "2026-09-29",
+"locs": [
+"Gurgaon",
+"Gurgaon, Haryana, India"
+],
+"company": "Tower Research Capital",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/towerresearchcapital",
+"countries": [
+"India"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
 "title": "Civil Design Intern",
 "url": "https://jobs.lever.co/tandh/c874ef2c-399b-4397-b548-226da8100486",
 "posted": "2026-09-29",
@@ -49451,10 +49098,10 @@
 },
 {
 "title": "Intern/Co-op - Site/Civil Engineering (Summer 2027)",
-"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4375307009",
+"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4371151009",
 "posted": "2026-09-29",
 "locs": [
-"Doylestown, PA"
+"Philadelphia, PA"
 ],
 "company": "Langan Engineering & Environmental Services",
 "ats": "greenhouse",
@@ -49468,10 +49115,10 @@
 },
 {
 "title": "Intern/Co-op - Site/Civil Engineering (Summer 2027)",
-"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4371151009",
+"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4375307009",
 "posted": "2026-09-29",
 "locs": [
-"Philadelphia, PA"
+"Doylestown, PA"
 ],
 "company": "Langan Engineering & Environmental Services",
 "ats": "greenhouse",
@@ -49518,6 +49165,25 @@
 ],
 "visa": null,
 "visa_quote": "",
+"season": "Summer 2027"
+},
+{
+"title": "2027 Summer Marketing Internships",
+"url": "https://job-boards.greenhouse.io/hasbro/jobs/4424981009",
+"posted": "2026-09-29",
+"locs": [
+"Boston, Massachusetts, United States; Renton, Washington, United States",
+"Boston, Massachusetts, United States",
+"Renton, Washington, United States"
+],
+"company": "Hasbro",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/hasbro",
+"countries": [
+"United States"
+],
+"visa": "not-offered",
+"visa_quote": "The Company is unable to provide immigration sponsorship for this position.",
 "season": "Summer 2027"
 },
 {
@@ -50576,60 +50242,6 @@
 "visa": null,
 "visa_quote": "",
 "season": "Summer 2027"
-},
-{
-"title": "Internship - Quantum Applications Research",
-"url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5435901008",
-"posted": "2026-09-27",
-"locs": [
-"Boston, MA, USA",
-"Boston, MA, United States"
-],
-"company": "QuEra Computing, Inc.",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/queracomputinginc",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Internship - Quantum Error Correction Research",
-"url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5435899008",
-"posted": "2026-09-27",
-"locs": [
-"Boston, MA, USA",
-"Boston, MA, United States"
-],
-"company": "QuEra Computing, Inc.",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/queracomputinginc",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Internship - Scientific Software and Compilation",
-"url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5435902008",
-"posted": "2026-09-27",
-"locs": [
-"Boston, MA, USA",
-"Boston, MA, United States"
-],
-"company": "QuEra Computing, Inc.",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/queracomputinginc",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
 },
 {
 "title": "Robotics Research, Humanoid Manipulation Intern (Spring 2027) | PhD",
@@ -51885,24 +51497,6 @@
 "season": ""
 },
 {
-"title": "Expression of Interest - 2027/28 AEMO Internships ",
-"url": "https://job-boards.greenhouse.io/australianenergymarketoperator/jobs/4414221009",
-"posted": "2026-09-22",
-"locs": [
-"Adelaide, South Australia, Australia; Brisbane, Queensland, Australia; Hobart, Tasmania, Australia; Melbourne, Victoria, Australia; Norwest, New South Wales, Australia; Perth, Western Australia, Australia; Sydney, New South Wales, Australia"
-],
-"company": "Australian Energy Market Operator",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/australianenergymarketoperator",
-"countries": [
-"Australia",
-"United Kingdom"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
 "title": "Avionics Intern (Winter 2027)",
 "url": "https://job-boards.greenhouse.io/astranis/jobs/4706025006",
 "posted": "2026-09-22",
@@ -52170,6 +51764,24 @@
 "season": "Summer 2027"
 },
 {
+"title": "PhD Intern, Data Science (2027)",
+"url": "https://boards.greenhouse.io/figma/jobs/6200626004?gh_jid=6200626004",
+"posted": "2026-09-21",
+"locs": [
+"San Francisco, CA • New York, NY",
+"US"
+],
+"company": "Figma",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/figma",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
 "title": "MTS - Research Scientist Internship ",
 "url": "https://jobs.ashbyhq.com/collinear-ai/ae85fd08-dfd8-42e5-9b3b-9921ba24742b",
 "posted": "2026-09-21",
@@ -52334,11 +51946,11 @@
 },
 {
 "title": "Research Analyst Intern (Economics & Finance) - Summer 2027",
-"url": "https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735518005",
+"url": "https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735792005",
 "posted": "2026-09-18",
 "locs": [
 "Washington, District of Columbia, United States",
-"Chicago, Illinois, United States"
+"New York, New York, United States"
 ],
 "company": "The Brattle Group",
 "ats": "greenhouse",
@@ -52352,11 +51964,11 @@
 },
 {
 "title": "Research Analyst Intern (Economics & Finance) - Summer 2027",
-"url": "https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735792005",
+"url": "https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735518005",
 "posted": "2026-09-18",
 "locs": [
 "Washington, District of Columbia, United States",
-"New York, New York, United States"
+"Chicago, Illinois, United States"
 ],
 "company": "The Brattle Group",
 "ats": "greenhouse",
@@ -52480,6 +52092,23 @@
 },
 {
 "title": "Intern/Co-op - Environmental (Summer 2027)",
+"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4408781009",
+"posted": "2026-09-18",
+"locs": [
+"West Palm Beach, Florida, United States"
+],
+"company": "Langan Engineering & Environmental Services",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": "Summer 2027"
+},
+{
+"title": "Intern/Co-op - Environmental (Summer 2027)",
 "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403320009",
 "posted": "2026-09-18",
 "locs": [
@@ -52547,11 +52176,12 @@
 "season": "Summer 2027"
 },
 {
-"title": "Intern/Co-op - Environmental (Summer 2027)",
-"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4408781009",
+"title": "Intern/Co-op – Land Surveying (Summer 2027)",
+"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403254009",
 "posted": "2026-09-18",
 "locs": [
-"West Palm Beach, Florida, United States"
+"Pittsburgh, PA",
+"Bethlehem, Pennsylvania, United States"
 ],
 "company": "Langan Engineering & Environmental Services",
 "ats": "greenhouse",
@@ -52564,12 +52194,11 @@
 "season": "Summer 2027"
 },
 {
-"title": "Intern/Co-op – Land Surveying (Summer 2027)",
-"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403254009",
+"title": "Intern/Co-op – Traffic Engineering (Summer 2027)",
+"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4408667009",
 "posted": "2026-09-18",
 "locs": [
-"Pittsburgh, PA",
-"Bethlehem, Pennsylvania, United States"
+"West Palm Beach, Florida, United States"
 ],
 "company": "Langan Engineering & Environmental Services",
 "ats": "greenhouse",
@@ -52590,23 +52219,6 @@
 "Chicago, IL",
 "Cleveland, OH",
 "Pittsburgh, PA"
-],
-"company": "Langan Engineering & Environmental Services",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
-},
-{
-"title": "Intern/Co-op – Traffic Engineering (Summer 2027)",
-"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4408667009",
-"posted": "2026-09-18",
-"locs": [
-"West Palm Beach, Florida, United States"
 ],
 "company": "Langan Engineering & Environmental Services",
 "ats": "greenhouse",
@@ -52834,6 +52446,24 @@
 "board": "https://job-boards.greenhouse.io/waymo",
 "countries": [
 "United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": "Summer 2027"
+},
+{
+"title": "Stagiaire en développement de logiciels (été 2027) / Software Developer Intern (Summer 2027)",
+"url": "https://www.tower-research.com/open-positions/?gh_jid=8212179",
+"posted": "2026-09-17",
+"locs": [
+"Montreal",
+"Montréal, Quebec, Canada"
+],
+"company": "Tower Research Capital",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/towerresearchcapital",
+"countries": [
+"Canada"
 ],
 "visa": null,
 "visa_quote": "",
@@ -53153,11 +52783,11 @@
 },
 {
 "title": "Supply Chain Intern Spring 2027",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990378003",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990069003",
 "posted": "2026-09-17",
 "locs": [
-"Tucson, AZ",
-"Tucson, Arizona, United States"
+"Middle River, MD",
+"Middle River, Maryland, United States"
 ],
 "company": "Rocket Lab Corporation",
 "ats": "greenhouse",
@@ -53171,11 +52801,11 @@
 },
 {
 "title": "Supply Chain Intern Spring 2027",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990069003",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990378003",
 "posted": "2026-09-17",
 "locs": [
-"Middle River, MD",
-"Middle River, Maryland, United States"
+"Tucson, AZ",
+"Tucson, Arizona, United States"
 ],
 "company": "Rocket Lab Corporation",
 "ats": "greenhouse",
@@ -53225,11 +52855,11 @@
 },
 {
 "title": "Systems Engineering Intern Summer 2027",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
 "posted": "2026-09-17",
 "locs": [
-"Tucson, AZ",
-"Tucson, Arizona, United States"
+"Chantilly, VA",
+"Chantilly, Virginia, United States"
 ],
 "company": "Rocket Lab Corporation",
 "ats": "greenhouse",
@@ -53243,11 +52873,11 @@
 },
 {
 "title": "Systems Engineering Intern Summer 2027",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
 "posted": "2026-09-17",
 "locs": [
-"Chantilly, VA",
-"Chantilly, Virginia, United States"
+"Tucson, AZ",
+"Tucson, Arizona, United States"
 ],
 "company": "Rocket Lab Corporation",
 "ats": "greenhouse",
@@ -53534,30 +53164,12 @@
 "season": ""
 },
 {
-"title": "Manufacturing Engineering Intern Spring 2027",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
-"posted": "2026-09-16",
-"locs": [
-"Long Beach, CA",
-"Long Beach, California, United States"
-],
-"company": "Rocket Lab Corporation",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/rocketlab",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": "Spring 2027"
-},
-{
 "title": "Manufacturing Engineering Intern Summer 2027",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984564003",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/7988835003",
 "posted": "2026-09-16",
 "locs": [
-"Long Beach, CA",
-"Long Beach, California, United States"
+"Middle River, MD",
+"Middle River, Maryland, United States"
 ],
 "company": "Rocket Lab Corporation",
 "ats": "greenhouse",
@@ -53571,11 +53183,11 @@
 },
 {
 "title": "Manufacturing Engineering Intern Summer 2027",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/7988835003",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984564003",
 "posted": "2026-09-16",
 "locs": [
-"Middle River, MD",
-"Middle River, Maryland, United States"
+"Long Beach, CA",
+"Long Beach, California, United States"
 ],
 "company": "Rocket Lab Corporation",
 "ats": "greenhouse",
@@ -53616,23 +53228,6 @@
 "company": "Rocket Lab Corporation",
 "ats": "greenhouse",
 "board": "https://job-boards.greenhouse.io/rocketlab",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
-},
-{
-"title": "Security Risk Management Intern (Summer 2027)",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970",
-"posted": "2026-09-16",
-"locs": [
-"Menlo Park, CA"
-],
-"company": "Robinhood",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/robinhood",
 "countries": [
 "United States"
 ],
@@ -54307,23 +53902,6 @@
 },
 {
 "title": "Intern/Co-op - Geotechnical Engineering (Summer 2027)",
-"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4402396009",
-"posted": "2026-09-15",
-"locs": [
-"Arlington, VA"
-],
-"company": "Langan Engineering & Environmental Services",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
-},
-{
-"title": "Intern/Co-op - Geotechnical Engineering (Summer 2027)",
 "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403095009",
 "posted": "2026-09-15",
 "locs": [
@@ -54358,6 +53936,23 @@
 "season": "Summer 2027"
 },
 {
+"title": "Intern/Co-op - Geotechnical Engineering (Summer 2027)",
+"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4402396009",
+"posted": "2026-09-15",
+"locs": [
+"Arlington, VA"
+],
+"company": "Langan Engineering & Environmental Services",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": "Summer 2027"
+},
+{
 "title": "Intern/Co-op – Landscape Architecture & Planning (Summer 2027)",
 "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4393425009",
 "posted": "2026-09-15",
@@ -54376,10 +53971,10 @@
 },
 {
 "title": "Intern/Co-op - Site/Civil Engineering (Spring 2027)",
-"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403070009",
+"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403078009",
 "posted": "2026-09-15",
 "locs": [
-"Pittsburgh, PA"
+"Milwaukee, WI"
 ],
 "company": "Langan Engineering & Environmental Services",
 "ats": "greenhouse",
@@ -54410,10 +54005,10 @@
 },
 {
 "title": "Intern/Co-op - Site/Civil Engineering (Spring 2027)",
-"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403078009",
+"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403070009",
 "posted": "2026-09-15",
 "locs": [
-"Milwaukee, WI"
+"Pittsburgh, PA"
 ],
 "company": "Langan Engineering & Environmental Services",
 "ats": "greenhouse",
@@ -55634,10 +55229,10 @@
 },
 {
 "title": "Intern/Co-op - Site/Civil Engineering (Summer 2027)",
-"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4386908009",
+"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4342428009",
 "posted": "2026-09-14",
 "locs": [
-"Denver, Colorado, United States"
+"Parsippany, NJ"
 ],
 "company": "Langan Engineering & Environmental Services",
 "ats": "greenhouse",
@@ -55668,10 +55263,10 @@
 },
 {
 "title": "Intern/Co-op - Site/Civil Engineering (Summer 2027)",
-"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4342428009",
+"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4386908009",
 "posted": "2026-09-14",
 "locs": [
-"Parsippany, NJ"
+"Denver, Colorado, United States"
 ],
 "company": "Langan Engineering & Environmental Services",
 "ats": "greenhouse",
@@ -55851,6 +55446,60 @@
 "company": "Formlabs",
 "ats": "greenhouse",
 "board": "https://job-boards.greenhouse.io/formlabs",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": "Summer 2027"
+},
+{
+"title": "Product Design Intern (2027)",
+"url": "https://boards.greenhouse.io/figma/jobs/6180005004?gh_jid=6180005004",
+"posted": "2026-09-14",
+"locs": [
+"San Francisco, CA • New York, NY",
+"US"
+],
+"company": "Figma",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/figma",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Software Engineer Intern (London, United Kingdom) (Summer 2027) ",
+"url": "https://boards.greenhouse.io/figma/jobs/6152695004?gh_jid=6152695004",
+"posted": "2026-09-14",
+"locs": [
+"London, England",
+"London, UK"
+],
+"company": "Figma",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/figma",
+"countries": [
+"United Kingdom"
+],
+"visa": null,
+"visa_quote": "",
+"season": "Summer 2027"
+},
+{
+"title": "Software Engineer Intern (Summer 2027)",
+"url": "https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004",
+"posted": "2026-09-14",
+"locs": [
+"San Francisco, CA • New York, NY",
+"US"
+],
+"company": "Figma",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/figma",
 "countries": [
 "United States"
 ],
@@ -57336,10 +56985,10 @@
 },
 {
 "title": "Intern/Co-op – Site/Civil Engineering (Summer 2027)",
-"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4388898009",
+"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4393315009",
 "posted": "2026-09-10",
 "locs": [
-"Fort Worth, TX"
+"Celina, TX"
 ],
 "company": "Langan Engineering & Environmental Services",
 "ats": "greenhouse",
@@ -57353,10 +57002,10 @@
 },
 {
 "title": "Intern/Co-op – Site/Civil Engineering (Summer 2027)",
-"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4393315009",
+"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4388898009",
 "posted": "2026-09-10",
 "locs": [
-"Celina, TX"
+"Fort Worth, TX"
 ],
 "company": "Langan Engineering & Environmental Services",
 "ats": "greenhouse",
@@ -57820,24 +57469,6 @@
 {
 "title": "Fluid Component Intern Summer 2027",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990365003",
-"posted": "2026-09-09",
-"locs": [
-"Long Beach, CA",
-"Long Beach, California, United States"
-],
-"company": "Rocket Lab Corporation",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/rocketlab",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
-},
-{
-"title": "Turbomachinery Intern Summer 2027",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/7987208003",
 "posted": "2026-09-09",
 "locs": [
 "Long Beach, CA",
@@ -59130,6 +58761,24 @@
 "season": ""
 },
 {
+"title": "Intern",
+"url": "https://www.tower-research.com/open-positions/?gh_jid=8184771",
+"posted": "2026-09-07",
+"locs": [
+"Gift City",
+"Gurgaon, Haryana, India"
+],
+"company": "Tower Research Capital",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/towerresearchcapital",
+"countries": [
+"India"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
 "title": "Software Engineer, Intern",
 "url": "https://stripe.com/jobs/search?gh_jid=8130883",
 "posted": "2026-09-07",
@@ -59927,6 +59576,31 @@
 "season": ""
 },
 {
+"title": "Summer 2027 Internship Opportunities – Resume & Information Submission",
+"url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4710964006",
+"posted": "2026-09-03",
+"locs": [
+"Woburn, MA; Arlington, VA; Melbourne, FL; San Diego, CA; Dayton, OH",
+"Arlington, Virginia, United States",
+"Atlanta, Georgia, United States",
+"Dayton, Ohio, United States",
+"Melbourne, Florida, United States",
+"Remote, United States",
+"San Diego, California, United States",
+"Woburn, Massachusetts, United States"
+],
+"company": "STR",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/systemstechnologyresearch",
+"countries": [
+"Australia",
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": "Summer 2027"
+},
+{
 "title": "Autonomy Engineer Intern, Computer Vision / Deep Learning, 2027",
 "url": "https://jobs.ashbyhq.com/skydio/ae4a6f7d-a240-4fa2-8c8e-04cc906e4ef9",
 "posted": "2026-09-03",
@@ -60544,6 +60218,29 @@
 "season": "Summer 2027"
 },
 {
+"title": "Quantitative Researcher Intern, Bachelor's or Master's",
+"url": "https://www.tower-research.com/open-positions/?gh_jid=8168750",
+"posted": "2026-09-01",
+"locs": [
+"Singapore, Hong Kong, Shanghai, Sydney",
+"Hong Kong Island, Hong Kong",
+"China",
+"Singapore",
+"Sydney, New South Wales, Australia"
+],
+"company": "Tower Research Capital",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/towerresearchcapital",
+"countries": [
+"Australia",
+"Singapore",
+"United Kingdom"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
 "title": "Software Engineer Fullstack - Stage de fin d'études Paris - Theodo",
 "url": "https://jobs.lever.co/theodo/1ac86dcc-0d9f-4550-aff1-8d66f087312d",
 "posted": "2026-09-01",
@@ -61018,6 +60715,29 @@
 "season": ""
 },
 {
+"title": "Quantitative Researcher Intern, PhD or Postdoc",
+"url": "https://www.tower-research.com/open-positions/?gh_jid=8168634",
+"posted": "2026-08-31",
+"locs": [
+"Singapore, Hong Kong, Shanghai, Sydney",
+"Hong Kong Island, Hong Kong",
+"China",
+"Singapore",
+"Sydney, New South Wales, Australia"
+],
+"company": "Tower Research Capital",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/towerresearchcapital",
+"countries": [
+"Australia",
+"Singapore",
+"United Kingdom"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
 "title": "Software Engineer, Intern",
 "url": "https://stripe.com/jobs/search?gh_jid=8130867",
 "posted": "2026-08-31",
@@ -61159,21 +60879,6 @@
 "countries": [
 "Australia"
 ],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Year-Round Internship - Partnerships Team",
-"url": "https://boards.greenhouse.io/opensesame/jobs/8166817?gh_jid=8166817",
-"posted": "2026-08-31",
-"locs": [
-"Remote"
-],
-"company": "OpenSesame",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/opensesame",
-"countries": [],
 "visa": null,
 "visa_quote": "",
 "season": ""
@@ -61350,6 +61055,24 @@
 "company": "Hudson River Trading",
 "ats": "greenhouse",
 "board": "https://job-boards.greenhouse.io/wehrtyou",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": "Summer 2027"
+},
+{
+"title": "Software Engineering Intern, AML Platform (Summer 2027)",
+"url": "https://job-boards.greenhouse.io/hpiq/jobs/6114781004",
+"posted": "2026-08-31",
+"locs": [
+"San Francisco, CA",
+"San Francisco, California, United States"
+],
+"company": "HP IQ",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/hpiq",
 "countries": [
 "United States"
 ],
@@ -62000,24 +61723,6 @@
 "season": "Fall 2026"
 },
 {
-"title": "2027 US Mechanical Engineering Internship",
-"url": "https://job-boards.greenhouse.io/axontalentcommunity/jobs/7978840003",
-"posted": "2026-08-26",
-"locs": [
-"Arizona, USA",
-"Scottsdale, Arizona, United States"
-],
-"company": "Join Our Talent Community",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/axontalentcommunity",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
 "title": "AI Research Intern: Foundation Models - IMMEDIATE START",
 "url": "https://jobs.ashbyhq.com/graymatter-robotics/dea0f08d-ebf5-4e55-b9cb-e6302014f429",
 "posted": "2026-08-26",
@@ -62140,21 +61845,6 @@
 "company": "dynamiccatholic",
 "ats": "lever",
 "board": "https://jobs.lever.co/dynamiccatholic",
-"countries": [],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Intern Sales",
-"url": "https://job-boards.greenhouse.io/compeerfinancial/jobs/5399883008",
-"posted": "2026-08-26",
-"locs": [
-"MN-Mankato"
-],
-"company": "Compeer Financial",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/compeerfinancial",
 "countries": [],
 "visa": null,
 "visa_quote": "",
@@ -62402,40 +62092,6 @@
 "season": "Summer 2027"
 },
 {
-"title": "Intern Engineering",
-"url": "https://job-boards.greenhouse.io/compeerfinancial/jobs/5404850008",
-"posted": "2026-08-25",
-"locs": [
-"IL-Bloomington; WI-SunPrairie",
-"IL-Bloomington",
-"WI-Sun Prairie"
-],
-"company": "Compeer Financial",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/compeerfinancial",
-"countries": [],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Intern Engineering",
-"url": "https://job-boards.greenhouse.io/compeerfinancial/jobs/5404994008",
-"posted": "2026-08-25",
-"locs": [
-"WI-Sun Prairie; IL-Bloomington",
-"IL-Bloomington",
-"WI-Sun Prairie"
-],
-"company": "Compeer Financial",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/compeerfinancial",
-"countries": [],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
 "title": "Hardware Technical Program Management Intern",
 "url": "https://jobs.ashbyhq.com/base-power/c6228333-5f84-4363-9a3a-fd1dfb8ad1a2",
 "posted": "2026-08-25",
@@ -62680,24 +62336,6 @@
 "visa": null,
 "visa_quote": "",
 "season": "Summer 2027"
-},
-{
-"title": "Mechanical Engineering Intern (Spring 2027)",
-"url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7921114003",
-"posted": "2026-08-24",
-"locs": [
-"Los Angeles, CA (On-site)",
-"El Segundo, California, United States"
-],
-"company": "Freeform",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/freeformfuturecorp",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": "Spring 2027"
 },
 {
 "title": "Construction Superintendent Intern (Summer 2027)",
@@ -63874,6 +63512,23 @@
 "season": "Summer 2027"
 },
 {
+"title": "Quantitative Developer Intern",
+"url": "https://www.tower-research.com/open-positions/?gh_jid=8138524",
+"posted": "2026-08-18",
+"locs": [
+"Singapore"
+],
+"company": "Tower Research Capital",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/towerresearchcapital",
+"countries": [
+"Singapore"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
 "title": "General Internship",
 "url": "https://job-boards.greenhouse.io/mcadams/jobs/5214716007",
 "posted": "2026-08-18",
@@ -63946,24 +63601,6 @@
 "visa": null,
 "visa_quote": "",
 "season": ""
-},
-{
-"title": "Mechanical Engineering Intern (Summer 2027)",
-"url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7894117003",
-"posted": "2026-08-18",
-"locs": [
-"Los Angeles, CA (On-site)",
-"El Segundo, California, United States"
-],
-"company": "Freeform",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/freeformfuturecorp",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": "Summer 2027"
 },
 {
 "title": "Product Intern",
@@ -64636,10 +64273,10 @@
 },
 {
 "title": "Intern/Co-op - Site/Civil Engineering (Summer 2027)",
-"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4361552009",
+"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4360846009",
 "posted": "2026-08-10",
 "locs": [
-"Houston, TX"
+"Dallas, TX"
 ],
 "company": "Langan Engineering & Environmental Services",
 "ats": "greenhouse",
@@ -64653,10 +64290,10 @@
 },
 {
 "title": "Intern/Co-op - Site/Civil Engineering (Summer 2027)",
-"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4360846009",
+"url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4361552009",
 "posted": "2026-08-10",
 "locs": [
-"Dallas, TX"
+"Houston, TX"
 ],
 "company": "Langan Engineering & Environmental Services",
 "ats": "greenhouse",
@@ -64876,23 +64513,6 @@
 "company": "Keeper Security",
 "ats": "greenhouse",
 "board": "https://job-boards.greenhouse.io/keepersecurity",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "2027 US Electrical Engineering Internship",
-"url": "https://job-boards.greenhouse.io/axontalentcommunity/jobs/7837252003",
-"posted": "2026-08-07",
-"locs": [
-"Scottsdale, Arizona, United States"
-],
-"company": "Join Our Talent Community",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/axontalentcommunity",
 "countries": [
 "United States"
 ],
@@ -65258,6 +64878,23 @@
 "board": "https://jobs.ashbyhq.com/VREY",
 "countries": [
 "Germany"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Algorithmic Trader Intern",
+"url": "https://job-boards.greenhouse.io/transmarketgroup/jobs/5151581007?gh_jid=5151581007",
+"posted": "2026-08-03",
+"locs": [
+"Chicago, Illinois, United States"
+],
+"company": "TransMarket Group",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/transmarketgroup",
+"countries": [
+"United States"
 ],
 "visa": null,
 "visa_quote": "",
@@ -65902,6 +65539,27 @@
 "board": "https://jobs.lever.co/penumbrainc",
 "countries": [
 "Singapore"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "AI Research Intern (PhD) – 3D Computer Vision",
+"url": "https://helsing.ai/jobs/4941957101?gh_jid=4941957101",
+"posted": "2026-07-30",
+"locs": [
+"Barcelona; Berlin; London; Munich; Paris",
+"München, Germany"
+],
+"company": "Helsing",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/helsing",
+"countries": [
+"France",
+"Germany",
+"Spain",
+"United Kingdom"
 ],
 "visa": null,
 "visa_quote": "",
@@ -66655,6 +66313,23 @@
 "season": ""
 },
 {
+"title": "Software Engineering Internship - Summer 2027",
+"url": "https://job-boards.greenhouse.io/ctccampusboard/jobs/4708230005",
+"posted": "2026-07-20",
+"locs": [
+"Chicago, Illinois, United States"
+],
+"company": "CTC Campus - External, Not Advertised",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/ctccampusboard",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": "Summer 2027"
+},
+{
 "title": "AI/SWE Intern",
 "url": "https://jobs.ashbyhq.com/bild-ai/b333f0f7-0ca6-4509-8697-9303396b5364",
 "posted": "2026-07-20",
@@ -67095,6 +66770,24 @@
 },
 {
 "title": "Quantitative Research Intern",
+"url": "https://job-boards.greenhouse.io/drweng/jobs/7957756",
+"posted": "2026-07-13",
+"locs": [
+"London",
+"London, United Kingdom"
+],
+"company": "DRW",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/drweng",
+"countries": [
+"United Kingdom"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Quantitative Research Intern",
 "url": "https://job-boards.greenhouse.io/drweng/jobs/7818540",
 "posted": "2026-07-13",
 "locs": [
@@ -67107,24 +66800,6 @@
 "board": "https://job-boards.greenhouse.io/drweng",
 "countries": [
 "United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Quantitative Research Intern",
-"url": "https://job-boards.greenhouse.io/drweng/jobs/7957756",
-"posted": "2026-07-13",
-"locs": [
-"London",
-"London, United Kingdom"
-],
-"company": "DRW",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/drweng",
-"countries": [
-"United Kingdom"
 ],
 "visa": null,
 "visa_quote": "",
@@ -67201,24 +66876,6 @@
 "visa": null,
 "visa_quote": "",
 "season": "Summer 2027"
-},
-{
-"title": "Impiricus Intern",
-"url": "https://job-boards.greenhouse.io/impiricus/jobs/5324077008",
-"posted": "2026-07-10",
-"locs": [
-"Atlanta, GA, New York, NY, or Remote, USA",
-"Atlanta, Georgia, United States"
-],
-"company": "Impiricus",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/impiricus",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
 },
 {
 "title": "SDR Intern - Munich ",
@@ -67544,6 +67201,62 @@
 "visa": null,
 "visa_quote": "",
 "season": ""
+},
+{
+"title": "Quantitative Developer Intern - Summer 2027",
+"url": "https://www.tower-research.com/open-positions/?gh_jid=8044334",
+"posted": "2026-07-05",
+"locs": [
+"New York, Chicago",
+"Chicago, IL, United States",
+"New York, NY, United States"
+],
+"company": "Tower Research Capital",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/towerresearchcapital",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": "Summer 2027"
+},
+{
+"title": "Quantitative Trader Intern, PhD",
+"url": "https://www.tower-research.com/open-positions/?gh_jid=8024138",
+"posted": "2026-07-05",
+"locs": [
+"New York",
+"New York, NY, United States"
+],
+"company": "Tower Research Capital",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/towerresearchcapital",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Quantitative Trader/Researcher Intern - Summer 2027",
+"url": "https://www.tower-research.com/open-positions/?gh_jid=8024128",
+"posted": "2026-07-05",
+"locs": [
+"New York, Chicago",
+"Chicago, IL, United States",
+"New York, NY, United States"
+],
+"company": "Tower Research Capital",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/towerresearchcapital",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": "Summer 2027"
 },
 {
 "title": "Metallurgical Engineering Intern",
@@ -67928,14 +67641,32 @@
 "url": "https://job-boards.eu.greenhouse.io/caronsale/jobs/4902099101",
 "posted": "2026-06-24",
 "locs": [
-"Berlin, Germany",
-"Berlin, Berlin, Germany"
+"Berlin, Germany"
 ],
 "company": "CarOnSale",
 "ats": "greenhouse",
 "board": "https://job-boards.greenhouse.io/caronsale",
 "countries": [
 "Germany"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Working Student - Corporate IT & Operations (London/Berlin) ",
+"url": "https://traderepublic.com/en-de/about?jobId=7781222003&gh_jid=7781222003",
+"posted": "2026-06-23",
+"locs": [
+"Berlin; London",
+"London, England, United Kingdom"
+],
+"company": "Trade Republic",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/traderepublicbank",
+"countries": [
+"Germany",
+"United Kingdom"
 ],
 "visa": null,
 "visa_quote": "",
@@ -68442,24 +68173,6 @@
 "season": ""
 },
 {
-"title": "Scientific Intern",
-"url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5255320008",
-"posted": "2026-06-11",
-"locs": [
-"Boston, MA, USA",
-"Boston, MA, United States"
-],
-"company": "QuEra Computing, Inc.",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/queracomputinginc",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
 "title": "Strategy & Operations Intern",
 "url": "https://jobs.ashbyhq.com/netbird/7464aa50-cb6f-4be2-bed0-3e5037179955",
 "posted": "2026-06-11",
@@ -68675,8 +68388,7 @@
 "url": "https://job-boards.eu.greenhouse.io/caronsale/jobs/4890574101",
 "posted": "2026-06-10",
 "locs": [
-"Berlin, Germany",
-"Berlin, Berlin, Germany"
+"Berlin, Germany"
 ],
 "company": "CarOnSale",
 "ats": "greenhouse",
@@ -68878,24 +68590,6 @@
 "season": ""
 },
 {
-"title": "Talent Acquisition Intern",
-"url": "https://job-boards.greenhouse.io/prophet/jobs/4702324005",
-"posted": "2026-06-03",
-"locs": [
-"New York",
-"New York, New York, United States"
-],
-"company": "Prophet",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/prophet",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
 "title": "Founding Engineer Intern",
 "url": "https://jobs.ashbyhq.com/Clera/d3c69268-3324-4a84-b911-7a4303672767",
 "posted": "2026-06-03",
@@ -68912,6 +68606,40 @@
 ],
 "visa": "offered",
 "visa_quote": "Visa sponsorship is available.",
+"season": ""
+},
+{
+"title": "DevOps/SRE Intern",
+"url": "https://job-boards.greenhouse.io/transmarketgroup/jobs/5151577007?gh_jid=5151577007",
+"posted": "2026-06-02",
+"locs": [
+"Chicago, Illinois, United States"
+],
+"company": "TransMarket Group",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/transmarketgroup",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Quantitative Trader Intern",
+"url": "https://job-boards.greenhouse.io/transmarketgroup/jobs/5151569007?gh_jid=5151569007",
+"posted": "2026-06-02",
+"locs": [
+"Chicago, Illinois, United States"
+],
+"company": "TransMarket Group",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/transmarketgroup",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
 "season": ""
 },
 {
@@ -69390,6 +69118,24 @@
 "season": ""
 },
 {
+"title": "Intern Influencer & Affiliate Marketing - Spanish Speaker",
+"url": "https://traderepublic.com/en-de/about?jobId=7728317003&gh_jid=7728317003",
+"posted": "2026-05-11",
+"locs": [
+"Headquarter",
+"Berlin, Berlin, Germany"
+],
+"company": "Trade Republic",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/traderepublicbank",
+"countries": [
+"Germany"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
 "title": "Deployment Strategist, Internship",
 "url": "https://jobs.lever.co/palantir/774cf5c9-bf6a-4d77-bf60-d50ef1beb1a0",
 "posted": "2026-05-11",
@@ -69731,6 +69477,24 @@
 "company": "VREY",
 "ats": "ashby",
 "board": "https://jobs.ashbyhq.com/VREY",
+"countries": [
+"Germany"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Intern Influencer & Affiliate Marketing",
+"url": "https://traderepublic.com/en-de/about?jobId=7723561003&gh_jid=7723561003",
+"posted": "2026-05-05",
+"locs": [
+"Headquarter",
+"Berlin, Berlin, Germany"
+],
+"company": "Trade Republic",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/traderepublicbank",
 "countries": [
 "Germany"
 ],
@@ -70251,6 +70015,24 @@
 "season": ""
 },
 {
+"title": "Robotics Electrical Engineering Intern (Fall/Winter 2026)",
+"url": "https://job-boards.greenhouse.io/roboforce/jobs/5181214008",
+"posted": "2026-04-14",
+"locs": [
+"Milpitas, CA",
+"Milpitas, California, United States"
+],
+"company": "RoboForce",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/roboforce",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": "Winter 2026"
+},
+{
 "title": "DFT Intern",
 "url": "https://jobs.ashbyhq.com/Etched/5f1f5739-3b58-467c-b351-ff183c94d96d",
 "posted": "2026-04-13",
@@ -70648,24 +70430,6 @@
 "season": ""
 },
 {
-"title": "Policy Intern",
-"url": "https://job-boards.greenhouse.io/rtwinvestments/jobs/5164335008",
-"posted": "2026-03-26",
-"locs": [
-"New York",
-"New York City"
-],
-"company": "RTW Investments",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/rtwinvestments",
-"countries": [
-"United States"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
 "title": "Robotics & Embedded Systems Intern",
 "url": "https://jobs.ashbyhq.com/odys-aviation/d15b1f56-d160-403e-8d12-90f531eb490f",
 "posted": "2026-03-26",
@@ -70938,23 +70702,6 @@
 "visa": null,
 "visa_quote": "",
 "season": "Summer 2027"
-},
-{
-"title": "Japan Internship ",
-"url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5155817008",
-"posted": "2026-03-17",
-"locs": [
-"Tsukuba, Japan"
-],
-"company": "QuEra Computing, Inc.",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/queracomputinginc",
-"countries": [
-"Japan"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
 },
 {
 "title": "Product Design Engineering Intern, Fall/Winter 2026",
@@ -72563,8 +72310,7 @@
 "url": "https://job-boards.greenhouse.io/octaura/jobs/4960463007",
 "posted": "2026-01-05",
 "locs": [
-"New York",
-"New York, New York, United States"
+"New York"
 ],
 "company": "Octaura",
 "ats": "greenhouse",
@@ -72591,24 +72337,6 @@
 "countries": [
 "United States"
 ],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "VC Intern 风险投资实习生",
-"url": "https://jobs.ashbyhq.com/Kirin/f3ee27f7-aa1c-4645-b367-62c5c6c7b664",
-"posted": "2025-12-27",
-"locs": [
-"Shenzhen",
-"China",
-"Hong Kong"
-],
-"remote": true,
-"company": "Kirin",
-"ats": "ashby",
-"board": "https://jobs.ashbyhq.com/kirin",
-"countries": [],
 "visa": null,
 "visa_quote": "",
 "season": ""
@@ -72761,6 +72489,24 @@
 "board": "https://jobs.lever.co/palantir",
 "countries": [
 "United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Working Student - Social Media & Community Management",
+"url": "https://traderepublic.com/en-de/about?jobId=7550818003&gh_jid=7550818003",
+"posted": "2025-12-08",
+"locs": [
+"Headquarter",
+"Berlin, Berlin, Germany"
+],
+"company": "Trade Republic",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/traderepublicbank",
+"countries": [
+"Germany"
 ],
 "visa": null,
 "visa_quote": "",
@@ -73170,6 +72916,24 @@
 "visa": null,
 "visa_quote": "",
 "season": "Summer 2027"
+},
+{
+"title": "Brand Strategy Intern - Italian Speaker ",
+"url": "https://traderepublic.com/en-de/about?jobId=7527243003&gh_jid=7527243003",
+"posted": "2025-11-13",
+"locs": [
+"Headquarter",
+"Berlin, Berlin, Germany"
+],
+"company": "Trade Republic",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/traderepublicbank",
+"countries": [
+"Germany"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
 },
 {
 "title": "TAP Summer Associate (Summer 2027)",
@@ -74767,6 +74531,24 @@
 "season": ""
 },
 {
+"title": "Quantitative Developer Intern",
+"url": "https://www.tower-research.com/open-positions/?gh_jid=7011493",
+"posted": "2025-06-25",
+"locs": [
+"Paris",
+"Paris, Paris, France"
+],
+"company": "Tower Research Capital",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/towerresearchcapital",
+"countries": [
+"France"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
 "title": "School Psychologist Intern",
 "url": "https://jobs.lever.co/rocketship/5e6fd276-1cec-4219-8eee-dcac2c907083",
 "posted": "2025-06-25",
@@ -75032,6 +74814,23 @@
 "company": "Fuse",
 "ats": "ashby",
 "board": "https://jobs.ashbyhq.com/Fuse",
+"countries": [
+"United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Looking for College Internship?",
+"url": "https://job-boards.greenhouse.io/abilitypath/jobs/4741392007",
+"posted": "2025-05-21",
+"locs": [
+"Redwood City, California"
+],
+"company": "AbilityPath",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/abilitypath",
 "countries": [
 "United States"
 ],
@@ -75715,8 +75514,7 @@
 "url": "https://job-boards.greenhouse.io/octaura/jobs/4662934007",
 "posted": "2025-03-04",
 "locs": [
-"New York",
-"New York, New York, United States"
+"New York"
 ],
 "company": "Octaura",
 "ats": "greenhouse",
@@ -76324,23 +76122,6 @@
 "board": "https://jobs.eu.lever.co/karllagerfeld",
 "countries": [
 "Netherlands"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
-"title": "Internship Inquiries ",
-"url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/4182470008",
-"posted": "2024-10-21",
-"locs": [
-"Boston, MA, USA"
-],
-"company": "QuEra Computing, Inc.",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/queracomputinginc",
-"countries": [
-"United States"
 ],
 "visa": null,
 "visa_quote": "",
@@ -78725,24 +78506,6 @@
 "season": ""
 },
 {
-"title": "Design Intern",
-"url": "https://job-boards.greenhouse.io/prophet/jobs/4297897005",
-"posted": "2023-11-30",
-"locs": [
-"London",
-"London, England, United Kingdom"
-],
-"company": "Prophet",
-"ats": "greenhouse",
-"board": "https://job-boards.greenhouse.io/prophet",
-"countries": [
-"United Kingdom"
-],
-"visa": null,
-"visa_quote": "",
-"season": ""
-},
-{
 "title": "Mechanical Engineer Intern [Winter 2027]",
 "url": "https://job-boards.greenhouse.io/figureai/jobs/4303098006",
 "posted": "2023-11-09",
@@ -79083,8 +78846,7 @@
 "url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/5174914",
 "posted": "2023-07-13",
 "locs": [
-"Munich, Germany",
-"Dusseldorf, Germany"
+"Munich, Germany"
 ],
 "company": "Charles River Associates",
 "ats": "greenhouse",
@@ -80344,6 +80106,24 @@
 "board": "https://jobs.lever.co/logrocket",
 "countries": [
 "United States"
+],
+"visa": null,
+"visa_quote": "",
+"season": ""
+},
+{
+"title": "Intern - Executive Office",
+"url": "https://traderepublic.com/en-de/about?jobId=4221684003&gh_jid=4221684003",
+"posted": "2020-12-17",
+"locs": [
+"Headquarter",
+"Berlin, Berlin, Germany"
+],
+"company": "Trade Republic",
+"ats": "greenhouse",
+"board": "https://job-boards.greenhouse.io/traderepublicbank",
+"countries": [
+"Germany"
 ],
 "visa": null,
 "visa_quote": "",
