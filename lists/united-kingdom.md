@@ -1,62 +1,61 @@
-# 🇬🇧 United Kingdom: 225 open internships
+# 🇬🇧 United Kingdom: 221 open internships
 
-Updated 2027-01-01. Newest first. [Back to all regions](../README.md)
+Updated 2027-01-02. Newest first. [Back to all regions](../README.md)
 
 | Company | Internship | Location | Visa sponsorship | Age |
 |---|---|---|---|---:|
-| [Point72](https://job-boards.greenhouse.io/point72) | [Quantitative Researcher Intern](https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002) | London, Paris, Hong Kong +3 |  | 8d |
-| [Mistral](https://jobs.ashbyhq.com/mistral.ai) | [Applied Scientist (Internship), EMEA](https://jobs.ashbyhq.com/mistral.ai/c8beaf12-675c-4b63-a07c-8bad9260c08c) | Paris +2 |  | 9d |
-| [H Company](https://jobs.ashbyhq.com/hcompany) | [Research Intern (PhD), Safety and Alignment](https://jobs.ashbyhq.com/hcompany/117be4d8-f8d9-4483-915d-55482f2280f1) | Hybrid London +1 | ❌ No | 9d |
-| [H Company](https://jobs.ashbyhq.com/hcompany) | [Research Intern (PhD), Reinforcement Learning](https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f) | Hybrid London +1 | ❌ No | 9d |
-| [Niantic Spatial](https://jobs.ashbyhq.com/niantic-spatial) | [PhD R&D Intern](https://jobs.ashbyhq.com/niantic-spatial/cb1e91f1-71a3-40a6-ae1e-72421847e81a) | London +1 | ❌ No | 10d |
-| [Niantic Spatial](https://jobs.ashbyhq.com/niantic-spatial) | [PhD R&D Intern](https://jobs.ashbyhq.com/niantic-spatial/cda87be0-0484-4b78-ac5e-679a429df98d) | London +1 | ❌ No | 10d |
-| [Niantic Spatial](https://jobs.ashbyhq.com/niantic-spatial) | [PhD R&D Intern](https://jobs.ashbyhq.com/niantic-spatial/ac1a9c83-9794-4247-9502-a4b04c394b0f) | London +1 | ❌ No | 10d |
-| [Flagright](https://jobs.ashbyhq.com/flagright.com) | [Product Operations Intern](https://jobs.ashbyhq.com/flagright.com/b372f2b5-71d1-462f-a63e-f54ab9992d37) | London, UK +1 | ❌ No | 10d |
-| [SPAICE](https://jobs.ashbyhq.com/spaice-tech) | [Computer Vision Intern (Summer 2027)](https://jobs.ashbyhq.com/spaice-tech/e3f67cc8-c383-478a-89dc-bd535605cd9b) | London +1 |  | 11d |
-| [Niantic Spatial](https://jobs.ashbyhq.com/niantic-spatial) | [PhD R&D Intern](https://jobs.ashbyhq.com/niantic-spatial/77e89f80-3818-4329-a0a1-6eb2b421f70c) | London +1 | ❌ No | 15d |
-| [David Zwirner](https://job-boards.greenhouse.io/davidzwirnergallery) | [Operations Intern](https://job-boards.greenhouse.io/davidzwirnergallery/jobs/5329186007) | London, UK +1 |  | 16d |
-| [Battery](https://job-boards.greenhouse.io/batteryventures) | [2027 Private Equity Internship - London](https://job-boards.greenhouse.io/batteryventures/jobs/5505717008) | London, UK +1 |  | 17d |
-| [Point72](https://job-boards.greenhouse.io/point72) | [Macro Data Analyst Internship](https://boards.greenhouse.io/point72/jobs/8985097002?gh_jid=8985097002) | London, UK +1 |  | 18d |
-| [Human Rights Watch](https://job-boards.greenhouse.io/humanrightswatch) | [Development & Outreach Department Intern](https://job-boards.greenhouse.io/humanrightswatch/jobs/8985324002) | London, England, United Kingdom |  | 18d |
-| [quantinuum](https://jobs.eu.lever.co/quantinuum) | [Internship Opportunities with Quantinuum 2027 - UK/Germany (copy)](https://jobs.eu.lever.co/quantinuum/4176f193-f228-407f-8fe5-1ed01c28f43f) | UK London or Cambridge +2 |  | 21d |
-| [KBRA](https://job-boards.greenhouse.io/krollbondratingagency) | [2027 Intern - CMBS (London)](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8971637002) | London, United Kingdom +1 |  | 21d |
-| [Aptura](https://jobs.ashbyhq.com/aptura) | [Expert Network Intern](https://jobs.ashbyhq.com/aptura/8aca1e2d-34e7-47a1-82d3-3629234f1c58) | London +1 |  | 23d |
-| [Keyrock](https://jobs.ashbyhq.com/keyrock) | [DeFi Quant Trader Intern (Digital Assets Market Making) - Brussels](https://jobs.ashbyhq.com/Keyrock/5dc81385-337e-471a-9269-baa9fc08005d) | London +3 |  | 24d |
-| [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [Software Engineer, Data Search (Internship)](https://jobs.lever.co/woven-by-toyota/3d09d6b6-e9b8-44ae-a59e-d3aba1b8e587) | London +1 |  | 25d |
-| [KnowBe4](https://job-boards.greenhouse.io/knowbe4) | [Marketing Intern (Demand Generation) (Located in London)](https://job-boards.greenhouse.io/knowbe4/jobs/8970698002) | London, England, United Kingdom |  | 25d |
-| [intropic](https://jobs.lever.co/intropic) | [Equity L/S Client & Growth Intern](https://jobs.lever.co/intropic/04c2808b-f2ca-459c-8cde-2ac2c6a09196) | London UK +1 |  | 25d |
-| [Keyrock](https://jobs.ashbyhq.com/keyrock) | [Innovation Quant Developer Intern (DeFi/Corporate Development) - Brussels](https://jobs.ashbyhq.com/Keyrock/d2d0a311-b102-4fda-b537-1a8e926b55c7) | Brussels +3 |  | 26d |
-| [Keyrock](https://jobs.ashbyhq.com/keyrock) | [DeFi Quant Trader Intern (Credit) - Brussels](https://jobs.ashbyhq.com/Keyrock/6b46ce15-7e6b-4213-9eb4-41cc64577e24) | Brussels +3 |  | 26d |
-| [Keyrock](https://jobs.ashbyhq.com/keyrock) | [DeFi Quant Research Intern (Digital Assets Market Making) - Brussels](https://jobs.ashbyhq.com/Keyrock/4cae20e0-f315-4ccb-aa8e-df0e87969313) | Brussels +3 |  | 26d |
-| [Keyrock](https://jobs.ashbyhq.com/keyrock) | [Quantitative Analyst Intern (Digital Assets Market Making - HFT) - Brussels](https://jobs.ashbyhq.com/Keyrock/2665c2ed-9131-46d9-9a05-564e7a719d33) | Brussels +3 |  | 26d |
-| [Keyrock](https://jobs.ashbyhq.com/keyrock) | [DeFi Quant Trader Intern (Credit) - London](https://jobs.ashbyhq.com/Keyrock/959a9226-816b-4894-80e6-feaa79018d03) | London +3 |  | 26d |
-| [Keyrock](https://jobs.ashbyhq.com/keyrock) | [Innovation Quant Developer Intern (DeFi/Corporate Development) - London](https://jobs.ashbyhq.com/Keyrock/99a38fdd-4250-42b9-a92b-5c0f48d563fd) | London +2 |  | 26d |
-| [Keyrock](https://jobs.ashbyhq.com/keyrock) | [DeFi Quant Research Intern (Digital Assets Market Making) - Brussels](https://jobs.ashbyhq.com/Keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1) | London +2 |  | 26d |
-| [Teza Technologies](https://jobs.ashbyhq.com/teza-technologies) | [Teza 2027 "Quantitative Research" Internship](https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8) | London +3 |  | 28d |
-| [KnowBe4](https://job-boards.greenhouse.io/knowbe4) | [Sales Development Representative Intern (Located in London)](https://job-boards.greenhouse.io/knowbe4/jobs/8968885002) | London, England, United Kingdom |  | 29d |
-| [Aptura](https://jobs.ashbyhq.com/aptura) | [AI Operations Intern](https://jobs.ashbyhq.com/aptura/ebad3d70-496d-4e81-a790-8674b0e9d147) | London +1 |  | 29d |
-| [Wayve](https://jobs.ashbyhq.com/wayve) | [Intern, FORGE](https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1) | London, United Kingdom +3 |  | 30d |
-| [MakiPeople](https://jobs.ashbyhq.com/maki) | [Assessment Science Intern](https://jobs.ashbyhq.com/maki/9d8a5edf-bb5e-4ecd-a9dd-f9140e8800ba) | London +2 |  | 31d |
-| [Qube Research & Technologies](https://job-boards.greenhouse.io/quberesearchandtechnologies) | [2027 – Placement Year Internship, Networks Site Reliability Engineer](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964939002) | London +1 |  | 32d |
-| [ivcevidensia](https://jobs.eu.lever.co/ivcevidensia) | [Veterinary Internship - Neurology](https://jobs.eu.lever.co/ivcevidensia/5848ee54-98cb-450b-8e15-5bb0f57507e5) | Ringwood, Hampshire, England +1 |  | 36d |
-| [Aptura](https://jobs.ashbyhq.com/aptura) | [LBS Winter Intern](https://jobs.ashbyhq.com/aptura/0c0de1af-340e-4442-a5c4-a82792771480) | London +1 |  | 37d |
-| [Mistral](https://jobs.ashbyhq.com/mistral.ai) | [AI Scientist - Physics Models (Internship, Masters or Phd)](https://jobs.ashbyhq.com/mistral.ai/36f5f453-92c1-4f55-ac2a-bcfad5ffe2d2) | Paris +5 |  | 38d |
-| [Mistral](https://jobs.ashbyhq.com/mistral.ai) | [AI Scientist - Agentic Engineering - AI4Engineering - (Internship, Masters or PhD)](https://jobs.ashbyhq.com/mistral.ai/f2443351-6105-44fb-8024-f31b9ba60d0b) | Paris +5 |  | 38d |
-| [Charles River Associates - Private](https://job-boards.greenhouse.io/mbarecruitingcra) | [Intern - Risk, Investigations & Analytics practice (2027 Start)](https://job-boards.greenhouse.io/mbarecruitingcra/jobs/8300719) | London +1 |  | 39d |
-| [Upvest](https://jobs.ashbyhq.com/upvest) | [Compliance Analyst Intern (f/m/d)](https://jobs.ashbyhq.com/upvest/b2698ee6-0ffa-46dd-8b61-207765c02160) | London +1 |  | 42d |
-| [Deliveroo](https://job-boards.greenhouse.io/deliveroo) | [Software Engineering Summer Internship 2027 (London)](https://job-boards.greenhouse.io/deliveroo/jobs/8398982) | London, United Kingdom - Deliveroo |  | 43d |
-| [ivcevidensia](https://jobs.eu.lever.co/ivcevidensia) | [Veterinary Internship - Equine](https://jobs.eu.lever.co/ivcevidensia/c5151011-b748-4afa-a38c-439f578149e3) | Lichfield, Staffordshire, England +1 |  | 45d |
-| [Rubrik](https://job-boards.greenhouse.io/rubrik) | [Sales Engineering Intern (London), Summer 2027](https://www.rubrik.com/company/careers/departments/job.8351223?gh_jid=8351223) | London, England, UK +1 |  | 46d |
-| [ivcevidensia](https://jobs.eu.lever.co/ivcevidensia) | [Veterinary Internship - Surgery](https://jobs.eu.lever.co/ivcevidensia/94ab8205-0664-4ab6-8940-2900cfa8422f) | Derby, Derbyshire, England +1 |  | 46d |
-| [Addepar](https://job-boards.greenhouse.io/addepar1) | [Data Projects Intern - Summer 2027](https://job-boards.greenhouse.io/addepar1/jobs/8935678002) | Edinburgh, UK +1 | ❌ No | 52d |
-| [Addepar](https://job-boards.greenhouse.io/addepar1) | [Portfolio Data Analyst Intern - Summer 2027](https://job-boards.greenhouse.io/addepar1/jobs/8910310002) | Edinburgh, UK +1 | ❌ No | 52d |
-| [Addepar](https://job-boards.greenhouse.io/addepar1) | [Software Engineering Intern - Summer 2027](https://job-boards.greenhouse.io/addepar1/jobs/8927507002) | Edinburgh, UK +1 | ❌ No | 52d |
-| [Mistral](https://jobs.ashbyhq.com/mistral.ai) | [AI Scientist - (Internship, Masters or Phd)](https://jobs.ashbyhq.com/mistral.ai/f7245b49-92a0-4111-bba1-343183de7d97) | Paris +4 |  | 56d |
-| [Reedsy](https://jobs.ashbyhq.com/reedsy) | [Growth Marketing Intern (Discovery) - Remote](https://jobs.ashbyhq.com/reedsy/5ae9e48e-1b22-431a-baac-1250b37de581) | United Kingdom +7 |  | 57d |
-| [palantir](https://jobs.lever.co/palantir) | [Software Engineer, Internship - Sovereign AI Systems](https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e) | London, United Kingdom +1 |  | 57d |
-| [Hasbro](https://job-boards.greenhouse.io/hasbro) | [2027 Summer Internships - Commercial - [LONDON, UK]](https://job-boards.greenhouse.io/hasbro/jobs/4479105009) | London, England, United Kingdom +1 | ❌ No | 58d |
-| [Hasbro](https://job-boards.greenhouse.io/hasbro) | [2027 Summer Internships - Finance - [LONDON, UK]](https://job-boards.greenhouse.io/hasbro/jobs/4476505009) | London, England, United Kingdom +1 | ❌ No | 58d |
-| [Hasbro](https://job-boards.greenhouse.io/hasbro) | [2027 Summer Internships - Marketing - [LONDON, UK]](https://job-boards.greenhouse.io/hasbro/jobs/4476558009) | London, England, United Kingdom +1 | ❌ No | 58d |
+| [Point72](https://job-boards.greenhouse.io/point72) | [Quantitative Researcher Intern](https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002) | London, Paris, Hong Kong +3 |  | 9d |
+| [Mistral](https://jobs.ashbyhq.com/mistral.ai) | [Applied Scientist (Internship), EMEA](https://jobs.ashbyhq.com/mistral.ai/c8beaf12-675c-4b63-a07c-8bad9260c08c) | Paris +2 |  | 10d |
+| [H Company](https://jobs.ashbyhq.com/hcompany) | [Research Intern (PhD), Safety and Alignment](https://jobs.ashbyhq.com/hcompany/117be4d8-f8d9-4483-915d-55482f2280f1) | Hybrid London +1 | ❌ No | 10d |
+| [H Company](https://jobs.ashbyhq.com/hcompany) | [Research Intern (PhD), Reinforcement Learning](https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f) | Hybrid London +1 | ❌ No | 10d |
+| [Niantic Spatial](https://jobs.ashbyhq.com/niantic-spatial) | [PhD R&D Intern](https://jobs.ashbyhq.com/niantic-spatial/cb1e91f1-71a3-40a6-ae1e-72421847e81a) | London +1 | ❌ No | 11d |
+| [Niantic Spatial](https://jobs.ashbyhq.com/niantic-spatial) | [PhD R&D Intern](https://jobs.ashbyhq.com/niantic-spatial/cda87be0-0484-4b78-ac5e-679a429df98d) | London +1 | ❌ No | 11d |
+| [Niantic Spatial](https://jobs.ashbyhq.com/niantic-spatial) | [PhD R&D Intern](https://jobs.ashbyhq.com/niantic-spatial/ac1a9c83-9794-4247-9502-a4b04c394b0f) | London +1 | ❌ No | 11d |
+| [Flagright](https://jobs.ashbyhq.com/flagright.com) | [Product Operations Intern](https://jobs.ashbyhq.com/flagright.com/b372f2b5-71d1-462f-a63e-f54ab9992d37) | London, UK +1 | ❌ No | 11d |
+| [SPAICE](https://jobs.ashbyhq.com/spaice-tech) | [Computer Vision Intern (Summer 2027)](https://jobs.ashbyhq.com/spaice-tech/e3f67cc8-c383-478a-89dc-bd535605cd9b) | London +1 |  | 12d |
+| [Niantic Spatial](https://jobs.ashbyhq.com/niantic-spatial) | [PhD R&D Intern](https://jobs.ashbyhq.com/niantic-spatial/77e89f80-3818-4329-a0a1-6eb2b421f70c) | London +1 | ❌ No | 16d |
+| [David Zwirner](https://job-boards.greenhouse.io/davidzwirnergallery) | [Operations Intern](https://job-boards.greenhouse.io/davidzwirnergallery/jobs/5329186007) | London, UK +1 |  | 17d |
+| [Battery](https://job-boards.greenhouse.io/batteryventures) | [2027 Private Equity Internship - London](https://job-boards.greenhouse.io/batteryventures/jobs/5505717008) | London, UK +1 |  | 18d |
+| [Point72](https://job-boards.greenhouse.io/point72) | [Macro Data Analyst Internship](https://boards.greenhouse.io/point72/jobs/8985097002?gh_jid=8985097002) | London, UK +1 |  | 19d |
+| [Human Rights Watch](https://job-boards.greenhouse.io/humanrightswatch) | [Development & Outreach Department Intern](https://job-boards.greenhouse.io/humanrightswatch/jobs/8985324002) | London, England, United Kingdom |  | 19d |
+| [quantinuum](https://jobs.eu.lever.co/quantinuum) | [Internship Opportunities with Quantinuum 2027 - UK/Germany (copy)](https://jobs.eu.lever.co/quantinuum/4176f193-f228-407f-8fe5-1ed01c28f43f) | UK London or Cambridge +2 |  | 22d |
+| [KBRA](https://job-boards.greenhouse.io/krollbondratingagency) | [2027 Intern - CMBS (London)](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8971637002) | London, United Kingdom +1 |  | 22d |
+| [Aptura](https://jobs.ashbyhq.com/aptura) | [Expert Network Intern](https://jobs.ashbyhq.com/aptura/8aca1e2d-34e7-47a1-82d3-3629234f1c58) | London +1 |  | 24d |
+| [Keyrock](https://jobs.ashbyhq.com/keyrock) | [DeFi Quant Trader Intern (Digital Assets Market Making) - Brussels](https://jobs.ashbyhq.com/Keyrock/5dc81385-337e-471a-9269-baa9fc08005d) | London +3 |  | 25d |
+| [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [Software Engineer, Data Search (Internship)](https://jobs.lever.co/woven-by-toyota/3d09d6b6-e9b8-44ae-a59e-d3aba1b8e587) | London +1 |  | 26d |
+| [KnowBe4](https://job-boards.greenhouse.io/knowbe4) | [Marketing Intern (Demand Generation) (Located in London)](https://job-boards.greenhouse.io/knowbe4/jobs/8970698002) | London, England, United Kingdom |  | 26d |
+| [intropic](https://jobs.lever.co/intropic) | [Equity L/S Client & Growth Intern](https://jobs.lever.co/intropic/04c2808b-f2ca-459c-8cde-2ac2c6a09196) | London UK +1 |  | 26d |
+| [Keyrock](https://jobs.ashbyhq.com/keyrock) | [Innovation Quant Developer Intern (DeFi/Corporate Development) - Brussels](https://jobs.ashbyhq.com/Keyrock/d2d0a311-b102-4fda-b537-1a8e926b55c7) | Brussels +3 |  | 27d |
+| [Keyrock](https://jobs.ashbyhq.com/keyrock) | [DeFi Quant Trader Intern (Credit) - Brussels](https://jobs.ashbyhq.com/Keyrock/6b46ce15-7e6b-4213-9eb4-41cc64577e24) | Brussels +3 |  | 27d |
+| [Keyrock](https://jobs.ashbyhq.com/keyrock) | [DeFi Quant Research Intern (Digital Assets Market Making) - Brussels](https://jobs.ashbyhq.com/Keyrock/4cae20e0-f315-4ccb-aa8e-df0e87969313) | Brussels +3 |  | 27d |
+| [Keyrock](https://jobs.ashbyhq.com/keyrock) | [Quantitative Analyst Intern (Digital Assets Market Making - HFT) - Brussels](https://jobs.ashbyhq.com/Keyrock/2665c2ed-9131-46d9-9a05-564e7a719d33) | Brussels +3 |  | 27d |
+| [Keyrock](https://jobs.ashbyhq.com/keyrock) | [DeFi Quant Trader Intern (Credit) - London](https://jobs.ashbyhq.com/Keyrock/959a9226-816b-4894-80e6-feaa79018d03) | London +3 |  | 27d |
+| [Keyrock](https://jobs.ashbyhq.com/keyrock) | [Innovation Quant Developer Intern (DeFi/Corporate Development) - London](https://jobs.ashbyhq.com/Keyrock/99a38fdd-4250-42b9-a92b-5c0f48d563fd) | London +2 |  | 27d |
+| [Keyrock](https://jobs.ashbyhq.com/keyrock) | [DeFi Quant Research Intern (Digital Assets Market Making) - Brussels](https://jobs.ashbyhq.com/Keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1) | London +2 |  | 27d |
+| [Teza Technologies](https://jobs.ashbyhq.com/teza-technologies) | [Teza 2027 "Quantitative Research" Internship](https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8) | London +3 |  | 29d |
+| [KnowBe4](https://job-boards.greenhouse.io/knowbe4) | [Sales Development Representative Intern (Located in London)](https://job-boards.greenhouse.io/knowbe4/jobs/8968885002) | London, England, United Kingdom |  | 30d |
+| [Aptura](https://jobs.ashbyhq.com/aptura) | [AI Operations Intern](https://jobs.ashbyhq.com/aptura/ebad3d70-496d-4e81-a790-8674b0e9d147) | London +1 |  | 30d |
+| [Wayve](https://jobs.ashbyhq.com/wayve) | [Intern, FORGE](https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1) | London, United Kingdom +3 |  | 31d |
+| [MakiPeople](https://jobs.ashbyhq.com/maki) | [Assessment Science Intern](https://jobs.ashbyhq.com/maki/9d8a5edf-bb5e-4ecd-a9dd-f9140e8800ba) | London +2 |  | 32d |
+| [Qube Research & Technologies](https://job-boards.greenhouse.io/quberesearchandtechnologies) | [2027 – Placement Year Internship, Networks Site Reliability Engineer](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964939002) | London +1 |  | 33d |
+| [PQShield](https://job-boards.greenhouse.io/pqshield) | [Internship - Hardware Engineer (Placement Year 2027)](https://pqshield.com/careers/apply/5049819101?gh_jid=5049819101) | Oxford preferred +1 |  | 37d |
+| [PQShield](https://job-boards.greenhouse.io/pqshield) | [Internship - Software Engineer (Placement Year 2027)](https://pqshield.com/careers/apply/5049820101?gh_jid=5049820101) | Oxford preferred +1 |  | 37d |
+| [ivcevidensia](https://jobs.eu.lever.co/ivcevidensia) | [Veterinary Internship - Neurology](https://jobs.eu.lever.co/ivcevidensia/5848ee54-98cb-450b-8e15-5bb0f57507e5) | Ringwood, Hampshire, England +1 |  | 37d |
+| [Aptura](https://jobs.ashbyhq.com/aptura) | [LBS Winter Intern](https://jobs.ashbyhq.com/aptura/0c0de1af-340e-4442-a5c4-a82792771480) | London +1 |  | 38d |
+| [Mistral](https://jobs.ashbyhq.com/mistral.ai) | [AI Scientist - Physics Models (Internship, Masters or Phd)](https://jobs.ashbyhq.com/mistral.ai/36f5f453-92c1-4f55-ac2a-bcfad5ffe2d2) | Paris +5 |  | 39d |
+| [Mistral](https://jobs.ashbyhq.com/mistral.ai) | [AI Scientist - Agentic Engineering - AI4Engineering - (Internship, Masters or PhD)](https://jobs.ashbyhq.com/mistral.ai/f2443351-6105-44fb-8024-f31b9ba60d0b) | Paris +5 |  | 39d |
+| [Charles River Associates - Private](https://job-boards.greenhouse.io/mbarecruitingcra) | [Intern - Risk, Investigations & Analytics practice (2027 Start)](https://job-boards.greenhouse.io/mbarecruitingcra/jobs/8300719) | London +1 |  | 40d |
+| [Upvest](https://jobs.ashbyhq.com/upvest) | [Compliance Analyst Intern (f/m/d)](https://jobs.ashbyhq.com/upvest/b2698ee6-0ffa-46dd-8b61-207765c02160) | London +1 |  | 43d |
+| [Deliveroo](https://job-boards.greenhouse.io/deliveroo) | [Software Engineering Summer Internship 2027 (London)](https://job-boards.greenhouse.io/deliveroo/jobs/8398982) | London, United Kingdom - Deliveroo |  | 44d |
+| [ivcevidensia](https://jobs.eu.lever.co/ivcevidensia) | [Veterinary Internship - Equine](https://jobs.eu.lever.co/ivcevidensia/c5151011-b748-4afa-a38c-439f578149e3) | Lichfield, Staffordshire, England +1 |  | 46d |
+| [Rubrik](https://job-boards.greenhouse.io/rubrik) | [Sales Engineering Intern (London), Summer 2027](https://www.rubrik.com/company/careers/departments/job.8351223?gh_jid=8351223) | London, England, UK +1 |  | 47d |
+| [ivcevidensia](https://jobs.eu.lever.co/ivcevidensia) | [Veterinary Internship - Surgery](https://jobs.eu.lever.co/ivcevidensia/94ab8205-0664-4ab6-8940-2900cfa8422f) | Derby, Derbyshire, England +1 |  | 47d |
+| [Addepar](https://job-boards.greenhouse.io/addepar1) | [Data Projects Intern - Summer 2027](https://job-boards.greenhouse.io/addepar1/jobs/8935678002) | Edinburgh, UK +1 | ❌ No | 53d |
+| [Addepar](https://job-boards.greenhouse.io/addepar1) | [Portfolio Data Analyst Intern - Summer 2027](https://job-boards.greenhouse.io/addepar1/jobs/8910310002) | Edinburgh, UK +1 | ❌ No | 53d |
+| [Addepar](https://job-boards.greenhouse.io/addepar1) | [Software Engineering Intern - Summer 2027](https://job-boards.greenhouse.io/addepar1/jobs/8927507002) | Edinburgh, UK +1 | ❌ No | 53d |
+| [Mistral](https://jobs.ashbyhq.com/mistral.ai) | [AI Scientist - (Internship, Masters or Phd)](https://jobs.ashbyhq.com/mistral.ai/f7245b49-92a0-4111-bba1-343183de7d97) | Paris +4 |  | 57d |
+| [Reedsy](https://jobs.ashbyhq.com/reedsy) | [Growth Marketing Intern (Discovery) - Remote](https://jobs.ashbyhq.com/reedsy/5ae9e48e-1b22-431a-baac-1250b37de581) | United Kingdom +7 |  | 58d |
+| [palantir](https://jobs.lever.co/palantir) | [Software Engineer, Internship - Sovereign AI Systems](https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e) | London, United Kingdom +1 |  | 58d |
 | [Qube Research & Technologies](https://job-boards.greenhouse.io/quberesearchandtechnologies) | [2027 - Internship, Business Data Analytics](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8926633002) | London +1 |  | 2mo |
 | [Qube Research & Technologies](https://job-boards.greenhouse.io/quberesearchandtechnologies) | [2027 - Internship, HR Technology](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8926642002) | London +1 |  | 2mo |
 | [Qube Research & Technologies](https://job-boards.greenhouse.io/quberesearchandtechnologies) | [2027 - Internship, Surveillance](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8926644002) | London +1 |  | 2mo |
@@ -80,6 +79,7 @@ Updated 2027-01-01. Newest first. [Back to all regions](../README.md)
 | [Databricks](https://job-boards.greenhouse.io/databricks) | [Software Engineering Intern (2027 Start) - London](https://databricks.com/company/careers/open-positions/job?gh_jid=8847738002) | London, United Kingdom |  | 3mo |
 | [General Intuition & Medal](https://jobs.ashbyhq.com/generalintuition-medal) | [Technical Interns and New Grads](https://jobs.ashbyhq.com/generalintuition-medal/69448319-5261-4828-a5c2-af35dc8c42b0) | New York City +2 |  | 3mo |
 | [ekimetrics](https://jobs.lever.co/ekimetrics) | [2027 Summer Internship July to Dec (6 Months) - Data Science & Marketing Effectiveness, London](https://jobs.lever.co/ekimetrics/f7aff57b-db01-4101-8c13-354cb17def1b) | London +1 |  | 3mo |
+| [Australian Energy Market Operator](https://job-boards.greenhouse.io/australianenergymarketoperator) | [Expression of Interest - 2027/28 AEMO Internships](https://job-boards.greenhouse.io/australianenergymarketoperator/jobs/4414221009) | Adelaide, South Australia, Australia; Brisban |  | 3mo |
 | [The Voleon Group](https://jobs.ashbyhq.com/voleon) | [Research Intern (London)](https://jobs.ashbyhq.com/voleon/ef2b0892-1772-4240-a535-4043d66d848e) | London +1 |  | 3mo |
 | [Graham Capital Management, L.P.](https://job-boards.greenhouse.io/grahamcapitalmanagement) | [2027 Graham Capital Summer Internship – London](https://boards.greenhouse.io/grahamcapitalmanagement/jobs/4733835005?gh_jid=4733835005) | London, England, United Kingdom |  | 3mo |
 | [Figma](https://job-boards.greenhouse.io/figma) | [Software Engineer Intern (London, United Kingdom) (Summer 2027)](https://boards.greenhouse.io/figma/jobs/6152695004?gh_jid=6152695004) | London, England +1 |  | 3mo |
@@ -95,8 +95,6 @@ Updated 2027-01-01. Newest first. [Back to all regions](../README.md)
 | [Qube Research & Technologies](https://job-boards.greenhouse.io/quberesearchandtechnologies) | [2027 - Internship, Software Engineering and Quantitative Development](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773084002) | London, Paris, Wrocław, Zurich, Dubai, Amster +6 |  | 3mo |
 | [Maven](https://job-boards.greenhouse.io/mavensecuritiesholdingltd) | [London Trader Summer Internship 2027](https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/7806970) | London +1 |  | 3mo |
 | [Marshall Wace Internship Programmes](https://job-boards.greenhouse.io/mwinternshipprogram) | [Quant Research Intern - London - 2027](https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8772688002) | London +1 |  | 4mo |
-| [Tower Research Capital](https://job-boards.greenhouse.io/towerresearchcapital) | [Quantitative Researcher Intern, Bachelor's or Master's](https://www.tower-research.com/open-positions/?gh_jid=8168750) | Singapore, Hong Kong, Shanghai, Sydney +4 |  | 4mo |
-| [Tower Research Capital](https://job-boards.greenhouse.io/towerresearchcapital) | [Quantitative Researcher Intern, PhD or Postdoc](https://www.tower-research.com/open-positions/?gh_jid=8168634) | Singapore, Hong Kong, Shanghai, Sydney +4 |  | 4mo |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | [Software Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8130867) | London +1 |  | 4mo |
 | [Odyssey](https://jobs.ashbyhq.com/odysseyml) | [Research Internship](https://jobs.ashbyhq.com/odysseyml/85dc0f84-8a0a-45b2-ba70-30364750b5be) | Palo Alto +3 |  | 4mo |
 | [Xantium](https://job-boards.greenhouse.io/xantium) | [Quantitative Developer Intern](https://job-boards.greenhouse.io/xantium/jobs/4360768009) | London +1 |  | 4mo |
@@ -111,7 +109,6 @@ Updated 2027-01-01. Newest first. [Back to all regions](../README.md)
 | [Aircall.io, Inc.](https://job-boards.greenhouse.io/aircallioinc) | [Partnership Intern - UKI & Nordics](https://job-boards.greenhouse.io/aircallioinc/jobs/4356133009) | London Office |  | 4mo |
 | [Conveo.ai](https://jobs.ashbyhq.com/conveo) | [Engineering Internship](https://jobs.ashbyhq.com/conveo/00915c85-373b-4094-b17e-1dca197e644f) | Antwerp +2 |  | 5mo |
 | [Samsara](https://job-boards.greenhouse.io/samsara) | [Software Engineering Internship - London](https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093) | London - UK2 |  | 5mo |
-| [Helsing](https://job-boards.greenhouse.io/helsing) | [AI Research Intern (PhD) – 3D Computer Vision](https://helsing.ai/jobs/4941957101?gh_jid=4941957101) | Barcelona; Berlin; London; Munich; Paris +1 |  | 5mo |
 | [Hudson River Trading](https://job-boards.greenhouse.io/wehrtyou) | [Algorithm Development (Quant Research & Trading) Internship – Summer 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=7964062) | London, United Kingdom; Singapore +3 |  | 5mo |
 | [Hudson River Trading](https://job-boards.greenhouse.io/wehrtyou) | [Algorithm Development (Quant Research & Trading) PhD Internship – Summer 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059837) | London, United Kingdom; New York, NY, United  +3 |  | 5mo |
 | [Hudson River Trading](https://job-boards.greenhouse.io/wehrtyou) | [Software Engineering Internship (C++ or Python) – Summer 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052083) | Austin, TX, United States; Chicago, Illinois, +3 |  | 5mo |
@@ -119,7 +116,6 @@ Updated 2027-01-01. Newest first. [Back to all regions](../README.md)
 | [DRW](https://job-boards.greenhouse.io/drweng) | [Quantitative Trading Analyst Intern](https://job-boards.greenhouse.io/drweng/jobs/7957243) | London +1 |  | 5mo |
 | [DRW](https://job-boards.greenhouse.io/drweng) | [Software Developer Intern](https://job-boards.greenhouse.io/drweng/jobs/7942281) | London +1 |  | 5mo |
 | [Marshall Wace Internship Programmes](https://job-boards.greenhouse.io/mwinternshipprogram) | [Technology Intern - London - 2027](https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8598324002) | London +1 |  | 5mo |
-| [Trade Republic](https://job-boards.greenhouse.io/traderepublicbank) | [Working Student - Corporate IT & Operations (London/Berlin)](https://traderepublic.com/en-de/about?jobId=7781222003&gh_jid=7781222003) | Berlin; London +1 |  | 6mo |
 | [PsiQuantum](https://job-boards.greenhouse.io/psiquantum) | [Intern, System Architecture](https://www.psiquantum.com/open-roles?gh_jid=7695577003) | Brisbane, Queensland, Australia; Daresbury, E +2 |  | 6mo |
 | [Outpost Technologies](https://jobs.ashbyhq.com/Outpostnow) | [Technical Marketing Intern (Analytics, Research & Automation)](https://jobs.ashbyhq.com/outpostnow/6f63d0c8-c332-498f-ac69-08c305f5a9ee) | London +1 |  | 6mo |
 | [Verkada](https://job-boards.greenhouse.io/verkada) | [Technical Support Engineer - Industrial Placement 2027 (12-months)](https://job-boards.greenhouse.io/verkada/jobs/5162206007) | London +1 |  | 6mo |
@@ -127,18 +123,17 @@ Updated 2027-01-01. Newest first. [Back to all regions](../README.md)
 | [Faculty](https://jobs.ashbyhq.com/faculty) | [UK Defence Veterans - Civilian Work Attachment](https://jobs.ashbyhq.com/faculty/b0001741-61ad-49c6-b3e1-91922f7d4026) | London +1 |  | 7mo |
 | [Pear VC](https://jobs.ashbyhq.com/Pear-VC) | [Software Engineering Intern](https://jobs.ashbyhq.com/Pear-VC/781a43c0-a13a-4e27-95a8-0dde6279d33f) | London +1 |  | 8mo |
 | [Perplexity](https://jobs.ashbyhq.com/perplexity) | [Internship - Search Machine Learning Engineer](https://jobs.ashbyhq.com/Perplexity/71168628-1998-47d3-87a9-be7bc56a430d) | London +1 |  | 8mo |
-| [Hiverge Ltd](https://jobs.ashbyhq.com/hiverge) | [Machine Learning Engineer Intern](https://jobs.ashbyhq.com/hiverge/ea6edea4-5216-4cdc-b368-909ba91c78a3) | Cambridge +1 |  | 13mo |
 | [Reedsy](https://jobs.ashbyhq.com/reedsy) | [Community Intern (Reedsy Learning) - Remote](https://jobs.ashbyhq.com/reedsy/06a14334-8cd5-4204-8692-3789ff9bdd44) | United Kingdom +6 |  | 16mo |
 | [Reedsy](https://jobs.ashbyhq.com/reedsy) | [Talent Acquisition Intern - Remote Europe](https://jobs.ashbyhq.com/reedsy/addb548d-69b5-4d6f-a8fe-e8e7b3453d4f) | United Kingdom +6 |  | 16mo |
 | [Reedsy](https://jobs.ashbyhq.com/reedsy) | [Growth Marketing Intern - Remote](https://jobs.ashbyhq.com/reedsy/d5782c4c-0f9a-43a1-8666-2331dcfc317c) | United Kingdom +7 |  | 16mo |
 | [Reedsy](https://jobs.ashbyhq.com/reedsy) | [Content Marketing Intern - Remote](https://jobs.ashbyhq.com/reedsy/5c83076a-45f3-4aab-bc19-841ac0aefb9c) | United Kingdom +5 |  | 16mo |
 | [Reedsy](https://jobs.ashbyhq.com/reedsy) | [Customer Happiness Intern - Remote](https://jobs.ashbyhq.com/reedsy/de732b71-4806-45b9-9a1f-17fea68949d1) | United Kingdom +13 |  | 16mo |
 | [palantir](https://jobs.lever.co/palantir) | [Software Engineer, Internship - Infrastructure](https://jobs.lever.co/palantir/fd3603a9-7016-45c6-9c8d-04c9279ab85e) | London, United Kingdom +1 |  | 18mo |
-| [Uncountable Inc.](https://jobs.ashbyhq.com/uncountable) | [Full-Stack Intern](https://jobs.ashbyhq.com/uncountable/b9495eab-c04c-4333-b338-7dabdbddcaae) | New York, San Francisco, Munich or London |  | 18mo |
+| [Uncountable Inc.](https://jobs.ashbyhq.com/uncountable) | [Full-Stack Intern](https://jobs.ashbyhq.com/uncountable/b9495eab-c04c-4333-b338-7dabdbddcaae) | New York, San Francisco, Munich or London |  | 19mo |
 | [United Media](https://job-boards.greenhouse.io/unitedmedia) | [Internship Volunteer](https://job-boards.greenhouse.io/unitedmedia/jobs/6567881003) | Copenhagen, Denmark +1 |  | 20mo |
 | [SetSales](https://job-boards.greenhouse.io/setsales) | [Internship Volunteer](https://job-boards.greenhouse.io/setsales/jobs/6567880003) | Copenhagen, Denmark +1 |  | 20mo |
 | [Private Equity Insights](https://job-boards.greenhouse.io/privateequityinsights) | [Internship Volunteer](https://job-boards.greenhouse.io/privateequityinsights/jobs/6567879003) | Copenhagen, Denmark +1 |  | 20mo |
-| [Point72](https://job-boards.greenhouse.io/point72) | [Quantitative Researcher - Intern](https://boards.greenhouse.io/point72/jobs/7297657002?gh_jid=7297657002) | London, Paris, Hong Kong, Tokyo +4 |  | 28mo |
+| [Point72](https://job-boards.greenhouse.io/point72) | [Quantitative Researcher - Intern](https://boards.greenhouse.io/point72/jobs/7297657002?gh_jid=7297657002) | London, Paris, Hong Kong, Tokyo +4 |  | 29mo |
 | [United Media](https://job-boards.greenhouse.io/unitedmedia) | [Business Analyst Internship at United Media](https://job-boards.greenhouse.io/unitedmedia/jobs/5924548003) | London, United Kingdom +1 |  | 33mo |
 | [United Media](https://job-boards.greenhouse.io/unitedmedia) | [Entrepreneur in Residence Internship at United Media](https://job-boards.greenhouse.io/unitedmedia/jobs/5924585003) | London, United Kingdom +1 |  | 33mo |
 | [United Media](https://job-boards.greenhouse.io/unitedmedia) | [Event marketing internship (paid) at United Media](https://job-boards.greenhouse.io/unitedmedia/jobs/5924551003) | London, United Kingdom +1 |  | 33mo |
@@ -222,6 +217,7 @@ Updated 2027-01-01. Newest first. [Back to all regions](../README.md)
 | [HRtechX](https://job-boards.greenhouse.io/hrtechx) | [Danish Speaker intern](https://job-boards.greenhouse.io/hrtechx/jobs/5824678003) | London, United Kingdom +1 |  | 37mo |
 | [HRtechX](https://job-boards.greenhouse.io/hrtechx) | [Marketing campaign intern (Danish Speaker)](https://job-boards.greenhouse.io/hrtechx/jobs/5824635003) | London, United Kingdom +1 |  | 37mo |
 | [HRtechX](https://job-boards.greenhouse.io/hrtechx) | [Marketing internship (Danish Speaker)](https://job-boards.greenhouse.io/hrtechx/jobs/5824616003) | London, United Kingdom +1 |  | 37mo |
+| [Prophet](https://job-boards.greenhouse.io/prophet) | [Design Intern](https://job-boards.greenhouse.io/prophet/jobs/4297897005) | London +1 |  | 37mo |
 | [Quadrature Capital](https://job-boards.greenhouse.io/quadraturecapital) | [Internships](https://job-boards.greenhouse.io/quadraturecapital/jobs/4255974) | London, New York |  | 56mo |
 | [palantir](https://jobs.lever.co/palantir) | [Forward Deployed Software Engineer, Internship - UK Government](https://jobs.lever.co/palantir/26e23f5d-083b-45aa-b223-1a6e43d960bf) | London, United Kingdom +1 |  | 67mo |
 | [palantir](https://jobs.lever.co/palantir) | [Software Engineer, Internship](https://jobs.lever.co/palantir/76a60923-bb49-40f5-b061-7c7eb1299602) | London, United Kingdom +1 |  | 67mo |
