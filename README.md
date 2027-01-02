@@ -1,6 +1,6 @@
 # Internships 2027: 4,422 open internships, updated daily
 
-Every open internship, co-op and working-student role on **8,176 employer job boards** (Greenhouse, Ashby and Lever), read straight from each employer's public job board every day. No sign-up, no reposts, no expired listings: if it's here, it was open this morning. Graduating instead? See [new-grad-jobs-2027](https://github.com/dougal-paw/new-grad-jobs-2027) for new-grad, entry-level and junior roles.
+Every open internship, co-op and working-student role on **8,176 employer job boards** (Greenhouse, Ashby and Lever), read straight from each employer's public job board every day. No sign-up, no reposts, no expired listings: if it's here, it was open this morning. Graduating instead? See [new-grad-jobs-2027](https://github.com/dougal-paw/new-grad-jobs-2027) for new-grad, entry-level and junior roles. In Europe? [europe-internships-2027](https://github.com/dougal-paw/europe-internships-2027) has the UK and European roles (including Werkstudent and placements) on one page.
 
 - **132** posted in the last 7 days (🆕) · Summer 2027: 999, Spring 2027: 115, Winter 2027: 34
 - **Visa sponsorship column** (rare in other trackers): ✅ when the post says it sponsors visas (23 roles), ❌ when it says it doesn't, blank when the post doesn't say. Read from the post text by rules, not guessed; always check with the employer.
